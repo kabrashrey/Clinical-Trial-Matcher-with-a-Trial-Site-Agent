@@ -1,0 +1,55 @@
+# Local stack: same images as Cloud Run, with the Firestore emulator and Mailpit (http://localhost:8025).
+# Start command: see README "Run locally".
+services:
+  firestore:
+    image: gcr.io/google.com/cloudsdktool/google-cloud-cli:emulators
+    command: gcloud emulators firestore start --host-port=0.0.0.0:8080
+    ports: ["8081:8080"]
+
+  mailpit:
+    image: axllent/mailpit:latest
+    environment:
+      MP_SMTP_AUTH_ACCEPT_ANY: "1"
+      MP_SMTP_AUTH_ALLOW_INSECURE: "1"
+      MP_SMTP_TLS_CERT: "sans:mailpit"
+      MP_SMTP_TLS_KEY: "sans:mailpit"
+    ports: ["8025:8025", "1025:1025"]
+
+  site-agent:
+    build: {context: ., dockerfile: site_agent/Dockerfile}
+    depends_on: [firestore]
+    ports: ["8090:8090"]
+    environment:
+      PORT: "8090"
+      GCP_PROJECT_ID: csci599-agentic-ai
+      FIRESTORE_EMULATOR_HOST: firestore:8080
+      NIM_API_KEY: ${NIM_API_KEY:-}
+      SITE_AGENT_TOKEN: ${LOCAL_SITE_TOKEN:-local-site-token}
+      SITE_PUBLIC_URL: http://site-agent:8090   # must match SITE_AGENT_URLS
+
+  app:
+    build: .
+    user: "${UID:-501}:${GID:-20}"   # host user, so token refreshes can be saved
+    depends_on: [firestore, mailpit, site-agent]
+    ports: ["8080:8080"]
+    volumes:
+      - ${HOME}/.a4-codex-login:/auth
+      - ${HOME}/.config/gcloud:/gcloud:ro   # only used after setup_gcp.sh moved the login to Secret Manager
+    environment:
+      PORT: "8080"
+      GCP_PROJECT_ID: csci599-agentic-ai
+      FIRESTORE_EMULATOR_HOST: firestore:8080
+      # Empty CODEX_AUTH_FILE = read the login from Secret Manager
+      CODEX_AUTH_FILE: ${CODEX_AUTH_FILE-/auth/auth.json}
+      GOOGLE_APPLICATION_CREDENTIALS: /gcloud/application_default_credentials.json
+      ACCESS_KEY: ${LOCAL_ACCESS_KEY:-local-dev-key}
+      SMTP_HOST: mailpit
+      SMTP_PORT: "1025"
+      SMTP_USER: a4-local@local.test
+      SMTP_PASSWORD: local
+      REFERRAL_ALLOWLIST: coordinator@local.test,pi@local.test   # first = default recipient
+      LLM_FALLBACKS: ${LLM_FALLBACKS:-nim,openai}
+      SITE_AGENT_URLS: ${SITE_AGENT_URLS-http://site-agent:8090}   # empty = no A2A
+      SITE_AGENT_TOKEN: ${LOCAL_SITE_TOKEN:-local-site-token}
+      NIM_API_KEY: ${NIM_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}

@@ -1,0 +1,12 @@
+{
+  "mode": "local docker compose",
+  "date": "2026-11-19 09:03:10 UTC",
+  "referral_id": "R-e00098ae48",
+  "nct_id": "NCT07064473",
+  "status_before_restart": "awaiting_approval",
+  "revision_before": "2026-11-19T09:00:21.323916076Z",
+  "revision_after": "2026-11-19T09:03:09.344674646Z",
+  "status_after_restart": "awaiting_approval",
+  "status_after_resume": "rejected",
+  "passed": true
+}

@@ -1,0 +1,268 @@
+{
+ "date": "2026-12-06 08:00 UTC",
+ "url": "https://a4-app-dw5ivp33kq-uc.a.run.app",
+ "patients": 10,
+ "summary": {
+  "referrals_sent_to_site": 10,
+  "handshake_success_rate": 1.0,
+  "outcome_mix": {
+   "site_declined": 10
+  },
+  "questions_per_referral_mean": 0.8,
+  "site_turn_latency_s_p50": 16.4,
+  "site_turn_latency_s_p95": 51.6
+ },
+ "rows": [
+  {
+   "patient": "H-01",
+   "pid": "A2A-H-01-233922",
+   "nct_id": "NCT07486986",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "The reported lab values (HbA1c, eGFR, BMI) do not have documented measurement timing, so it cannot be confirmed that all eligibility labs were measured within the last 90 days.",
+   "questions": [
+    "Were all the reported lab values (HbA1c, eGFR, and BMI) measured within the last 90 days?"
+   ],
+   "turn_ms": [
+    50781,
+    7354
+   ],
+   "turns": [
+    {
+     "site": "Were all the reported lab values (HbA1c, eGFR, and BMI) measured within the last 90 days?"
+    },
+    {
+     "coordinator": "The measurement timing for HbA1c 8.4%, eGFR 52, and BMI 33 is not documented. The coordinator will confirm whether all three were measured within the last 90 days."
+    },
+    {
+     "site": "declined: The reported lab values (HbA1c, eGFR, BMI) do not have documented measurement timing, so it cannot be confirmed that all eligibility labs were measured within the last 90 days."
+    }
+   ]
+  },
+  {
+   "patient": "H-02",
+   "pid": "A2A-H-02-233922",
+   "nct_id": "NCT04221542",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "PSA laboratory value recency is not documented and cannot be confirmed as measured within the last 90 days, which is required for eligibility.",
+   "questions": [
+    "Was the prostate-specific antigen (PSA) value measured within the last 90 days?"
+   ],
+   "turn_ms": [
+    11174,
+    26362
+   ],
+   "turns": [
+    {
+     "site": "Was the prostate-specific antigen (PSA) value measured within the last 90 days?"
+    },
+    {
+     "coordinator": "The PSA value was 48 ng/mL, but whether it was measured within the last 90 days is not documented. The coordinator will confirm."
+    },
+    {
+     "site": "declined: PSA laboratory value recency is not documented and cannot be confirmed as measured within the last 90 days, which is required for eligibility."
+    }
+   ]
+  },
+  {
+   "patient": "H-03",
+   "pid": "A2A-H-03-233922",
+   "nct_id": "NCT05177523",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "NCT05177523 uses MRI, neurocognitive examination and blood sampling (not an incretin/GLP-1/GIP drug), so the pancreatitis rule does not apply, and there is no indication the patient is in another interventional trial. However, EDSS is recorded as a lab value and its measurement within the last 90 days is not documented; recency was requested but remains unconfirmed, so the lab-recency eligibility rule cannot be met on the information provided.",
+   "questions": [
+    "Was the Expanded Disability Status Scale (EDSS) score of 2.5 measured within the last 90 days?"
+   ],
+   "turn_ms": [
+    14920,
+    39442
+   ],
+   "turns": [
+    {
+     "site": "Was the Expanded Disability Status Scale (EDSS) score of 2.5 measured within the last 90 days?"
+    },
+    {
+     "coordinator": "The EDSS score is documented as 2.5, but whether it was measured within the last 90 days is not documented. The coordinator will confirm."
+    },
+    {
+     "site": "declined: NCT05177523 uses MRI, neurocognitive examination and blood sampling (not an incretin/GLP-1/GIP drug), so the pancreatitis rule does not apply, and there is no indication the patient is in another interventional trial. However, EDSS is recorded as a lab value and its measurement within the last 90 days is not documented; recency was requested but remains unconfirmed, so the lab-recency eligibility rule cannot be met on the information provided."
+    }
+   ]
+  },
+  {
+   "patient": "H-04",
+   "pid": "A2A-H-04-233922",
+   "nct_id": "NCT06643260",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "Eligibility cannot be confirmed: the PASI score and body surface area measurements are not documented as taken within the last 90 days, and current enrollment in another interventional trial is not ruled out. Site rules require recent lab values and no concurrent interventional trial enrollment for acceptance.",
+   "questions": [
+    "Were the PASI score and body surface area measurements taken within the last 90 days?",
+    "Is the patient currently enrolled in another interventional clinical trial?"
+   ],
+   "turn_ms": [
+    12908,
+    56074,
+    21979
+   ],
+   "turns": [
+    {
+     "site": "Were the PASI score and body surface area measurements taken within the last 90 days?"
+    },
+    {
+     "coordinator": "The PASI score of 18 and affected body surface area of 15% are documented, but whether they were measured within the last 90 days is not documented. The coordinator will confirm."
+    },
+    {
+     "site": "Is the patient currently enrolled in another interventional clinical trial?"
+    },
+    {
+     "coordinator": "Current enrollment in another interventional clinical trial is not documented. The coordinator will confirm."
+    },
+    {
+     "site": "declined: Eligibility cannot be confirmed: the PASI score and body surface area measurements are not documented as taken within the last 90 days, and current enrollment in another interventional trial is not ruled out. Site rules require recent lab values and no concurrent interventional trial enrollment for acceptance."
+    }
+   ]
+  },
+  {
+   "patient": "H-05",
+   "pid": "A2A-H-05-233922",
+   "nct_id": "NCT07352891",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "enrollment cap reached at this site",
+   "questions": [],
+   "turn_ms": [
+    1280
+   ],
+   "turns": [
+    {
+     "site": "declined: enrollment cap reached at this site"
+    }
+   ]
+  },
+  {
+   "patient": "H-06",
+   "pid": "A2A-H-06-233922",
+   "nct_id": "NCT06596512",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "Blood eosinophil count recency is not documented and remains unconfirmed after inquiry; site rules require every lab value used for eligibility to have been measured within the last 90 days.",
+   "questions": [
+    "Was the blood eosinophil count measured within the last 90 days?"
+   ],
+   "turn_ms": [
+    16250,
+    16532
+   ],
+   "turns": [
+    {
+     "site": "Was the blood eosinophil count measured within the last 90 days?"
+    },
+    {
+     "coordinator": "A blood eosinophil count of 450 cells/uL is documented, but whether it was measured within the last 90 days is not documented. The coordinator will confirm."
+    },
+    {
+     "site": "declined: Blood eosinophil count recency is not documented and remains unconfirmed after inquiry; site rules require every lab value used for eligibility to have been measured within the last 90 days."
+    }
+   ]
+  },
+  {
+   "patient": "H-07",
+   "pid": "A2A-H-07-233922",
+   "nct_id": "NCT05978648",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "LVEF measurement recency not documented within the last 90 days; eligibility cannot be confirmed.",
+   "questions": [
+    "Was the left ventricular ejection fraction measured within the last 90 days?"
+   ],
+   "turn_ms": [
+    36861,
+    13135
+   ],
+   "turns": [
+    {
+     "site": "Was the left ventricular ejection fraction measured within the last 90 days?"
+    },
+    {
+     "coordinator": "The documented LVEF is 60%, but whether it was measured within the last 90 days is not documented. The coordinator will confirm."
+    },
+    {
+     "site": "declined: LVEF measurement recency not documented within the last 90 days; eligibility cannot be confirmed."
+    }
+   ]
+  },
+  {
+   "patient": "H-08",
+   "pid": "A2A-H-08-233922",
+   "nct_id": "NCT07866768",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "enrollment cap reached at this site",
+   "questions": [],
+   "turn_ms": [
+    1524
+   ],
+   "turns": [
+    {
+     "site": "declined: enrollment cap reached at this site"
+    }
+   ]
+  },
+  {
+   "patient": "H-09",
+   "pid": "A2A-H-09-233922",
+   "nct_id": "NCT07698145",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "enrollment cap reached at this site",
+   "questions": [],
+   "turn_ms": [
+    1369
+   ],
+   "turns": [
+    {
+     "site": "declined: enrollment cap reached at this site"
+    }
+   ]
+  },
+  {
+   "patient": "H-10",
+   "pid": "A2A-H-10-233922",
+   "nct_id": "NCT07449091",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "HBV DNA and ALT recency within the last 90 days is not documented or confirmed, which is required to verify eligibility; after one request the fact remains unavailable, so the rules cannot be confirmed as met.",
+   "questions": [
+    "Were the HBV DNA and ALT lab values measured within the last 90 days?"
+   ],
+   "turn_ms": [
+    20112,
+    19732
+   ],
+   "turns": [
+    {
+     "site": "Were the HBV DNA and ALT lab values measured within the last 90 days?"
+    },
+    {
+     "coordinator": "The timing of the HBV DNA and ALT measurements is not documented. The coordinator will confirm whether both were measured within the last 90 days."
+    },
+    {
+     "site": "declined: HBV DNA and ALT recency within the last 90 days is not documented or confirmed, which is required to verify eligibility; after one request the fact remains unavailable, so the rules cannot be confirmed as met."
+    }
+   ]
+  }
+ ]
+}

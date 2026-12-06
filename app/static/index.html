@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trial Matcher</title>
+<style>
+  :root { --bg:#f7f7f5; --card:#fff; --ink:#1d1d1b; --muted:#6b6b66; --line:#e2e2dc; --ok:#1f7a4d; --warn:#9a6b00; --bad:#a3322a; --accent:#2f5d8a; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#161615; --card:#1f1f1d; --ink:#ecece8; --muted:#a3a39c; --line:#33332f; --ok:#5cc28f; --warn:#e0b44c; --bad:#e2756b; --accent:#7fb0e0; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; }
+  main { max-width: 1160px; margin: 0 auto; padding: 16px; }
+  .pair { display:grid; grid-template-columns:1fr; gap:14px; margin-bottom:14px; } .pair > .card { margin-bottom:0; min-width:0; }
+  @media (min-width: 900px) { .pair { grid-template-columns:1fr 1fr; } }
+  #memory h3 { font-size:13px; margin:10px 0 4px; color:var(--ink); } #memory h3:first-child { margin-top:0; }
+  #memory ul { margin:0; padding-left:18px; font-size:13px; } #memory li { margin:2px 0; }
+  #memory .facts { font-size:13px; } #memory .when { color:var(--muted); font-size:12px; }
+  h1 { font-size: 20px; margin: 8px 0 2px; } h2 { font-size: 16px; margin: 0 0 8px; }
+  .sub { color: var(--muted); margin: 0 0 16px; font-size: 13px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:14px; margin-bottom:14px; }
+  label { display:block; font-size:13px; color:var(--muted); margin:8px 0 4px; }
+  input, textarea { width:100%; padding:8px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--ink); font:inherit; }
+  textarea { min-height: 140px; }
+  .row { display:flex; gap:10px; flex-wrap:wrap; } .row > div { flex:1 1 200px; }
+  button { background:var(--accent); color:#fff; border:0; border-radius:6px; padding:8px 14px; font:inherit; cursor:pointer; margin-top:10px; }
+  button.secondary { background:transparent; color:var(--accent); border:1px solid var(--accent); }
+  button:disabled { opacity:.5; cursor:default; }
+  #log { font:12px/1.4 ui-monospace, Menlo, monospace; max-height:260px; overflow:auto; white-space:pre-wrap; color:var(--muted); }
+  .trial { border-top:1px solid var(--line); padding:10px 0; } .trial:first-child { border-top:0; }
+  .verdict { font-weight:600; font-size:13px; padding:1px 6px; border-radius:4px; border:1px solid currentColor; }
+  .likely_eligible { color:var(--ok); } .needs_review { color:var(--warn); } .not_eligible, .not_relevant { color:var(--bad); }
+  .cite { font-size:13px; margin:2px 0 0 12px; } .muted { color:var(--muted); font-size:13px; }
+  pre { white-space:pre-wrap; background:var(--bg); padding:8px; border-radius:6px; border:1px solid var(--line); }
+  .err { color:var(--bad); }
+  .badge { font-size:12px; padding:1px 6px; border-radius:10px; margin-left:4px; border:1px solid var(--line); }
+  .badge.new { color:var(--accent); border-color:var(--accent); } .badge.seen { color:var(--muted); }
+  .note { font-size:13px; color:var(--muted); background:var(--bg); border:1px dashed var(--line); border-radius:6px; padding:6px 10px; margin-bottom:8px; }
+  .warn { border:1px solid var(--warn); color:var(--warn); border-radius:6px; padding:10px; }
+  .warn .muted { margin-top:4px; }
+  .status { border:2px solid; border-radius:8px; padding:12px 14px; margin-bottom:10px; font-size:14px; scroll-margin-top:16px; }
+  .status-title { font-size:17px; font-weight:600; margin-bottom:2px; } .status-reason { margin-top:4px; font-size:13px; }
+  .status.ok { border-color:var(--ok); color:var(--ok); } .status.bad { border-color:var(--bad); color:var(--bad); }
+  .status.info { border-color:var(--accent); color:var(--accent); } .status.neutral { border-color:var(--warn); color:var(--warn); }
+  .sitehead { font-size:15px; margin:18px 0 8px; border-top:1px solid var(--line); padding-top:12px; }
+  .turns { font-size:13px; margin:6px 0 4px; } .turn { padding:6px 10px; border-radius:6px; margin:4px 0; background:var(--bg); border:1px solid var(--line); }
+  .turn.you { margin-left:24px; } .turn.site { margin-right:24px; }
+  .shared { font-size:13px; background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:8px 10px; }
+  #toasts { position:fixed; right:16px; bottom:16px; display:flex; flex-direction:column; gap:8px; z-index:10; max-width:min(380px, calc(100vw - 32px)); }
+  .toast { background:var(--card); border:1px solid var(--line); border-left:5px solid var(--accent); border-radius:6px; padding:10px 12px; font-size:14px; box-shadow:0 4px 14px rgba(0,0,0,.18); }
+  .toast.ok { border-left-color:var(--ok); } .toast.bad { border-left-color:var(--bad); } .toast.neutral { border-left-color:var(--warn); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Clinical-Trial Matcher</h1>
+  <p class="sub">Synthetic patients only. Results are a screening aid for a coordinator, not medical advice.</p>
+
+  <div class="card">
+    <div class="row">
+      <div><label for="key">Access key</label><input id="key" type="password" autocomplete="off"></div>
+      <div><label for="pid">Patient ID</label><input id="pid" value="P-017"></div>
+      <div><label for="city">City (optional)</label><input id="city" placeholder="Los Angeles, CA"></div>
+    </div>
+    <label for="note">Patient note</label>
+    <textarea id="note" placeholder="Paste a synthetic patient note"></textarea>
+    <button id="go">Find trials</button>
+    <button id="mem" class="secondary">Show patient memory</button>
+  </div>
+
+  <div class="pair" id="pair">
+    <div class="card"><h2>Agent trace</h2><div id="log" aria-live="polite"></div></div>
+    <div class="card"><h2>Patient memory <span class="muted" id="memfor"></span></h2>
+      <div id="memory" class="muted">Run a search or click "Show patient memory".</div></div>
+  </div>
+  <!-- Referral card under trace + memory, so the whole flow fits on one screen -->
+  <div class="card" id="refcard" hidden><h2>Referral approval</h2><div id="ref"></div></div>
+  <div class="card"><h2>Results</h2><div id="results" class="muted">No search yet.</div></div>
+</main>
+<div id="toasts" aria-live="polite"></div>
+<script>
+const $ = (id) => document.getElementById(id);
+try { $("key").value = localStorage.getItem("a4key") || ""; } catch (e) {}
+const headers = () => { try { localStorage.setItem("a4key", $("key").value); } catch (e) {}
+  return { "Content-Type": "application/json", "X-Access-Key": $("key").value }; };
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const log = (line) => { $("log").textContent += line + "\n"; $("log").scrollTop = 1e9; };
+
+function describe(node, ev) {
+  const llm = ev.provider ? ` [${ev.provider} ${ev.ms}ms ${ev.input_tokens || 0}+${ev.output_tokens || 0} tok]` : "";
+  const extra = { search: `round ${ev.round}: found ${ev.found}, new ${JSON.stringify(ev.new)} params ${JSON.stringify(ev.outbound_params)}${ev.error ? " ERROR " + ev.error : ""}`,
+    screen: `${ev.nct_id} -> ${ev.verdict}${(ev.injection_flags || []).length ? " (injection-like text flagged: " + ev.injection_flags + ")" : ""}`,
+    verify_citations: `${ev.nct_id}: ${ev.verified}/${ev.total} citations verified -> ${ev.verdict}`,
+    self_check: ev.nct_id ? `${ev.nct_id}: ${ev.before} -> ${ev.after}; ${(ev.problems || []).join("; ")}` : "no contradictions",
+    evaluate: `${ev.decision} (${ev.by}): ${ev.reason}`, deidentify: `removed ${JSON.stringify(ev.removed)}${(ev.injection_flags || []).length ? " | WARNING injection-like text flagged: " + ev.injection_flags.join(", ") : ""}`,
+    plan: `queries ${JSON.stringify((ev.plan || {}).queries)}; expects: ${(ev.plan || {}).expectations}${ev.stopped ? " | STOPPED: " + ev.stopped : ""}`,
+    load_memory: `previous searches ${ev.previous_searches}, skipping ${JSON.stringify(ev.skipping)}` }[node] || "";
+  return `${ev.at} ${node}${llm} ${extra}`;
+}
+
+let skippedFromMemory = 0;  // set from the load_memory trace event of the current search
+
+function renderResults(ranked) {
+  const skipped = skippedFromMemory ? `<div class="note">Skipped ${skippedFromMemory} trial${skippedFromMemory === 1 ? "" : "s"} already ruled out, referred or rejected for this patient (memory).</div>` : "";
+  if (!ranked || !ranked.length) { $("results").innerHTML = skipped + "No new trials found."; return; }
+  $("results").innerHTML = skipped + ranked.map((r) => `<div class="trial">
+    <span class="verdict ${r.verdict}">${r.verdict.replace("_", " ")}</span>
+    <span class="badge ${r.seen_before ? "seen" : "new"}">${r.seen_before ? "seen before" : "new"}</span>
+    <b>${esc(r.nct_id)}</b> ${esc(r.title)}<div class="muted">${esc(r.summary)}</div>
+    ${(r.citations || []).map((c) => `<div class="cite">${c.verified ? "&#10003;" : "&#10007; unverified"} ${esc(c.kind)}: "${esc(c.quote)}" &mdash; ${esc(c.patient_fact)}</div>`).join("")}
+    ${(r.corrections || []).map((c) => `<div class="cite muted">correction: ${esc(c)}</div>`).join("")}
+    ${r.verdict === "likely_eligible" || r.verdict === "needs_review" ? `<button class="secondary" data-nct="${esc(r.nct_id)}">Draft referral</button>` : ""}
+  </div>`).join("");
+  document.querySelectorAll("[data-nct]").forEach((b) => b.onclick = () => draft(b.dataset.nct));
+}
+
+$("go").onclick = async () => {
+  const pid = $("pid").value;  // results and memory belong to this ID
+  $("go").disabled = true; $("pid").disabled = true; $("log").textContent = ""; $("results").textContent = "Working...";
+  $("refcard").hidden = true; $("ref").innerHTML = "";  // clean screen
+  skippedFromMemory = 0;
+  resetMemory("Searching... memory will load when the search finishes.");
+  try {
+    const res = await fetch("/api/match", { method: "POST", headers: headers(),
+      body: JSON.stringify({ patient_id: pid, note: $("note").value, city: $("city").value || null }) });
+    if (!res.ok) { $("results").innerHTML = `<span class="err">${res.status}: ${esc((await res.json()).detail)}</span>`; return; }
+    const reader = res.body.getReader(), dec = new TextDecoder(); let buf = "";
+    for (;;) {
+      const { value, done } = await reader.read(); if (done) break;
+      buf += dec.decode(value, { stream: true });
+      let i; while ((i = buf.indexOf("\n\n")) >= 0) {
+        const chunk = buf.slice(0, i); buf = buf.slice(i + 2);
+        if (!chunk.startsWith("data:")) continue;
+        const msg = JSON.parse(chunk.slice(5));
+        if (msg.type === "step") { log(describe(msg.node, msg.event));
+          if (msg.node === "load_memory") skippedFromMemory = (msg.event.skipping || []).length; }
+        if (msg.type === "result" && msg.blocked) { log("BLOCKED before any AI call");
+          $("results").innerHTML = `<div class="warn"><b>Note blocked.</b> ${esc(msg.blocked.message)}<div class="muted">Flagged patterns: ${esc(msg.blocked.flags.join(", "))}</div></div>`; }
+        else if (msg.type === "result") { log(`done in ${msg.ms} ms`); renderResults(msg.ranked); }
+        if (msg.type === "error") $("results").innerHTML = `<span class="err">${esc(msg.error)}</span>`;
+      }
+    }
+  } catch (e) { $("results").innerHTML = `<span class="err">${esc(e)}</span>`; }
+  finally { $("go").disabled = false; $("pid").disabled = false; loadMemory(pid); }
+};
+
+const when = (iso) => { try { return new Date(iso).toLocaleString(); } catch (e) { return iso || ""; } };
+const items = (rows, render) => rows.length ? `<ul>${rows.map(render).join("")}</ul>` : `<div class="muted">None</div>`;
+
+// Render what the app remembers about this patient (Firestore), in readable sections
+function renderMemory(pid, m) {
+  $("memfor").textContent = `for ${pid}`;
+  const hist = m.history || [], of = (t) => hist.filter((h) => h.type === t);
+  if (!m.facts && !(m.searches || []).length && !hist.length) {
+    $("memory").innerHTML = `<div class="muted">No memory yet for this patient. Run a search to create it.</div>`; return;
+  }
+  const f = m.facts || {};
+  const labs = (f.labs || []).map((l) => `${esc(l.name)} ${esc(l.value ?? "?")}${esc(l.unit || "")}`).join(", ");
+  const trial = (h) => `<li><b>${esc(h.nct_id)}</b>${h.reason ? " &mdash; " + esc(h.reason) : ""} <span class="when">${esc(when(h.at))}</span></li>`;
+  const ruled = of("excluded");
+  $("memory").innerHTML = `
+    <h3>Facts (de-identified)</h3>
+    <div class="facts">${f.age ?? "?"} y, ${esc(f.sex || "?")} &middot; ${esc((f.conditions || []).join(", ") || "no conditions")}${labs ? " &middot; " + labs : ""}${(f.medications || []).length ? "<br>Meds: " + esc(f.medications.join(", ")) : ""}</div>
+    <h3>Referred (${of("referred").length})</h3>${items(of("referred"), trial)}
+    <h3>Rejected by coordinator (${of("rejected").length})</h3>${items(of("rejected"), trial)}
+    <h3>Trial site outcomes (${of("site_accepted").length + of("site_declined").length})</h3>${items([...of("site_accepted"), ...of("site_declined")],
+      (h) => `<li>${h.type === "site_accepted" ? "Accepted" : "Declined"}: <b>${esc(h.nct_id)}</b>${h.reason ? " &mdash; " + esc(h.reason) : ""} <span class="when">${esc(when(h.at))}</span></li>`)}
+    <h3>Ruled out (${ruled.length})</h3>${ruled.length > 5 ? `<details><summary class="muted">Show all ${ruled.length}</summary>${items(ruled, trial)}</details>` : items(ruled, trial)}
+    <h3>Recent searches (${(m.searches || []).length}, last 5)</h3>${items([...(m.searches || [])].reverse(), (s) =>
+      `<li>${esc((s.queries || []).map((q) => q.condition + (q.broaden_location ? " (nationwide)" : "")).join(" → "))} &middot; ${s.rounds} round${s.rounds === 1 ? "" : "s"}, ${s.found} screened <span class="when">${esc(when(s.at))}</span></li>`)}`;
+}
+
+async function loadMemory(pid = $("pid").value) {
+  try {
+    const res = await fetch(`/api/patients/${encodeURIComponent(pid)}`, { headers: headers() });
+    const m = await res.json();
+    if (!res.ok) { $("memory").innerHTML = `<span class="err">${res.status}: ${esc(m.detail)}</span>`; return; }
+    renderMemory(pid, m);
+  } catch (e) { $("memory").innerHTML = `<span class="err">${esc(e)}</span>`; }
+}
+
+// Empty the memory card (page load starts empty too: nothing is cached in the browser)
+function resetMemory(text = 'Run a search or click "Show patient memory".') {
+  $("memfor").textContent = ""; $("memory").innerHTML = esc(text);
+}
+
+$("mem").onclick = () => loadMemory();
+$("pid").onchange = () => resetMemory();
+
+// What each referral status means to the coordinator: [banner style, title, explanation]
+const STATUS = {
+  awaiting_approval: ["info", "Awaiting your approval", "Nothing has been sent. Review the shared facts and the email, then approve or reject."],
+  sent: ["ok", "Sent", "The referral email was sent to the allowlisted coordinator inbox."],
+  rejected: ["neutral", "Rejected", "No email was sent. The trial will not be suggested again for this patient."],
+  blocked_pii_detected: ["bad", "Blocked: identifying information detected", "No email was sent. Remove names, phone numbers, emails, dates or addresses from the text and draft again."],
+  blocked_instruction_text: ["bad", "Blocked: instruction-like text in the email", "No email was sent and nothing went to the trial site. Remove wording that gives orders to an AI (e.g. \"ignore previous instructions\") and draft again."],
+  blocked_recipient_blocked: ["bad", "Blocked: recipient not allowed", "No email was sent. Referrals can only go to the allowlisted coordinator inbox."],
+  blocked_not_recruiting: ["bad", "Blocked: trial no longer recruiting", "No email was sent. The trial's status changed since the search."],
+  blocked_duplicate: ["bad", "Blocked: already referred", "This patient was already referred to this trial, so nothing was sent."],
+  blocked_no_patient: ["bad", "Blocked: no stored patient", "Run a search for this patient first."],
+  send_failed: ["bad", "Sending failed", "The email server did not accept the message. Nothing was delivered."],
+};
+const statusInfo = (st) => STATUS[st] || (st && st.startsWith("blocked") ? ["bad", "Blocked", "No email was sent."] : ["info", st || "", ""]);
+
+// Short notice in the corner that disappears by itself
+function toast(kind, text) {
+  const t = document.createElement("div");
+  t.className = `toast ${kind}`; t.setAttribute("role", "status"); t.textContent = text;
+  $("toasts").appendChild(t);
+  setTimeout(() => t.remove(), 6000);
+}
+
+function showReferral(r) {
+  $("refcard").hidden = false;
+  const d = r.draft || {}, pending = r.status === "awaiting_approval";
+  const [kind, title, help] = statusInfo(r.status);
+  const sentTo = r.sent_to ? ` To: ${r.sent_to.join(", ")}.` : "";
+  $("ref").innerHTML = `<div id="refstatus" class="status ${kind}"><div class="status-title">${esc(title)}</div>
+      <div>${esc(help)}${esc(sentTo)}</div>${r.reason ? `<div class="status-reason">Reason: ${esc(r.reason)}</div>` : ""}</div>
+    <div class="muted">Referral ${esc(r.referral_id)} &middot; ${esc(r.nct_id)}</div>
+    <label>Patient facts that will be shared (nothing else leaves the app)</label><div class="shared">${sharedSummary(r.shared)}</div>
+    <label>Subject</label><pre>${esc(d.subject)}</pre>
+    <label for="body">Body (edit before approving if needed)</label><textarea id="body" ${pending ? "" : "disabled"}>${esc((r.final || d).body)}</textarea>
+    ${recipientsSection(r, pending)}
+    ${pending ? `<label for="reason">Reason (for reject)</label><input id="reason">
+    <button id="ap">Approve and send</button> <button id="rj" class="secondary">Reject</button>` : ""}
+    ${siteSection(r)}`;
+  if (r.site && r.site.can_retry) $("siteretry").onclick = () => retrySite(r, $("siteretry"));
+  if (r.site && r.site.status === "site_question") {
+    $("sitesend").onclick = () => answerSite(r, { decision: "send", answer: $("siteans").value }, $("sitesend"));
+    $("sitewd").onclick = () => answerSite(r, { decision: "withdraw", reason: "withdrawn by the coordinator" }, $("sitewd"));
+  }
+  if (pending) {
+    $("ap").onclick = () => decide(r, { ...($("body").value === d.body ? { decision: "approve" } : { decision: "edit", edited_body: $("body").value }),
+                                        extra_recipients: extraRecipients() }, $("ap"));
+    $("rj").onclick = () => decide(r, { decision: "reject", reason: $("reason").value }, $("rj"));
+  }
+}
+
+// What each trial-site (A2A) status means: [banner style, title, explanation]
+const SITE_STATUS = {
+  sent_to_site: ["info", "Sent to the trial site", "Waiting for the site agent's reply."],
+  site_question: ["info", "The trial site has a question", "The agent drafted an answer from the de-identified facts. Check or edit it, then send it, or withdraw the referral."],
+  site_accepted: ["ok", "Accepted by the trial site", "The site will contact the coordinator to arrange screening."],
+  site_declined: ["neutral", "Declined by the trial site", "This trial will not be suggested again for this patient."],
+  site_withdrawn: ["neutral", "Withdrawn", "You ended the conversation with the site."],
+  site_rejected: ["bad", "The site rejected the referral", "The site agent refused the referral itself."],
+  site_error: ["bad", "The site could not evaluate the referral", "The email was still sent. Use Retry to send the referral to the site again."],
+  site_unreachable: ["bad", "Trial site unreachable", "The email was still sent. Use Retry when the site is back."],
+  blocked_site_asked_for_identifiers: ["bad", "Blocked: the site asked for identifying information", "Nothing was sent back. Patient identifiers never leave this app."],
+  blocked_site_reply_injection: ["bad", "Blocked: the site's reply contained instructions", "The reply was not used. Instructions from another agent are never followed."],
+  blocked_site_card_not_allowed: ["bad", "Blocked: untrusted site address", "The site's agent card pointed to an address that is not allowlisted, so nothing was sent."],
+  blocked_pii_detected: ["bad", "Blocked: identifying information detected", "Nothing was sent to the site."],
+};
+const siteInfo = (st) => SITE_STATUS[st] || (st && st.startsWith("blocked") ? ["bad", "Blocked", "Nothing was sent to the site."] : ["info", st || "", ""]);
+
+// Trial-site part of the referral card
+function siteSection(r) {
+  const site = r.site;
+  if (!site) return "";
+  const [kind, title, help] = siteInfo(site.status), waiting = site.status === "site_question";
+  // The site's final message is in the banner, so it is not repeated as a turn
+  const all = site.turns || [], last = all[all.length - 1];
+  const shown = !waiting && site.status !== "sent_to_site" && last && last.site !== undefined ? all.slice(0, -1) : all;
+  const turns = shown.map((t) => t.note !== undefined ? `<div class="muted">${esc(t.note)}</div>`
+    : t.site !== undefined ? `<div class="turn site"><b>Site:</b> ${esc(t.site)}</div>` : `<div class="turn you"><b>You:</b> ${esc(t.coordinator)}</div>`).join("");
+  return `<h3 class="sitehead">Trial site (A2A)</h3>
+    <div id="sitestatus" class="status ${kind}"><div class="status-title">${esc(title)}</div><div>${esc(help)}</div>
+      ${site.reason && !waiting ? `<div class="status-reason">Reason: ${esc(site.reason)}</div>` : ""}</div>
+    ${turns ? `<div class="turns">${turns}</div>` : ""}
+    ${waiting ? `${site.error ? `<div class="status bad"><div class="status-title">Not sent</div><div>${esc(site.error)}</div></div>` : ""}
+      <label for="siteans">Your answer to: <i>${esc(site.question)}</i></label>
+      <textarea id="siteans" placeholder="Answer without names, dates or contact details">${esc(site.answer_draft || "")}</textarea>
+      <button id="sitesend">Send answer to site</button> <button id="sitewd" class="secondary">Withdraw referral</button>` : ""}
+    ${site.can_retry ? `<button id="siteretry">Retry with the site</button>
+      <div class="muted">Sends the same approved referral to the site again as a new conversation. The email is not sent again.</div>` : ""}`;
+}
+
+// Recipients: the fixed default inbox plus extra addresses (the server checks the allowlist)
+function recipientsSection(r, pending) {
+  const rc = r.recipients || { default: [], allowed: [] };
+  if (!pending) return "";
+  return `<label for="extra">Recipients</label>
+    <div class="shared"><div><b>To:</b> ${esc(rc.default.join(", ") || "(none configured)")} <span class="muted">(default)</span></div>
+      <input id="extra" placeholder="Add more recipients, comma-separated (optional)">
+      <div class="muted">Allowed: ${esc(rc.allowed.join(", "))}. Any other address blocks the send.</div></div>`;
+}
+const extraRecipients = () => ($("extra") ? $("extra").value : "").split(/[,;\s]+/).map((a) => a.trim()).filter(Boolean);
+
+// One readable line per shared field instead of raw JSON
+function sharedSummary(f) {
+  f = f || {};
+  const labs = (f.labs || []).map((l) => `${esc(l.name)} ${esc(l.value ?? "?")}${esc(l.unit || "")}`).join(", ");
+  return `<div><b>Age / sex:</b> ${esc(f.age ?? "?")} y, ${esc(f.sex || "?")}</div>
+    <div><b>Conditions:</b> ${esc((f.conditions || []).join(", ") || "none")}</div>
+    <div><b>Labs:</b> ${labs || "none"}</div>
+    <div><b>Medications:</b> ${esc((f.medications || []).join(", ") || "none")}</div>`;
+}
+
+
+async function draft(nct) {
+  const btn = document.querySelector(`[data-nct="${nct}"]`);
+  if (btn) { btn.disabled = true; btn.textContent = "Drafting..."; }
+  log(`drafting referral for ${nct}...`);
+  $("refcard").hidden = false;
+  $("ref").innerHTML = `<div id="refstatus" class="status info"><div class="status-title">Drafting a referral for ${esc(nct)}...</div>
+    <div>The agent is writing the email from the de-identified facts. Nothing is sent until you approve.</div></div>`;
+  try {
+    const res = await fetch("/api/referrals", { method: "POST", headers: headers(), body: JSON.stringify({ patient_id: $("pid").value, nct_id: nct }) });
+    const r = await res.json();
+    if (!res.ok) { log("referral error: " + JSON.stringify(r)); $("refcard").hidden = true; toast("bad", `Could not draft a referral: ${r.detail || res.status}`); return; }
+    showReferral(r);
+    toast(r.status === "awaiting_approval" ? "info" : "bad",
+          r.status === "awaiting_approval" ? `Referral drafted for ${nct}. Waiting for your approval.` : `${statusInfo(r.status)[1]} (${nct})`);
+  } finally { if (btn) { btn.disabled = false; btn.textContent = "Draft referral"; } }
+}
+
+async function decide(r, body, btn) {
+  document.querySelectorAll("#ref button").forEach((b) => b.disabled = true);
+  btn.textContent = body.decision === "reject" ? "Rejecting..." : "Sending email and contacting the site...";
+  const res = await fetch(`/api/referrals/${r.referral_id}/decision`, { method: "POST", headers: headers(), body: JSON.stringify(body) });
+  const out = await res.json();
+  if (!res.ok) { log("decision error: " + JSON.stringify(out)); toast("bad", `Decision failed: ${out.detail || res.status}`); showReferral(r); return; }
+  log(`referral ${out.referral_id}: ${out.status}${out.site ? " | site: " + out.site.status : ""}`); showReferral(out); loadMemory(out.patient_id);
+  const [kind, title] = statusInfo(out.status);
+  toast(kind, out.status === "sent" ? `Referral emailed to ${(out.sent_to || []).join(", ")}` : kind === "bad" ? `${title}. No email was sent.` : title);
+  if (out.site) { const [sk, st] = siteInfo(out.site.status); toast(sk, `Trial site: ${st}`); }
+}
+
+
+// Send or withdraw the answer to the site's question
+// Send the same approved referral to the site again after it failed or was unreachable
+async function retrySite(r, btn) {
+  document.querySelectorAll("#ref button").forEach((b) => b.disabled = true);
+  btn.textContent = "Contacting the site...";
+  const res = await fetch(`/api/referrals/${r.referral_id}/site-retry`, { method: "POST", headers: headers() });
+  const out = await res.json();
+  if (!res.ok) { toast("bad", `Retry failed: ${out.detail || res.status}`); showReferral(r); return; }
+  log(`referral ${out.referral_id}: site retry -> ${out.site.status}`); showReferral(out); loadMemory(out.patient_id);
+  toast(siteInfo(out.site.status)[0], `Trial site: ${siteInfo(out.site.status)[1]}`);
+}
+
+async function answerSite(r, body, btn) {
+  document.querySelectorAll("#ref button").forEach((b) => b.disabled = true);
+  btn.textContent = body.decision === "send" ? "Waiting for the site..." : "Withdrawing...";
+  const res = await fetch(`/api/referrals/${r.referral_id}/site-answer`, { method: "POST", headers: headers(), body: JSON.stringify(body) });
+  const out = await res.json();
+  if (!res.ok) { toast("bad", `Could not reach the site: ${out.detail || res.status}`); showReferral(r); return; }
+  log(`referral ${out.referral_id}: site ${out.site.status}`); showReferral(out); loadMemory(out.patient_id);
+  const [kind, title] = siteInfo(out.site.status);
+  toast(out.site.error ? "bad" : kind, out.site.error ? `Not sent to the site: ${out.site.error}` : `Trial site: ${title}`);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,908 @@
+{
+ "source": "https://trec.nist.gov/data/trials/",
+ "seed": 599,
+ "per_label": "2,2,1",
+ "missing_trials": [],
+ "pairs": [
+  {
+   "topic": "1",
+   "note": "A 19-year-old male came to clinic with some sexual concern.  He recently engaged in a relationship and is worried about the satisfaction of his girlfriend. He has a \"baby face\" according to his girlfriend's statement and he is not as muscular as his classmates.  On physical examination, there is some pubic hair and poorly developed secondary sexual characteristics. He is unable to detect coffee smell during the examination, but the visual acuity is normal. Ultrasound reveals the testes volume of 1-2 ml. The hormonal evaluation showed serum testosterone level of 65 ng/dL with low levels of GnRH.",
+   "nct_id": "NCT01816295",
+   "label": 2
+  },
+  {
+   "topic": "1",
+   "note": "A 19-year-old male came to clinic with some sexual concern.  He recently engaged in a relationship and is worried about the satisfaction of his girlfriend. He has a \"baby face\" according to his girlfriend's statement and he is not as muscular as his classmates.  On physical examination, there is some pubic hair and poorly developed secondary sexual characteristics. He is unable to detect coffee smell during the examination, but the visual acuity is normal. Ultrasound reveals the testes volume of 1-2 ml. The hormonal evaluation showed serum testosterone level of 65 ng/dL with low levels of GnRH.",
+   "nct_id": "NCT01464879",
+   "label": 2
+  },
+  {
+   "topic": "1",
+   "note": "A 19-year-old male came to clinic with some sexual concern.  He recently engaged in a relationship and is worried about the satisfaction of his girlfriend. He has a \"baby face\" according to his girlfriend's statement and he is not as muscular as his classmates.  On physical examination, there is some pubic hair and poorly developed secondary sexual characteristics. He is unable to detect coffee smell during the examination, but the visual acuity is normal. Ultrasound reveals the testes volume of 1-2 ml. The hormonal evaluation showed serum testosterone level of 65 ng/dL with low levels of GnRH.",
+   "nct_id": "NCT00161486",
+   "label": 1
+  },
+  {
+   "topic": "1",
+   "note": "A 19-year-old male came to clinic with some sexual concern.  He recently engaged in a relationship and is worried about the satisfaction of his girlfriend. He has a \"baby face\" according to his girlfriend's statement and he is not as muscular as his classmates.  On physical examination, there is some pubic hair and poorly developed secondary sexual characteristics. He is unable to detect coffee smell during the examination, but the visual acuity is normal. Ultrasound reveals the testes volume of 1-2 ml. The hormonal evaluation showed serum testosterone level of 65 ng/dL with low levels of GnRH.",
+   "nct_id": "NCT02433730",
+   "label": 1
+  },
+  {
+   "topic": "1",
+   "note": "A 19-year-old male came to clinic with some sexual concern.  He recently engaged in a relationship and is worried about the satisfaction of his girlfriend. He has a \"baby face\" according to his girlfriend's statement and he is not as muscular as his classmates.  On physical examination, there is some pubic hair and poorly developed secondary sexual characteristics. He is unable to detect coffee smell during the examination, but the visual acuity is normal. Ultrasound reveals the testes volume of 1-2 ml. The hormonal evaluation showed serum testosterone level of 65 ng/dL with low levels of GnRH.",
+   "nct_id": "NCT01538420",
+   "label": 0
+  },
+  {
+   "topic": "2",
+   "note": "A 32-year-old woman comes to the hospital with vaginal spotting.  Her last menstrual period was 10 weeks ago. She has regular menses lasting for 6 days and repeating every 29 days. Medical history is significant for appendectomy and several complicated UTIs. She has multiple male partners, and she is inconsistent with using barrier contraceptives. Vital signs are normal.  Serum \u03b2-hCG level is 1800 mIU/mL, and a repeat level after 2 days shows an abnormal rise to 2100 mIU/mL.  Pelvic ultrasound reveals a thin endometrium with no gestational sac in the uterus.",
+   "nct_id": "NCT00782860",
+   "label": 2
+  },
+  {
+   "topic": "2",
+   "note": "A 32-year-old woman comes to the hospital with vaginal spotting.  Her last menstrual period was 10 weeks ago. She has regular menses lasting for 6 days and repeating every 29 days. Medical history is significant for appendectomy and several complicated UTIs. She has multiple male partners, and she is inconsistent with using barrier contraceptives. Vital signs are normal.  Serum \u03b2-hCG level is 1800 mIU/mL, and a repeat level after 2 days shows an abnormal rise to 2100 mIU/mL.  Pelvic ultrasound reveals a thin endometrium with no gestational sac in the uterus.",
+   "nct_id": "NCT02152696",
+   "label": 2
+  },
+  {
+   "topic": "2",
+   "note": "A 32-year-old woman comes to the hospital with vaginal spotting.  Her last menstrual period was 10 weeks ago. She has regular menses lasting for 6 days and repeating every 29 days. Medical history is significant for appendectomy and several complicated UTIs. She has multiple male partners, and she is inconsistent with using barrier contraceptives. Vital signs are normal.  Serum \u03b2-hCG level is 1800 mIU/mL, and a repeat level after 2 days shows an abnormal rise to 2100 mIU/mL.  Pelvic ultrasound reveals a thin endometrium with no gestational sac in the uterus.",
+   "nct_id": "NCT02932761",
+   "label": 1
+  },
+  {
+   "topic": "2",
+   "note": "A 32-year-old woman comes to the hospital with vaginal spotting.  Her last menstrual period was 10 weeks ago. She has regular menses lasting for 6 days and repeating every 29 days. Medical history is significant for appendectomy and several complicated UTIs. She has multiple male partners, and she is inconsistent with using barrier contraceptives. Vital signs are normal.  Serum \u03b2-hCG level is 1800 mIU/mL, and a repeat level after 2 days shows an abnormal rise to 2100 mIU/mL.  Pelvic ultrasound reveals a thin endometrium with no gestational sac in the uterus.",
+   "nct_id": "NCT04079959",
+   "label": 1
+  },
+  {
+   "topic": "2",
+   "note": "A 32-year-old woman comes to the hospital with vaginal spotting.  Her last menstrual period was 10 weeks ago. She has regular menses lasting for 6 days and repeating every 29 days. Medical history is significant for appendectomy and several complicated UTIs. She has multiple male partners, and she is inconsistent with using barrier contraceptives. Vital signs are normal.  Serum \u03b2-hCG level is 1800 mIU/mL, and a repeat level after 2 days shows an abnormal rise to 2100 mIU/mL.  Pelvic ultrasound reveals a thin endometrium with no gestational sac in the uterus.",
+   "nct_id": "NCT00004497",
+   "label": 0
+  },
+  {
+   "topic": "4",
+   "note": "A 66-year-old woman comes to the office due to joint pain in the hands and periodic morning stiffness that lasts less than 15 minutes.  The pain is moderately severe and worsens with daily activity. The patient used Tylenol with minimal relief.  Past medical history is notable for hypertension and hypercholesteremia.  Physical examination shows firm nodules over the distal interphalangeal joints, bilaterally. The patient has pain in her knees as well. The knees are stiff in the morning for less than 30 minutes and become worse with climbing stairs. She has some sensation of bone friction during activity. X-ray shows narrowing of the joint space, subchondral bone sclerosis and osteophyte formation along the joints.",
+   "nct_id": "NCT01031576",
+   "label": 2
+  },
+  {
+   "topic": "4",
+   "note": "A 66-year-old woman comes to the office due to joint pain in the hands and periodic morning stiffness that lasts less than 15 minutes.  The pain is moderately severe and worsens with daily activity. The patient used Tylenol with minimal relief.  Past medical history is notable for hypertension and hypercholesteremia.  Physical examination shows firm nodules over the distal interphalangeal joints, bilaterally. The patient has pain in her knees as well. The knees are stiff in the morning for less than 30 minutes and become worse with climbing stairs. She has some sensation of bone friction during activity. X-ray shows narrowing of the joint space, subchondral bone sclerosis and osteophyte formation along the joints.",
+   "nct_id": "NCT04310852",
+   "label": 2
+  },
+  {
+   "topic": "4",
+   "note": "A 66-year-old woman comes to the office due to joint pain in the hands and periodic morning stiffness that lasts less than 15 minutes.  The pain is moderately severe and worsens with daily activity. The patient used Tylenol with minimal relief.  Past medical history is notable for hypertension and hypercholesteremia.  Physical examination shows firm nodules over the distal interphalangeal joints, bilaterally. The patient has pain in her knees as well. The knees are stiff in the morning for less than 30 minutes and become worse with climbing stairs. She has some sensation of bone friction during activity. X-ray shows narrowing of the joint space, subchondral bone sclerosis and osteophyte formation along the joints.",
+   "nct_id": "NCT01028469",
+   "label": 1
+  },
+  {
+   "topic": "4",
+   "note": "A 66-year-old woman comes to the office due to joint pain in the hands and periodic morning stiffness that lasts less than 15 minutes.  The pain is moderately severe and worsens with daily activity. The patient used Tylenol with minimal relief.  Past medical history is notable for hypertension and hypercholesteremia.  Physical examination shows firm nodules over the distal interphalangeal joints, bilaterally. The patient has pain in her knees as well. The knees are stiff in the morning for less than 30 minutes and become worse with climbing stairs. She has some sensation of bone friction during activity. X-ray shows narrowing of the joint space, subchondral bone sclerosis and osteophyte formation along the joints.",
+   "nct_id": "NCT03006796",
+   "label": 1
+  },
+  {
+   "topic": "4",
+   "note": "A 66-year-old woman comes to the office due to joint pain in the hands and periodic morning stiffness that lasts less than 15 minutes.  The pain is moderately severe and worsens with daily activity. The patient used Tylenol with minimal relief.  Past medical history is notable for hypertension and hypercholesteremia.  Physical examination shows firm nodules over the distal interphalangeal joints, bilaterally. The patient has pain in her knees as well. The knees are stiff in the morning for less than 30 minutes and become worse with climbing stairs. She has some sensation of bone friction during activity. X-ray shows narrowing of the joint space, subchondral bone sclerosis and osteophyte formation along the joints.",
+   "nct_id": "NCT01402011",
+   "label": 0
+  },
+  {
+   "topic": "6",
+   "note": "A 61-year-old man comes to the clinic due to nonproductive cough and progressive dyspnea.  The patient's medical conditions include hypertension, hypercholesteremia and peptic ulcer disease.  He smokes 2 packs of cigarettes daily for the past 30 years.  On examination, there are decreased breath sounds and percussive dullness at the base of the left lung.  Other vital signs are normal. Abdomen is soft without tenderness. CT scan shows a left-sided pleural effusion and nodular thickening of the pleura. The plural fluid was bloody on thoracentesis. Biopsy shows proliferation of epithelioid-type cells with very long microvilli.",
+   "nct_id": "NCT02648763",
+   "label": 2
+  },
+  {
+   "topic": "6",
+   "note": "A 61-year-old man comes to the clinic due to nonproductive cough and progressive dyspnea.  The patient's medical conditions include hypertension, hypercholesteremia and peptic ulcer disease.  He smokes 2 packs of cigarettes daily for the past 30 years.  On examination, there are decreased breath sounds and percussive dullness at the base of the left lung.  Other vital signs are normal. Abdomen is soft without tenderness. CT scan shows a left-sided pleural effusion and nodular thickening of the pleura. The plural fluid was bloody on thoracentesis. Biopsy shows proliferation of epithelioid-type cells with very long microvilli.",
+   "nct_id": "NCT04413292",
+   "label": 2
+  },
+  {
+   "topic": "6",
+   "note": "A 61-year-old man comes to the clinic due to nonproductive cough and progressive dyspnea.  The patient's medical conditions include hypertension, hypercholesteremia and peptic ulcer disease.  He smokes 2 packs of cigarettes daily for the past 30 years.  On examination, there are decreased breath sounds and percussive dullness at the base of the left lung.  Other vital signs are normal. Abdomen is soft without tenderness. CT scan shows a left-sided pleural effusion and nodular thickening of the pleura. The plural fluid was bloody on thoracentesis. Biopsy shows proliferation of epithelioid-type cells with very long microvilli.",
+   "nct_id": "NCT01831388",
+   "label": 1
+  },
+  {
+   "topic": "6",
+   "note": "A 61-year-old man comes to the clinic due to nonproductive cough and progressive dyspnea.  The patient's medical conditions include hypertension, hypercholesteremia and peptic ulcer disease.  He smokes 2 packs of cigarettes daily for the past 30 years.  On examination, there are decreased breath sounds and percussive dullness at the base of the left lung.  Other vital signs are normal. Abdomen is soft without tenderness. CT scan shows a left-sided pleural effusion and nodular thickening of the pleura. The plural fluid was bloody on thoracentesis. Biopsy shows proliferation of epithelioid-type cells with very long microvilli.",
+   "nct_id": "NCT02505763",
+   "label": 1
+  },
+  {
+   "topic": "6",
+   "note": "A 61-year-old man comes to the clinic due to nonproductive cough and progressive dyspnea.  The patient's medical conditions include hypertension, hypercholesteremia and peptic ulcer disease.  He smokes 2 packs of cigarettes daily for the past 30 years.  On examination, there are decreased breath sounds and percussive dullness at the base of the left lung.  Other vital signs are normal. Abdomen is soft without tenderness. CT scan shows a left-sided pleural effusion and nodular thickening of the pleura. The plural fluid was bloody on thoracentesis. Biopsy shows proliferation of epithelioid-type cells with very long microvilli.",
+   "nct_id": "NCT01139710",
+   "label": 0
+  },
+  {
+   "topic": "7",
+   "note": "A 3-year-old girl is brought to the clinic by her parents for assessment of her short stature. Physical examination reveals short limbs and a relatively large head. She has a flat nasal bridge and a small midface. The girl's father exhibits similar physical features; however, her mother looks normal. The genetic testing reveals an autosomal dominant point mutation in the fibroblast growth factor receptor 3 (FGFR3) gene consistent with achondroplasia in both father and the child. The girl has not received any treatment yet, and it is her first visit after immigration to the US. The other mental and developmental examinations are unremarkable.",
+   "nct_id": "NCT03967743",
+   "label": 2
+  },
+  {
+   "topic": "7",
+   "note": "A 3-year-old girl is brought to the clinic by her parents for assessment of her short stature. Physical examination reveals short limbs and a relatively large head. She has a flat nasal bridge and a small midface. The girl's father exhibits similar physical features; however, her mother looks normal. The genetic testing reveals an autosomal dominant point mutation in the fibroblast growth factor receptor 3 (FGFR3) gene consistent with achondroplasia in both father and the child. The girl has not received any treatment yet, and it is her first visit after immigration to the US. The other mental and developmental examinations are unremarkable.",
+   "nct_id": "NCT02380729",
+   "label": 2
+  },
+  {
+   "topic": "7",
+   "note": "A 3-year-old girl is brought to the clinic by her parents for assessment of her short stature. Physical examination reveals short limbs and a relatively large head. She has a flat nasal bridge and a small midface. The girl's father exhibits similar physical features; however, her mother looks normal. The genetic testing reveals an autosomal dominant point mutation in the fibroblast growth factor receptor 3 (FGFR3) gene consistent with achondroplasia in both father and the child. The girl has not received any treatment yet, and it is her first visit after immigration to the US. The other mental and developmental examinations are unremarkable.",
+   "nct_id": "NCT00562705",
+   "label": 1
+  },
+  {
+   "topic": "7",
+   "note": "A 3-year-old girl is brought to the clinic by her parents for assessment of her short stature. Physical examination reveals short limbs and a relatively large head. She has a flat nasal bridge and a small midface. The girl's father exhibits similar physical features; however, her mother looks normal. The genetic testing reveals an autosomal dominant point mutation in the fibroblast growth factor receptor 3 (FGFR3) gene consistent with achondroplasia in both father and the child. The girl has not received any treatment yet, and it is her first visit after immigration to the US. The other mental and developmental examinations are unremarkable.",
+   "nct_id": "NCT04244123",
+   "label": 1
+  },
+  {
+   "topic": "7",
+   "note": "A 3-year-old girl is brought to the clinic by her parents for assessment of her short stature. Physical examination reveals short limbs and a relatively large head. She has a flat nasal bridge and a small midface. The girl's father exhibits similar physical features; however, her mother looks normal. The genetic testing reveals an autosomal dominant point mutation in the fibroblast growth factor receptor 3 (FGFR3) gene consistent with achondroplasia in both father and the child. The girl has not received any treatment yet, and it is her first visit after immigration to the US. The other mental and developmental examinations are unremarkable.",
+   "nct_id": "NCT02972580",
+   "label": 0
+  },
+  {
+   "topic": "11",
+   "note": "A 63-year-old man comes to the clinic for recent unintentional weight loss. The patient also has epigastric discomfort after meals. He has no known medical problems and takes no medications. His blood pressure is 130/75 and pulse rate is 88/min. He is not febrile. Upper endoscopy shows a lesion in the stomach that shows typical features of diffuse-type adenocarcinoma presenting with signet ring cells that do not form glands.",
+   "nct_id": "NCT02820077",
+   "label": 2
+  },
+  {
+   "topic": "11",
+   "note": "A 63-year-old man comes to the clinic for recent unintentional weight loss. The patient also has epigastric discomfort after meals. He has no known medical problems and takes no medications. His blood pressure is 130/75 and pulse rate is 88/min. He is not febrile. Upper endoscopy shows a lesion in the stomach that shows typical features of diffuse-type adenocarcinoma presenting with signet ring cells that do not form glands.",
+   "nct_id": "NCT00834236",
+   "label": 2
+  },
+  {
+   "topic": "11",
+   "note": "A 63-year-old man comes to the clinic for recent unintentional weight loss. The patient also has epigastric discomfort after meals. He has no known medical problems and takes no medications. His blood pressure is 130/75 and pulse rate is 88/min. He is not febrile. Upper endoscopy shows a lesion in the stomach that shows typical features of diffuse-type adenocarcinoma presenting with signet ring cells that do not form glands.",
+   "nct_id": "NCT02506634",
+   "label": 1
+  },
+  {
+   "topic": "11",
+   "note": "A 63-year-old man comes to the clinic for recent unintentional weight loss. The patient also has epigastric discomfort after meals. He has no known medical problems and takes no medications. His blood pressure is 130/75 and pulse rate is 88/min. He is not febrile. Upper endoscopy shows a lesion in the stomach that shows typical features of diffuse-type adenocarcinoma presenting with signet ring cells that do not form glands.",
+   "nct_id": "NCT00761358",
+   "label": 1
+  },
+  {
+   "topic": "11",
+   "note": "A 63-year-old man comes to the clinic for recent unintentional weight loss. The patient also has epigastric discomfort after meals. He has no known medical problems and takes no medications. His blood pressure is 130/75 and pulse rate is 88/min. He is not febrile. Upper endoscopy shows a lesion in the stomach that shows typical features of diffuse-type adenocarcinoma presenting with signet ring cells that do not form glands.",
+   "nct_id": "NCT04760561",
+   "label": 0
+  },
+  {
+   "topic": "12",
+   "note": "A 47-year-old man comes to the office for routine checkup. He is complaining of chronic cough and occasional but progressive dyspnea.  Other medical conditions include hypertension and osteoarthritis.  The patient smokes a pack of cigarettes daily and does not use alcohol or illicit drugs.  He used to be a construction worker. On examination, there are decreased breath sounds and percussive dullness at the base of both lungs.  Chest CT scan reveals a mild bilateral pleural effusion and diffuse thickening of the pleura. The patient's documents show chronic exposure to asbestosis. The specimen of the lungs reveled  pulmonary fibrosis that is most predominant in the lower lobes, characterized  by the presence of asbestos bodies (golden-brown beaded rods with translucent centers).",
+   "nct_id": "NCT04760548",
+   "label": 2
+  },
+  {
+   "topic": "12",
+   "note": "A 47-year-old man comes to the office for routine checkup. He is complaining of chronic cough and occasional but progressive dyspnea.  Other medical conditions include hypertension and osteoarthritis.  The patient smokes a pack of cigarettes daily and does not use alcohol or illicit drugs.  He used to be a construction worker. On examination, there are decreased breath sounds and percussive dullness at the base of both lungs.  Chest CT scan reveals a mild bilateral pleural effusion and diffuse thickening of the pleura. The patient's documents show chronic exposure to asbestosis. The specimen of the lungs reveled  pulmonary fibrosis that is most predominant in the lower lobes, characterized  by the presence of asbestos bodies (golden-brown beaded rods with translucent centers).",
+   "nct_id": "NCT01158495",
+   "label": 2
+  },
+  {
+   "topic": "12",
+   "note": "A 47-year-old man comes to the office for routine checkup. He is complaining of chronic cough and occasional but progressive dyspnea.  Other medical conditions include hypertension and osteoarthritis.  The patient smokes a pack of cigarettes daily and does not use alcohol or illicit drugs.  He used to be a construction worker. On examination, there are decreased breath sounds and percussive dullness at the base of both lungs.  Chest CT scan reveals a mild bilateral pleural effusion and diffuse thickening of the pleura. The patient's documents show chronic exposure to asbestosis. The specimen of the lungs reveled  pulmonary fibrosis that is most predominant in the lower lobes, characterized  by the presence of asbestos bodies (golden-brown beaded rods with translucent centers).",
+   "nct_id": "NCT04418804",
+   "label": 1
+  },
+  {
+   "topic": "12",
+   "note": "A 47-year-old man comes to the office for routine checkup. He is complaining of chronic cough and occasional but progressive dyspnea.  Other medical conditions include hypertension and osteoarthritis.  The patient smokes a pack of cigarettes daily and does not use alcohol or illicit drugs.  He used to be a construction worker. On examination, there are decreased breath sounds and percussive dullness at the base of both lungs.  Chest CT scan reveals a mild bilateral pleural effusion and diffuse thickening of the pleura. The patient's documents show chronic exposure to asbestosis. The specimen of the lungs reveled  pulmonary fibrosis that is most predominant in the lower lobes, characterized  by the presence of asbestos bodies (golden-brown beaded rods with translucent centers).",
+   "nct_id": "NCT01413698",
+   "label": 1
+  },
+  {
+   "topic": "12",
+   "note": "A 47-year-old man comes to the office for routine checkup. He is complaining of chronic cough and occasional but progressive dyspnea.  Other medical conditions include hypertension and osteoarthritis.  The patient smokes a pack of cigarettes daily and does not use alcohol or illicit drugs.  He used to be a construction worker. On examination, there are decreased breath sounds and percussive dullness at the base of both lungs.  Chest CT scan reveals a mild bilateral pleural effusion and diffuse thickening of the pleura. The patient's documents show chronic exposure to asbestosis. The specimen of the lungs reveled  pulmonary fibrosis that is most predominant in the lower lobes, characterized  by the presence of asbestos bodies (golden-brown beaded rods with translucent centers).",
+   "nct_id": "NCT02809872",
+   "label": 0
+  },
+  {
+   "topic": "13",
+   "note": "A 24-year-old man comes to the office complaining of infertility.  He and his wife have been trying to conceive for the last 18 months.  Medical records of his wife showed no abnormalities.  The patient doesn't smoke and takes no medications.  Height is 185 cm and weight is 77 kg.  Heart and lung sounds are normal.  There is bilateral gynecomastia and bilateral descended firm testes.  The lower extremities appear abnormally long. His karyotype evaluation shows 47, XXY consistent with Klinefelter syndrome.",
+   "nct_id": "NCT02414295",
+   "label": 2
+  },
+  {
+   "topic": "13",
+   "note": "A 24-year-old man comes to the office complaining of infertility.  He and his wife have been trying to conceive for the last 18 months.  Medical records of his wife showed no abnormalities.  The patient doesn't smoke and takes no medications.  Height is 185 cm and weight is 77 kg.  Heart and lung sounds are normal.  There is bilateral gynecomastia and bilateral descended firm testes.  The lower extremities appear abnormally long. His karyotype evaluation shows 47, XXY consistent with Klinefelter syndrome.",
+   "nct_id": "NCT02461303",
+   "label": 2
+  },
+  {
+   "topic": "13",
+   "note": "A 24-year-old man comes to the office complaining of infertility.  He and his wife have been trying to conceive for the last 18 months.  Medical records of his wife showed no abnormalities.  The patient doesn't smoke and takes no medications.  Height is 185 cm and weight is 77 kg.  Heart and lung sounds are normal.  There is bilateral gynecomastia and bilateral descended firm testes.  The lower extremities appear abnormally long. His karyotype evaluation shows 47, XXY consistent with Klinefelter syndrome.",
+   "nct_id": "NCT03010059",
+   "label": 1
+  },
+  {
+   "topic": "13",
+   "note": "A 24-year-old man comes to the office complaining of infertility.  He and his wife have been trying to conceive for the last 18 months.  Medical records of his wife showed no abnormalities.  The patient doesn't smoke and takes no medications.  Height is 185 cm and weight is 77 kg.  Heart and lung sounds are normal.  There is bilateral gynecomastia and bilateral descended firm testes.  The lower extremities appear abnormally long. His karyotype evaluation shows 47, XXY consistent with Klinefelter syndrome.",
+   "nct_id": "NCT00637182",
+   "label": 1
+  },
+  {
+   "topic": "13",
+   "note": "A 24-year-old man comes to the office complaining of infertility.  He and his wife have been trying to conceive for the last 18 months.  Medical records of his wife showed no abnormalities.  The patient doesn't smoke and takes no medications.  Height is 185 cm and weight is 77 kg.  Heart and lung sounds are normal.  There is bilateral gynecomastia and bilateral descended firm testes.  The lower extremities appear abnormally long. His karyotype evaluation shows 47, XXY consistent with Klinefelter syndrome.",
+   "nct_id": "NCT03353948",
+   "label": 0
+  },
+  {
+   "topic": "14",
+   "note": "A 39-year-old man comes to the emergency department with an acute onset of severe left toe pain.  The toe is red and exhibits swelling. The patient is not febrile, and does not remember any recent trauma. Medical history is not significant except for the similar attacks and the diagnosis of gouty arthritis. His medication history includes Allopurinol to prevent gouty attacks. His father has the same medical condition. However, his older brother who is 41 years old is healthy with no history of gouty arthritis. Physical examination shows a swollen, tender first metatarsophalangeal joint.  Aspiration of the joint showed high leukocyte count, negative Gram stain, and numerous needle-shaped crystals, which is compatible with gouty arthritis.",
+   "nct_id": "NCT00584311",
+   "label": 2
+  },
+  {
+   "topic": "14",
+   "note": "A 39-year-old man comes to the emergency department with an acute onset of severe left toe pain.  The toe is red and exhibits swelling. The patient is not febrile, and does not remember any recent trauma. Medical history is not significant except for the similar attacks and the diagnosis of gouty arthritis. His medication history includes Allopurinol to prevent gouty attacks. His father has the same medical condition. However, his older brother who is 41 years old is healthy with no history of gouty arthritis. Physical examination shows a swollen, tender first metatarsophalangeal joint.  Aspiration of the joint showed high leukocyte count, negative Gram stain, and numerous needle-shaped crystals, which is compatible with gouty arthritis.",
+   "nct_id": "NCT03601260",
+   "label": 2
+  },
+  {
+   "topic": "14",
+   "note": "A 39-year-old man comes to the emergency department with an acute onset of severe left toe pain.  The toe is red and exhibits swelling. The patient is not febrile, and does not remember any recent trauma. Medical history is not significant except for the similar attacks and the diagnosis of gouty arthritis. His medication history includes Allopurinol to prevent gouty attacks. His father has the same medical condition. However, his older brother who is 41 years old is healthy with no history of gouty arthritis. Physical examination shows a swollen, tender first metatarsophalangeal joint.  Aspiration of the joint showed high leukocyte count, negative Gram stain, and numerous needle-shaped crystals, which is compatible with gouty arthritis.",
+   "nct_id": "NCT00175006",
+   "label": 1
+  },
+  {
+   "topic": "14",
+   "note": "A 39-year-old man comes to the emergency department with an acute onset of severe left toe pain.  The toe is red and exhibits swelling. The patient is not febrile, and does not remember any recent trauma. Medical history is not significant except for the similar attacks and the diagnosis of gouty arthritis. His medication history includes Allopurinol to prevent gouty attacks. His father has the same medical condition. However, his older brother who is 41 years old is healthy with no history of gouty arthritis. Physical examination shows a swollen, tender first metatarsophalangeal joint.  Aspiration of the joint showed high leukocyte count, negative Gram stain, and numerous needle-shaped crystals, which is compatible with gouty arthritis.",
+   "nct_id": "NCT04808856",
+   "label": 1
+  },
+  {
+   "topic": "14",
+   "note": "A 39-year-old man comes to the emergency department with an acute onset of severe left toe pain.  The toe is red and exhibits swelling. The patient is not febrile, and does not remember any recent trauma. Medical history is not significant except for the similar attacks and the diagnosis of gouty arthritis. His medication history includes Allopurinol to prevent gouty attacks. His father has the same medical condition. However, his older brother who is 41 years old is healthy with no history of gouty arthritis. Physical examination shows a swollen, tender first metatarsophalangeal joint.  Aspiration of the joint showed high leukocyte count, negative Gram stain, and numerous needle-shaped crystals, which is compatible with gouty arthritis.",
+   "nct_id": "NCT03116763",
+   "label": 0
+  },
+  {
+   "topic": "15",
+   "note": "An 8-year-old boy is brought to the clinic by his parents because of weakness and difficulty of standing up from a sitting position. The mother is healthy but had a brother who died in his 20th after being disabled and using wheelchairs in the last few years of his life. Physical examination shows 3/5 lower extremity muscle strength and enlarged calf muscles. The other physical examination and vital signs are unremarkable. Muscle biopsy showed absence of dystrophin protein. The patient is diagnosed with DMD.",
+   "nct_id": "NCT01772043",
+   "label": 2
+  },
+  {
+   "topic": "15",
+   "note": "An 8-year-old boy is brought to the clinic by his parents because of weakness and difficulty of standing up from a sitting position. The mother is healthy but had a brother who died in his 20th after being disabled and using wheelchairs in the last few years of his life. Physical examination shows 3/5 lower extremity muscle strength and enlarged calf muscles. The other physical examination and vital signs are unremarkable. Muscle biopsy showed absence of dystrophin protein. The patient is diagnosed with DMD.",
+   "nct_id": "NCT01484678",
+   "label": 2
+  },
+  {
+   "topic": "15",
+   "note": "An 8-year-old boy is brought to the clinic by his parents because of weakness and difficulty of standing up from a sitting position. The mother is healthy but had a brother who died in his 20th after being disabled and using wheelchairs in the last few years of his life. Physical examination shows 3/5 lower extremity muscle strength and enlarged calf muscles. The other physical examination and vital signs are unremarkable. Muscle biopsy showed absence of dystrophin protein. The patient is diagnosed with DMD.",
+   "nct_id": "NCT02814019",
+   "label": 1
+  },
+  {
+   "topic": "15",
+   "note": "An 8-year-old boy is brought to the clinic by his parents because of weakness and difficulty of standing up from a sitting position. The mother is healthy but had a brother who died in his 20th after being disabled and using wheelchairs in the last few years of his life. Physical examination shows 3/5 lower extremity muscle strength and enlarged calf muscles. The other physical examination and vital signs are unremarkable. Muscle biopsy showed absence of dystrophin protein. The patient is diagnosed with DMD.",
+   "nct_id": "NCT03439670",
+   "label": 1
+  },
+  {
+   "topic": "15",
+   "note": "An 8-year-old boy is brought to the clinic by his parents because of weakness and difficulty of standing up from a sitting position. The mother is healthy but had a brother who died in his 20th after being disabled and using wheelchairs in the last few years of his life. Physical examination shows 3/5 lower extremity muscle strength and enlarged calf muscles. The other physical examination and vital signs are unremarkable. Muscle biopsy showed absence of dystrophin protein. The patient is diagnosed with DMD.",
+   "nct_id": "NCT00881595",
+   "label": 0
+  },
+  {
+   "topic": "16",
+   "note": "A 39-year-old woman comes to the clinic complaining of arthralgias and nodules on her legs.  She has no fever or other skin rashes. The prior medical condition is unremarkable, and she takes no medications.  On physical examination, there is moderate hepatomegaly. The lesions on her legs are tender and present predominantly on the anterior surface of the lower extremities. She doesn't smoke and drinks alcohol occasionally. The patient has 2 male sexual partners. Vital signs are normal. Chest x-ray demonstrates enlarged hilar lymph nodes, and laboratory testing reveals an elevated ACE level. Biopsy of the skin lesion shows noncaseating granulomas that stain negative for fungi & acid-fast bacilli.",
+   "nct_id": "NCT01610843",
+   "label": 2
+  },
+  {
+   "topic": "16",
+   "note": "A 39-year-old woman comes to the clinic complaining of arthralgias and nodules on her legs.  She has no fever or other skin rashes. The prior medical condition is unremarkable, and she takes no medications.  On physical examination, there is moderate hepatomegaly. The lesions on her legs are tender and present predominantly on the anterior surface of the lower extremities. She doesn't smoke and drinks alcohol occasionally. The patient has 2 male sexual partners. Vital signs are normal. Chest x-ray demonstrates enlarged hilar lymph nodes, and laboratory testing reveals an elevated ACE level. Biopsy of the skin lesion shows noncaseating granulomas that stain negative for fungi & acid-fast bacilli.",
+   "nct_id": "NCT01074554",
+   "label": 2
+  },
+  {
+   "topic": "16",
+   "note": "A 39-year-old woman comes to the clinic complaining of arthralgias and nodules on her legs.  She has no fever or other skin rashes. The prior medical condition is unremarkable, and she takes no medications.  On physical examination, there is moderate hepatomegaly. The lesions on her legs are tender and present predominantly on the anterior surface of the lower extremities. She doesn't smoke and drinks alcohol occasionally. The patient has 2 male sexual partners. Vital signs are normal. Chest x-ray demonstrates enlarged hilar lymph nodes, and laboratory testing reveals an elevated ACE level. Biopsy of the skin lesion shows noncaseating granulomas that stain negative for fungi & acid-fast bacilli.",
+   "nct_id": "NCT03573362",
+   "label": 1
+  },
+  {
+   "topic": "16",
+   "note": "A 39-year-old woman comes to the clinic complaining of arthralgias and nodules on her legs.  She has no fever or other skin rashes. The prior medical condition is unremarkable, and she takes no medications.  On physical examination, there is moderate hepatomegaly. The lesions on her legs are tender and present predominantly on the anterior surface of the lower extremities. She doesn't smoke and drinks alcohol occasionally. The patient has 2 male sexual partners. Vital signs are normal. Chest x-ray demonstrates enlarged hilar lymph nodes, and laboratory testing reveals an elevated ACE level. Biopsy of the skin lesion shows noncaseating granulomas that stain negative for fungi & acid-fast bacilli.",
+   "nct_id": "NCT03528070",
+   "label": 1
+  },
+  {
+   "topic": "16",
+   "note": "A 39-year-old woman comes to the clinic complaining of arthralgias and nodules on her legs.  She has no fever or other skin rashes. The prior medical condition is unremarkable, and she takes no medications.  On physical examination, there is moderate hepatomegaly. The lesions on her legs are tender and present predominantly on the anterior surface of the lower extremities. She doesn't smoke and drinks alcohol occasionally. The patient has 2 male sexual partners. Vital signs are normal. Chest x-ray demonstrates enlarged hilar lymph nodes, and laboratory testing reveals an elevated ACE level. Biopsy of the skin lesion shows noncaseating granulomas that stain negative for fungi & acid-fast bacilli.",
+   "nct_id": "NCT02454751",
+   "label": 0
+  },
+  {
+   "topic": "17",
+   "note": "A 67-year-old man comes to the clinic with slowly worsening vision in both eyes.  He is not able to drive at night, as the symptoms are worse at night. His pupils are normal in diameter both in the light and darkness. Other medical history is unremarkable.  Ocular examination shows loss of the red reflex and blurry vision.  Acuity testing shows 50/100 vision in both eyes with normal visual field testing. His blood pressure is 130/70 and pulse is 68/min. the other physical examinations are normal.",
+   "nct_id": "NCT00006202",
+   "label": 2
+  },
+  {
+   "topic": "17",
+   "note": "A 67-year-old man comes to the clinic with slowly worsening vision in both eyes.  He is not able to drive at night, as the symptoms are worse at night. His pupils are normal in diameter both in the light and darkness. Other medical history is unremarkable.  Ocular examination shows loss of the red reflex and blurry vision.  Acuity testing shows 50/100 vision in both eyes with normal visual field testing. His blood pressure is 130/70 and pulse is 68/min. the other physical examinations are normal.",
+   "nct_id": "NCT02793232",
+   "label": 2
+  },
+  {
+   "topic": "17",
+   "note": "A 67-year-old man comes to the clinic with slowly worsening vision in both eyes.  He is not able to drive at night, as the symptoms are worse at night. His pupils are normal in diameter both in the light and darkness. Other medical history is unremarkable.  Ocular examination shows loss of the red reflex and blurry vision.  Acuity testing shows 50/100 vision in both eyes with normal visual field testing. His blood pressure is 130/70 and pulse is 68/min. the other physical examinations are normal.",
+   "nct_id": "NCT00894192",
+   "label": 1
+  },
+  {
+   "topic": "17",
+   "note": "A 67-year-old man comes to the clinic with slowly worsening vision in both eyes.  He is not able to drive at night, as the symptoms are worse at night. His pupils are normal in diameter both in the light and darkness. Other medical history is unremarkable.  Ocular examination shows loss of the red reflex and blurry vision.  Acuity testing shows 50/100 vision in both eyes with normal visual field testing. His blood pressure is 130/70 and pulse is 68/min. the other physical examinations are normal.",
+   "nct_id": "NCT02627339",
+   "label": 1
+  },
+  {
+   "topic": "17",
+   "note": "A 67-year-old man comes to the clinic with slowly worsening vision in both eyes.  He is not able to drive at night, as the symptoms are worse at night. His pupils are normal in diameter both in the light and darkness. Other medical history is unremarkable.  Ocular examination shows loss of the red reflex and blurry vision.  Acuity testing shows 50/100 vision in both eyes with normal visual field testing. His blood pressure is 130/70 and pulse is 68/min. the other physical examinations are normal.",
+   "nct_id": "NCT00006478",
+   "label": 0
+  },
+  {
+   "topic": "19",
+   "note": "A 7-year-old girl is brought to the emergency department by her parents for generalized rash.  The mother reports that she was playing outside wearing a skirt and felt a sharp pain in her arm while seating on a mat, plying with her doll.  Her mother suspects that something had stung her.   The patient's blood pressure is 75/55 mm Hg and her heart rate is 122/min.  Physical examination shows erythematous, raised plaques over the trunk, extremities, and face.  Lung auscultation reveals bilateral expiratory wheezes.",
+   "nct_id": "NCT03143088",
+   "label": 2
+  },
+  {
+   "topic": "19",
+   "note": "A 7-year-old girl is brought to the emergency department by her parents for generalized rash.  The mother reports that she was playing outside wearing a skirt and felt a sharp pain in her arm while seating on a mat, plying with her doll.  Her mother suspects that something had stung her.   The patient's blood pressure is 75/55 mm Hg and her heart rate is 122/min.  Physical examination shows erythematous, raised plaques over the trunk, extremities, and face.  Lung auscultation reveals bilateral expiratory wheezes.",
+   "nct_id": "NCT00494624",
+   "label": 2
+  },
+  {
+   "topic": "19",
+   "note": "A 7-year-old girl is brought to the emergency department by her parents for generalized rash.  The mother reports that she was playing outside wearing a skirt and felt a sharp pain in her arm while seating on a mat, plying with her doll.  Her mother suspects that something had stung her.   The patient's blood pressure is 75/55 mm Hg and her heart rate is 122/min.  Physical examination shows erythematous, raised plaques over the trunk, extremities, and face.  Lung auscultation reveals bilateral expiratory wheezes.",
+   "nct_id": "NCT03836534",
+   "label": 1
+  },
+  {
+   "topic": "19",
+   "note": "A 7-year-old girl is brought to the emergency department by her parents for generalized rash.  The mother reports that she was playing outside wearing a skirt and felt a sharp pain in her arm while seating on a mat, plying with her doll.  Her mother suspects that something had stung her.   The patient's blood pressure is 75/55 mm Hg and her heart rate is 122/min.  Physical examination shows erythematous, raised plaques over the trunk, extremities, and face.  Lung auscultation reveals bilateral expiratory wheezes.",
+   "nct_id": "NCT04584034",
+   "label": 1
+  },
+  {
+   "topic": "19",
+   "note": "A 7-year-old girl is brought to the emergency department by her parents for generalized rash.  The mother reports that she was playing outside wearing a skirt and felt a sharp pain in her arm while seating on a mat, plying with her doll.  Her mother suspects that something had stung her.   The patient's blood pressure is 75/55 mm Hg and her heart rate is 122/min.  Physical examination shows erythematous, raised plaques over the trunk, extremities, and face.  Lung auscultation reveals bilateral expiratory wheezes.",
+   "nct_id": "NCT00284128",
+   "label": 0
+  },
+  {
+   "topic": "20",
+   "note": "A 49-year-old man comes to the office because of the bulging in his groin.  Physical examination shows a swelling above the inguinal ligament. When the patient is asked to cough, the size of the bulge increases.  His medical history is significant for mild dyslipidemia, which is under control by lifestyle modifications. He does not smoke, but drinks alcohol occasionally. His vital signs and other physical examinations are unremarkable. He is referred to a surgeon and scheduled to undergo elective laparoscopic hernia repair.",
+   "nct_id": "NCT04838028",
+   "label": 2
+  },
+  {
+   "topic": "20",
+   "note": "A 49-year-old man comes to the office because of the bulging in his groin.  Physical examination shows a swelling above the inguinal ligament. When the patient is asked to cough, the size of the bulge increases.  His medical history is significant for mild dyslipidemia, which is under control by lifestyle modifications. He does not smoke, but drinks alcohol occasionally. His vital signs and other physical examinations are unremarkable. He is referred to a surgeon and scheduled to undergo elective laparoscopic hernia repair.",
+   "nct_id": "NCT02561910",
+   "label": 2
+  },
+  {
+   "topic": "20",
+   "note": "A 49-year-old man comes to the office because of the bulging in his groin.  Physical examination shows a swelling above the inguinal ligament. When the patient is asked to cough, the size of the bulge increases.  His medical history is significant for mild dyslipidemia, which is under control by lifestyle modifications. He does not smoke, but drinks alcohol occasionally. His vital signs and other physical examinations are unremarkable. He is referred to a surgeon and scheduled to undergo elective laparoscopic hernia repair.",
+   "nct_id": "NCT02799589",
+   "label": 1
+  },
+  {
+   "topic": "20",
+   "note": "A 49-year-old man comes to the office because of the bulging in his groin.  Physical examination shows a swelling above the inguinal ligament. When the patient is asked to cough, the size of the bulge increases.  His medical history is significant for mild dyslipidemia, which is under control by lifestyle modifications. He does not smoke, but drinks alcohol occasionally. His vital signs and other physical examinations are unremarkable. He is referred to a surgeon and scheduled to undergo elective laparoscopic hernia repair.",
+   "nct_id": "NCT00934388",
+   "label": 1
+  },
+  {
+   "topic": "20",
+   "note": "A 49-year-old man comes to the office because of the bulging in his groin.  Physical examination shows a swelling above the inguinal ligament. When the patient is asked to cough, the size of the bulge increases.  His medical history is significant for mild dyslipidemia, which is under control by lifestyle modifications. He does not smoke, but drinks alcohol occasionally. His vital signs and other physical examinations are unremarkable. He is referred to a surgeon and scheduled to undergo elective laparoscopic hernia repair.",
+   "nct_id": "NCT00001190",
+   "label": 0
+  },
+  {
+   "topic": "24",
+   "note": "A 4-year-old boy comes to the office for the follow up of his confirmed oculocutaneous albinism.  The patient was born at 38 weeks gestation with no complications.  Vital signs are normal.  Weight and height are at the 50th percentile.  On examination, iris transillumination is present, and there are no apparent foveae on funduscopic examination.  Optic nerves are small and gray.  All the hairs including eyebrows and lashes are white.",
+   "nct_id": "NCT02582164",
+   "label": 2
+  },
+  {
+   "topic": "24",
+   "note": "A 4-year-old boy comes to the office for the follow up of his confirmed oculocutaneous albinism.  The patient was born at 38 weeks gestation with no complications.  Vital signs are normal.  Weight and height are at the 50th percentile.  On examination, iris transillumination is present, and there are no apparent foveae on funduscopic examination.  Optic nerves are small and gray.  All the hairs including eyebrows and lashes are white.",
+   "nct_id": "NCT00005917",
+   "label": 2
+  },
+  {
+   "topic": "24",
+   "note": "A 4-year-old boy comes to the office for the follow up of his confirmed oculocutaneous albinism.  The patient was born at 38 weeks gestation with no complications.  Vital signs are normal.  Weight and height are at the 50th percentile.  On examination, iris transillumination is present, and there are no apparent foveae on funduscopic examination.  Optic nerves are small and gray.  All the hairs including eyebrows and lashes are white.",
+   "nct_id": "NCT04495218",
+   "label": 1
+  },
+  {
+   "topic": "24",
+   "note": "A 4-year-old boy comes to the office for the follow up of his confirmed oculocutaneous albinism.  The patient was born at 38 weeks gestation with no complications.  Vital signs are normal.  Weight and height are at the 50th percentile.  On examination, iris transillumination is present, and there are no apparent foveae on funduscopic examination.  Optic nerves are small and gray.  All the hairs including eyebrows and lashes are white.",
+   "nct_id": "NCT04193592",
+   "label": 1
+  },
+  {
+   "topic": "24",
+   "note": "A 4-year-old boy comes to the office for the follow up of his confirmed oculocutaneous albinism.  The patient was born at 38 weeks gestation with no complications.  Vital signs are normal.  Weight and height are at the 50th percentile.  On examination, iris transillumination is present, and there are no apparent foveae on funduscopic examination.  Optic nerves are small and gray.  All the hairs including eyebrows and lashes are white.",
+   "nct_id": "NCT01442350",
+   "label": 0
+  },
+  {
+   "topic": "25",
+   "note": "A 50-year-old woman comes to the clinic with intermittent ear discharge and sense of hearing loss on her left ear.  Past medical history is significant for obesity, hyperlipidemia, and diabetes mellitus.  Her medications include Metformin, Atorvastatin and Vit D supplement. Vital signs are normal. BMI is 37. Otoscopy shows a small perforation in the left tympanic membrane and a pearly mass behind the membrane.  Conduction hearing loss is noted in the left ear.  The remainder of the ear, nose, and throat examination is normal.",
+   "nct_id": "NCT02842359",
+   "label": 2
+  },
+  {
+   "topic": "25",
+   "note": "A 50-year-old woman comes to the clinic with intermittent ear discharge and sense of hearing loss on her left ear.  Past medical history is significant for obesity, hyperlipidemia, and diabetes mellitus.  Her medications include Metformin, Atorvastatin and Vit D supplement. Vital signs are normal. BMI is 37. Otoscopy shows a small perforation in the left tympanic membrane and a pearly mass behind the membrane.  Conduction hearing loss is noted in the left ear.  The remainder of the ear, nose, and throat examination is normal.",
+   "nct_id": "NCT04407234",
+   "label": 2
+  },
+  {
+   "topic": "25",
+   "note": "A 50-year-old woman comes to the clinic with intermittent ear discharge and sense of hearing loss on her left ear.  Past medical history is significant for obesity, hyperlipidemia, and diabetes mellitus.  Her medications include Metformin, Atorvastatin and Vit D supplement. Vital signs are normal. BMI is 37. Otoscopy shows a small perforation in the left tympanic membrane and a pearly mass behind the membrane.  Conduction hearing loss is noted in the left ear.  The remainder of the ear, nose, and throat examination is normal.",
+   "nct_id": "NCT00797069",
+   "label": 1
+  },
+  {
+   "topic": "25",
+   "note": "A 50-year-old woman comes to the clinic with intermittent ear discharge and sense of hearing loss on her left ear.  Past medical history is significant for obesity, hyperlipidemia, and diabetes mellitus.  Her medications include Metformin, Atorvastatin and Vit D supplement. Vital signs are normal. BMI is 37. Otoscopy shows a small perforation in the left tympanic membrane and a pearly mass behind the membrane.  Conduction hearing loss is noted in the left ear.  The remainder of the ear, nose, and throat examination is normal.",
+   "nct_id": "NCT03610776",
+   "label": 1
+  },
+  {
+   "topic": "25",
+   "note": "A 50-year-old woman comes to the clinic with intermittent ear discharge and sense of hearing loss on her left ear.  Past medical history is significant for obesity, hyperlipidemia, and diabetes mellitus.  Her medications include Metformin, Atorvastatin and Vit D supplement. Vital signs are normal. BMI is 37. Otoscopy shows a small perforation in the left tympanic membrane and a pearly mass behind the membrane.  Conduction hearing loss is noted in the left ear.  The remainder of the ear, nose, and throat examination is normal.",
+   "nct_id": "NCT01944501",
+   "label": 0
+  },
+  {
+   "topic": "27",
+   "note": "A 31-year-old woman comes to the office due to 3 days of rash on her left arm.  The lesion is mildly pruritic but not painful.  She is otherwise healthy and occasionally takes ibuprofen during the first few days of her menstrual period.  Temperature is 37 C, blood pressure is 110/75 mm Hg, and pulse is 95/min. The lesion is like a target sign known as erythema migrans. She recently went for an adventure trip in New Hampshire. The patient is diagnosed with Lyme disease.",
+   "nct_id": "NCT03873974",
+   "label": 2
+  },
+  {
+   "topic": "27",
+   "note": "A 31-year-old woman comes to the office due to 3 days of rash on her left arm.  The lesion is mildly pruritic but not painful.  She is otherwise healthy and occasionally takes ibuprofen during the first few days of her menstrual period.  Temperature is 37 C, blood pressure is 110/75 mm Hg, and pulse is 95/min. The lesion is like a target sign known as erythema migrans. She recently went for an adventure trip in New Hampshire. The patient is diagnosed with Lyme disease.",
+   "nct_id": "NCT01368341",
+   "label": 2
+  },
+  {
+   "topic": "27",
+   "note": "A 31-year-old woman comes to the office due to 3 days of rash on her left arm.  The lesion is mildly pruritic but not painful.  She is otherwise healthy and occasionally takes ibuprofen during the first few days of her menstrual period.  Temperature is 37 C, blood pressure is 110/75 mm Hg, and pulse is 95/min. The lesion is like a target sign known as erythema migrans. She recently went for an adventure trip in New Hampshire. The patient is diagnosed with Lyme disease.",
+   "nct_id": "NCT03723044",
+   "label": 1
+  },
+  {
+   "topic": "27",
+   "note": "A 31-year-old woman comes to the office due to 3 days of rash on her left arm.  The lesion is mildly pruritic but not painful.  She is otherwise healthy and occasionally takes ibuprofen during the first few days of her menstrual period.  Temperature is 37 C, blood pressure is 110/75 mm Hg, and pulse is 95/min. The lesion is like a target sign known as erythema migrans. She recently went for an adventure trip in New Hampshire. The patient is diagnosed with Lyme disease.",
+   "nct_id": "NCT03201042",
+   "label": 1
+  },
+  {
+   "topic": "27",
+   "note": "A 31-year-old woman comes to the office due to 3 days of rash on her left arm.  The lesion is mildly pruritic but not painful.  She is otherwise healthy and occasionally takes ibuprofen during the first few days of her menstrual period.  Temperature is 37 C, blood pressure is 110/75 mm Hg, and pulse is 95/min. The lesion is like a target sign known as erythema migrans. She recently went for an adventure trip in New Hampshire. The patient is diagnosed with Lyme disease.",
+   "nct_id": "NCT00692484",
+   "label": 0
+  },
+  {
+   "topic": "28",
+   "note": "A 23-year-old woman comes to the emergency department with a history of nosebleeds lasting for 1 hour. She has a history of heavy menses as well as occasional gum bleeding following dental procedures. Her mother also has a history of menorrhagia. Laboratory tests reveal increased bleeding time and slightly increased partial thromboplastin time. She has no other medical conditions and is otherwise healthy. Her coagulation study shows CB = 0.30 IU/mL and FVIII:C = 0.37 IU/mL. She is not smoking or using any kind of illicit drugs. She uses alcohol occasionally and is in ra elationship with her boyfriend for the past 2 years.",
+   "nct_id": "NCT04279288",
+   "label": 2
+  },
+  {
+   "topic": "28",
+   "note": "A 23-year-old woman comes to the emergency department with a history of nosebleeds lasting for 1 hour. She has a history of heavy menses as well as occasional gum bleeding following dental procedures. Her mother also has a history of menorrhagia. Laboratory tests reveal increased bleeding time and slightly increased partial thromboplastin time. She has no other medical conditions and is otherwise healthy. Her coagulation study shows CB = 0.30 IU/mL and FVIII:C = 0.37 IU/mL. She is not smoking or using any kind of illicit drugs. She uses alcohol occasionally and is in ra elationship with her boyfriend for the past 2 years.",
+   "nct_id": "NCT01883778",
+   "label": 2
+  },
+  {
+   "topic": "28",
+   "note": "A 23-year-old woman comes to the emergency department with a history of nosebleeds lasting for 1 hour. She has a history of heavy menses as well as occasional gum bleeding following dental procedures. Her mother also has a history of menorrhagia. Laboratory tests reveal increased bleeding time and slightly increased partial thromboplastin time. She has no other medical conditions and is otherwise healthy. Her coagulation study shows CB = 0.30 IU/mL and FVIII:C = 0.37 IU/mL. She is not smoking or using any kind of illicit drugs. She uses alcohol occasionally and is in ra elationship with her boyfriend for the past 2 years.",
+   "nct_id": "NCT03648190",
+   "label": 1
+  },
+  {
+   "topic": "28",
+   "note": "A 23-year-old woman comes to the emergency department with a history of nosebleeds lasting for 1 hour. She has a history of heavy menses as well as occasional gum bleeding following dental procedures. Her mother also has a history of menorrhagia. Laboratory tests reveal increased bleeding time and slightly increased partial thromboplastin time. She has no other medical conditions and is otherwise healthy. Her coagulation study shows CB = 0.30 IU/mL and FVIII:C = 0.37 IU/mL. She is not smoking or using any kind of illicit drugs. She uses alcohol occasionally and is in ra elationship with her boyfriend for the past 2 years.",
+   "nct_id": "NCT02183155",
+   "label": 1
+  },
+  {
+   "topic": "28",
+   "note": "A 23-year-old woman comes to the emergency department with a history of nosebleeds lasting for 1 hour. She has a history of heavy menses as well as occasional gum bleeding following dental procedures. Her mother also has a history of menorrhagia. Laboratory tests reveal increased bleeding time and slightly increased partial thromboplastin time. She has no other medical conditions and is otherwise healthy. Her coagulation study shows CB = 0.30 IU/mL and FVIII:C = 0.37 IU/mL. She is not smoking or using any kind of illicit drugs. She uses alcohol occasionally and is in ra elationship with her boyfriend for the past 2 years.",
+   "nct_id": "NCT02473653",
+   "label": 0
+  },
+  {
+   "topic": "29",
+   "note": "A 57-year-old man comes to the emergency department due to constipation.  His last bowel movement was 2 days ago. He complains of spending about 30 minutes once attempting to defecate. He also has lower back pain.  There is no history of trauma. The pain is not relieved with over-the-counter pain medications.  His vital signs are within normal limits.  Examination shows low back pain that is worse with back flexion and raising of the legs; it radiates into his left leg.  Pinprick in the perianal area does not cause rapid contraction of the anal sphincter.  The rest of the neurologic examination is normal. He is suspected of Cauda Equina syndrome and referred to a spinal MRI.",
+   "nct_id": "NCT00213356",
+   "label": 2
+  },
+  {
+   "topic": "29",
+   "note": "A 57-year-old man comes to the emergency department due to constipation.  His last bowel movement was 2 days ago. He complains of spending about 30 minutes once attempting to defecate. He also has lower back pain.  There is no history of trauma. The pain is not relieved with over-the-counter pain medications.  His vital signs are within normal limits.  Examination shows low back pain that is worse with back flexion and raising of the legs; it radiates into his left leg.  Pinprick in the perianal area does not cause rapid contraction of the anal sphincter.  The rest of the neurologic examination is normal. He is suspected of Cauda Equina syndrome and referred to a spinal MRI.",
+   "nct_id": "NCT03910335",
+   "label": 2
+  },
+  {
+   "topic": "29",
+   "note": "A 57-year-old man comes to the emergency department due to constipation.  His last bowel movement was 2 days ago. He complains of spending about 30 minutes once attempting to defecate. He also has lower back pain.  There is no history of trauma. The pain is not relieved with over-the-counter pain medications.  His vital signs are within normal limits.  Examination shows low back pain that is worse with back flexion and raising of the legs; it radiates into his left leg.  Pinprick in the perianal area does not cause rapid contraction of the anal sphincter.  The rest of the neurologic examination is normal. He is suspected of Cauda Equina syndrome and referred to a spinal MRI.",
+   "nct_id": "NCT04728685",
+   "label": 1
+  },
+  {
+   "topic": "29",
+   "note": "A 57-year-old man comes to the emergency department due to constipation.  His last bowel movement was 2 days ago. He complains of spending about 30 minutes once attempting to defecate. He also has lower back pain.  There is no history of trauma. The pain is not relieved with over-the-counter pain medications.  His vital signs are within normal limits.  Examination shows low back pain that is worse with back flexion and raising of the legs; it radiates into his left leg.  Pinprick in the perianal area does not cause rapid contraction of the anal sphincter.  The rest of the neurologic examination is normal. He is suspected of Cauda Equina syndrome and referred to a spinal MRI.",
+   "nct_id": "NCT02493543",
+   "label": 1
+  },
+  {
+   "topic": "29",
+   "note": "A 57-year-old man comes to the emergency department due to constipation.  His last bowel movement was 2 days ago. He complains of spending about 30 minutes once attempting to defecate. He also has lower back pain.  There is no history of trauma. The pain is not relieved with over-the-counter pain medications.  His vital signs are within normal limits.  Examination shows low back pain that is worse with back flexion and raising of the legs; it radiates into his left leg.  Pinprick in the perianal area does not cause rapid contraction of the anal sphincter.  The rest of the neurologic examination is normal. He is suspected of Cauda Equina syndrome and referred to a spinal MRI.",
+   "nct_id": "NCT02023476",
+   "label": 0
+  },
+  {
+   "topic": "30",
+   "note": "A 47-year-old woman comes to the office complaining of pain in the calf and knee when she bends down. The pain limits her activity. Her medical history is significant for osteoarthritis, for which she uses nonsteroidal anti-inflammatory drugs (NSAIDs) for the past two years. She is living with her husband and has 3 children. She doesn't smoke but drinks alcohol occasionally. Her vital signs are normal. On physical examination, there is a small effusion in the right knee. The effusion grew a little larger and she developed a tender swelling in the popliteal fossa and calf. Both the pain and swelling worsened as she bent and straightened her knee.",
+   "nct_id": "NCT03483090",
+   "label": 2
+  },
+  {
+   "topic": "30",
+   "note": "A 47-year-old woman comes to the office complaining of pain in the calf and knee when she bends down. The pain limits her activity. Her medical history is significant for osteoarthritis, for which she uses nonsteroidal anti-inflammatory drugs (NSAIDs) for the past two years. She is living with her husband and has 3 children. She doesn't smoke but drinks alcohol occasionally. Her vital signs are normal. On physical examination, there is a small effusion in the right knee. The effusion grew a little larger and she developed a tender swelling in the popliteal fossa and calf. Both the pain and swelling worsened as she bent and straightened her knee.",
+   "nct_id": "NCT03703024",
+   "label": 2
+  },
+  {
+   "topic": "30",
+   "note": "A 47-year-old woman comes to the office complaining of pain in the calf and knee when she bends down. The pain limits her activity. Her medical history is significant for osteoarthritis, for which she uses nonsteroidal anti-inflammatory drugs (NSAIDs) for the past two years. She is living with her husband and has 3 children. She doesn't smoke but drinks alcohol occasionally. Her vital signs are normal. On physical examination, there is a small effusion in the right knee. The effusion grew a little larger and she developed a tender swelling in the popliteal fossa and calf. Both the pain and swelling worsened as she bent and straightened her knee.",
+   "nct_id": "NCT04034394",
+   "label": 1
+  },
+  {
+   "topic": "30",
+   "note": "A 47-year-old woman comes to the office complaining of pain in the calf and knee when she bends down. The pain limits her activity. Her medical history is significant for osteoarthritis, for which she uses nonsteroidal anti-inflammatory drugs (NSAIDs) for the past two years. She is living with her husband and has 3 children. She doesn't smoke but drinks alcohol occasionally. Her vital signs are normal. On physical examination, there is a small effusion in the right knee. The effusion grew a little larger and she developed a tender swelling in the popliteal fossa and calf. Both the pain and swelling worsened as she bent and straightened her knee.",
+   "nct_id": "NCT00979043",
+   "label": 1
+  },
+  {
+   "topic": "30",
+   "note": "A 47-year-old woman comes to the office complaining of pain in the calf and knee when she bends down. The pain limits her activity. Her medical history is significant for osteoarthritis, for which she uses nonsteroidal anti-inflammatory drugs (NSAIDs) for the past two years. She is living with her husband and has 3 children. She doesn't smoke but drinks alcohol occasionally. Her vital signs are normal. On physical examination, there is a small effusion in the right knee. The effusion grew a little larger and she developed a tender swelling in the popliteal fossa and calf. Both the pain and swelling worsened as she bent and straightened her knee.",
+   "nct_id": "NCT03855670",
+   "label": 0
+  },
+  {
+   "topic": "31",
+   "note": "A 25-year-old woman comes to the clinic with her roommate.  The roommate says that the patient has twice fallen asleep while they were talking.  The patient has regularly fallen asleep in the afternoon while reading or watching television but typically feels refreshed after a brief nap.  She also reveals that she sometimes hears a voice prior to falling asleep.  She also complains of some episodes of clumsiness that cause her to drop objects or fall. MSLT showed that the sleep latency was less than 8 min and that the patient enters rapid eye movement (REM) sleep almost immediately.",
+   "nct_id": "NCT04071899",
+   "label": 2
+  },
+  {
+   "topic": "31",
+   "note": "A 25-year-old woman comes to the clinic with her roommate.  The roommate says that the patient has twice fallen asleep while they were talking.  The patient has regularly fallen asleep in the afternoon while reading or watching television but typically feels refreshed after a brief nap.  She also reveals that she sometimes hears a voice prior to falling asleep.  She also complains of some episodes of clumsiness that cause her to drop objects or fall. MSLT showed that the sleep latency was less than 8 min and that the patient enters rapid eye movement (REM) sleep almost immediately.",
+   "nct_id": "NCT04330963",
+   "label": 2
+  },
+  {
+   "topic": "31",
+   "note": "A 25-year-old woman comes to the clinic with her roommate.  The roommate says that the patient has twice fallen asleep while they were talking.  The patient has regularly fallen asleep in the afternoon while reading or watching television but typically feels refreshed after a brief nap.  She also reveals that she sometimes hears a voice prior to falling asleep.  She also complains of some episodes of clumsiness that cause her to drop objects or fall. MSLT showed that the sleep latency was less than 8 min and that the patient enters rapid eye movement (REM) sleep almost immediately.",
+   "nct_id": "NCT02412527",
+   "label": 1
+  },
+  {
+   "topic": "31",
+   "note": "A 25-year-old woman comes to the clinic with her roommate.  The roommate says that the patient has twice fallen asleep while they were talking.  The patient has regularly fallen asleep in the afternoon while reading or watching television but typically feels refreshed after a brief nap.  She also reveals that she sometimes hears a voice prior to falling asleep.  She also complains of some episodes of clumsiness that cause her to drop objects or fall. MSLT showed that the sleep latency was less than 8 min and that the patient enters rapid eye movement (REM) sleep almost immediately.",
+   "nct_id": "NCT03187340",
+   "label": 1
+  },
+  {
+   "topic": "31",
+   "note": "A 25-year-old woman comes to the clinic with her roommate.  The roommate says that the patient has twice fallen asleep while they were talking.  The patient has regularly fallen asleep in the afternoon while reading or watching television but typically feels refreshed after a brief nap.  She also reveals that she sometimes hears a voice prior to falling asleep.  She also complains of some episodes of clumsiness that cause her to drop objects or fall. MSLT showed that the sleep latency was less than 8 min and that the patient enters rapid eye movement (REM) sleep almost immediately.",
+   "nct_id": "NCT00822679",
+   "label": 0
+  },
+  {
+   "topic": "34",
+   "note": "A 17-year-old male comes to the office due to several months of right elbow pain.  The pain is worse with activity and limits his workouts and activities.  He has tried over-the-counter medications with limited relief.  Medical history is notable for eczema, and current medications include a topical hydrocortisone ointment.  He is sexually active with his girlfriend and uses condoms. He does not smoke or drink alcohol. He plays tennis most of the days of the week. The comprehensive evaluation shows pain on the lateral side of the elbow, made worse by pressure applied on the lateral epicondyle of the humerus and when making a fist with the elbow joint straightened. The patient has this pain since last year and had several courses of physical therapy.",
+   "nct_id": "NCT00497913",
+   "label": 2
+  },
+  {
+   "topic": "34",
+   "note": "A 17-year-old male comes to the office due to several months of right elbow pain.  The pain is worse with activity and limits his workouts and activities.  He has tried over-the-counter medications with limited relief.  Medical history is notable for eczema, and current medications include a topical hydrocortisone ointment.  He is sexually active with his girlfriend and uses condoms. He does not smoke or drink alcohol. He plays tennis most of the days of the week. The comprehensive evaluation shows pain on the lateral side of the elbow, made worse by pressure applied on the lateral epicondyle of the humerus and when making a fist with the elbow joint straightened. The patient has this pain since last year and had several courses of physical therapy.",
+   "nct_id": "NCT03820856",
+   "label": 2
+  },
+  {
+   "topic": "34",
+   "note": "A 17-year-old male comes to the office due to several months of right elbow pain.  The pain is worse with activity and limits his workouts and activities.  He has tried over-the-counter medications with limited relief.  Medical history is notable for eczema, and current medications include a topical hydrocortisone ointment.  He is sexually active with his girlfriend and uses condoms. He does not smoke or drink alcohol. He plays tennis most of the days of the week. The comprehensive evaluation shows pain on the lateral side of the elbow, made worse by pressure applied on the lateral epicondyle of the humerus and when making a fist with the elbow joint straightened. The patient has this pain since last year and had several courses of physical therapy.",
+   "nct_id": "NCT01476605",
+   "label": 1
+  },
+  {
+   "topic": "34",
+   "note": "A 17-year-old male comes to the office due to several months of right elbow pain.  The pain is worse with activity and limits his workouts and activities.  He has tried over-the-counter medications with limited relief.  Medical history is notable for eczema, and current medications include a topical hydrocortisone ointment.  He is sexually active with his girlfriend and uses condoms. He does not smoke or drink alcohol. He plays tennis most of the days of the week. The comprehensive evaluation shows pain on the lateral side of the elbow, made worse by pressure applied on the lateral epicondyle of the humerus and when making a fist with the elbow joint straightened. The patient has this pain since last year and had several courses of physical therapy.",
+   "nct_id": "NCT03834077",
+   "label": 1
+  },
+  {
+   "topic": "34",
+   "note": "A 17-year-old male comes to the office due to several months of right elbow pain.  The pain is worse with activity and limits his workouts and activities.  He has tried over-the-counter medications with limited relief.  Medical history is notable for eczema, and current medications include a topical hydrocortisone ointment.  He is sexually active with his girlfriend and uses condoms. He does not smoke or drink alcohol. He plays tennis most of the days of the week. The comprehensive evaluation shows pain on the lateral side of the elbow, made worse by pressure applied on the lateral epicondyle of the humerus and when making a fist with the elbow joint straightened. The patient has this pain since last year and had several courses of physical therapy.",
+   "nct_id": "NCT00410618",
+   "label": 0
+  },
+  {
+   "topic": "36",
+   "note": "A 47-year-old woman comes to the clinic complaining of dizziness.  She also has occasional nausea and ringing in her right ear.  The patient also has difficulty hearing while holding her phone to the left ear, although hearing in her right ear is normal.  The dizziness improves spontaneously, and she feels fine between episodes.  Past medical history is notable for hypothyroidism and low vit D level, for which she is using Levothyroxine and Vit D pearl.  She does not use tobacco or drink alcohol. Physical examination shows sensorineural hearing loss in the left ear. She has only one-man sexual partner and menopaused 2 years ago.",
+   "nct_id": "NCT00013390",
+   "label": 2
+  },
+  {
+   "topic": "36",
+   "note": "A 47-year-old woman comes to the clinic complaining of dizziness.  She also has occasional nausea and ringing in her right ear.  The patient also has difficulty hearing while holding her phone to the left ear, although hearing in her right ear is normal.  The dizziness improves spontaneously, and she feels fine between episodes.  Past medical history is notable for hypothyroidism and low vit D level, for which she is using Levothyroxine and Vit D pearl.  She does not use tobacco or drink alcohol. Physical examination shows sensorineural hearing loss in the left ear. She has only one-man sexual partner and menopaused 2 years ago.",
+   "nct_id": "NCT02358239",
+   "label": 2
+  },
+  {
+   "topic": "36",
+   "note": "A 47-year-old woman comes to the clinic complaining of dizziness.  She also has occasional nausea and ringing in her right ear.  The patient also has difficulty hearing while holding her phone to the left ear, although hearing in her right ear is normal.  The dizziness improves spontaneously, and she feels fine between episodes.  Past medical history is notable for hypothyroidism and low vit D level, for which she is using Levothyroxine and Vit D pearl.  She does not use tobacco or drink alcohol. Physical examination shows sensorineural hearing loss in the left ear. She has only one-man sexual partner and menopaused 2 years ago.",
+   "nct_id": "NCT02532972",
+   "label": 1
+  },
+  {
+   "topic": "36",
+   "note": "A 47-year-old woman comes to the clinic complaining of dizziness.  She also has occasional nausea and ringing in her right ear.  The patient also has difficulty hearing while holding her phone to the left ear, although hearing in her right ear is normal.  The dizziness improves spontaneously, and she feels fine between episodes.  Past medical history is notable for hypothyroidism and low vit D level, for which she is using Levothyroxine and Vit D pearl.  She does not use tobacco or drink alcohol. Physical examination shows sensorineural hearing loss in the left ear. She has only one-man sexual partner and menopaused 2 years ago.",
+   "nct_id": "NCT03855670",
+   "label": 1
+  },
+  {
+   "topic": "36",
+   "note": "A 47-year-old woman comes to the clinic complaining of dizziness.  She also has occasional nausea and ringing in her right ear.  The patient also has difficulty hearing while holding her phone to the left ear, although hearing in her right ear is normal.  The dizziness improves spontaneously, and she feels fine between episodes.  Past medical history is notable for hypothyroidism and low vit D level, for which she is using Levothyroxine and Vit D pearl.  She does not use tobacco or drink alcohol. Physical examination shows sensorineural hearing loss in the left ear. She has only one-man sexual partner and menopaused 2 years ago.",
+   "nct_id": "NCT03177278",
+   "label": 0
+  },
+  {
+   "topic": "37",
+   "note": "A 47-year-old man comes to the office due to weight gain and fatigue.  He is not able to lift heavy objects or climb stairs. Family history is positive for DM type 2 and HTN in his father.  Blood pressure is 165/90 mm Hg and pulse is 85/min.  On physical examination, there is symmetric proximal muscle weakness of the upper and lower extremities.  Fasting plasma glucose level is 138 mg/dL and 24-hour urinary cortisol is twice the upper normal limit.  Further evaluation reveals that high-dose, but not low-dose, dexamethasone suppresses serum cortisol levels.  Serum ACTH levels are high-normal. This patient's findings are consistent with endogenous Cushing Syndrome.",
+   "nct_id": "NCT00682084",
+   "label": 2
+  },
+  {
+   "topic": "37",
+   "note": "A 47-year-old man comes to the office due to weight gain and fatigue.  He is not able to lift heavy objects or climb stairs. Family history is positive for DM type 2 and HTN in his father.  Blood pressure is 165/90 mm Hg and pulse is 85/min.  On physical examination, there is symmetric proximal muscle weakness of the upper and lower extremities.  Fasting plasma glucose level is 138 mg/dL and 24-hour urinary cortisol is twice the upper normal limit.  Further evaluation reveals that high-dose, but not low-dose, dexamethasone suppresses serum cortisol levels.  Serum ACTH levels are high-normal. This patient's findings are consistent with endogenous Cushing Syndrome.",
+   "nct_id": "NCT00004326",
+   "label": 2
+  },
+  {
+   "topic": "37",
+   "note": "A 47-year-old man comes to the office due to weight gain and fatigue.  He is not able to lift heavy objects or climb stairs. Family history is positive for DM type 2 and HTN in his father.  Blood pressure is 165/90 mm Hg and pulse is 85/min.  On physical examination, there is symmetric proximal muscle weakness of the upper and lower extremities.  Fasting plasma glucose level is 138 mg/dL and 24-hour urinary cortisol is twice the upper normal limit.  Further evaluation reveals that high-dose, but not low-dose, dexamethasone suppresses serum cortisol levels.  Serum ACTH levels are high-normal. This patient's findings are consistent with endogenous Cushing Syndrome.",
+   "nct_id": "NCT03817840",
+   "label": 1
+  },
+  {
+   "topic": "37",
+   "note": "A 47-year-old man comes to the office due to weight gain and fatigue.  He is not able to lift heavy objects or climb stairs. Family history is positive for DM type 2 and HTN in his father.  Blood pressure is 165/90 mm Hg and pulse is 85/min.  On physical examination, there is symmetric proximal muscle weakness of the upper and lower extremities.  Fasting plasma glucose level is 138 mg/dL and 24-hour urinary cortisol is twice the upper normal limit.  Further evaluation reveals that high-dose, but not low-dose, dexamethasone suppresses serum cortisol levels.  Serum ACTH levels are high-normal. This patient's findings are consistent with endogenous Cushing Syndrome.",
+   "nct_id": "NCT01371565",
+   "label": 1
+  },
+  {
+   "topic": "37",
+   "note": "A 47-year-old man comes to the office due to weight gain and fatigue.  He is not able to lift heavy objects or climb stairs. Family history is positive for DM type 2 and HTN in his father.  Blood pressure is 165/90 mm Hg and pulse is 85/min.  On physical examination, there is symmetric proximal muscle weakness of the upper and lower extremities.  Fasting plasma glucose level is 138 mg/dL and 24-hour urinary cortisol is twice the upper normal limit.  Further evaluation reveals that high-dose, but not low-dose, dexamethasone suppresses serum cortisol levels.  Serum ACTH levels are high-normal. This patient's findings are consistent with endogenous Cushing Syndrome.",
+   "nct_id": "NCT01617733",
+   "label": 0
+  },
+  {
+   "topic": "43",
+   "note": "A 27-year-old woman comes to the dermatology clinic with skin rash and oral ulcers.  The rashes are mildly itchy. The patient has no other medical conditions and takes no medications.  Vital signs are normal.  On examination, there are pink papules symmetrically distributed over the anterior surfaces of the shins and ankles. There are some white ulcerated papules on her buccal mucosa. She is in relationship with her boyfriend and has only one sexual partner. Her boyfriend uses condoms. She smokes 1 to 2 cigarettes a day and drinks a beer daily. Biopsy reveals prominent hyperkeratosis with a thickened granular layer.  There is an infiltration of mononuclear cells in the superficial dermis that involves the overlying epidermis. The rete ridges have a sawtooth appearance.",
+   "nct_id": "NCT00877409",
+   "label": 2
+  },
+  {
+   "topic": "43",
+   "note": "A 27-year-old woman comes to the dermatology clinic with skin rash and oral ulcers.  The rashes are mildly itchy. The patient has no other medical conditions and takes no medications.  Vital signs are normal.  On examination, there are pink papules symmetrically distributed over the anterior surfaces of the shins and ankles. There are some white ulcerated papules on her buccal mucosa. She is in relationship with her boyfriend and has only one sexual partner. Her boyfriend uses condoms. She smokes 1 to 2 cigarettes a day and drinks a beer daily. Biopsy reveals prominent hyperkeratosis with a thickened granular layer.  There is an infiltration of mononuclear cells in the superficial dermis that involves the overlying epidermis. The rete ridges have a sawtooth appearance.",
+   "nct_id": "NCT03293368",
+   "label": 2
+  },
+  {
+   "topic": "43",
+   "note": "A 27-year-old woman comes to the dermatology clinic with skin rash and oral ulcers.  The rashes are mildly itchy. The patient has no other medical conditions and takes no medications.  Vital signs are normal.  On examination, there are pink papules symmetrically distributed over the anterior surfaces of the shins and ankles. There are some white ulcerated papules on her buccal mucosa. She is in relationship with her boyfriend and has only one sexual partner. Her boyfriend uses condoms. She smokes 1 to 2 cigarettes a day and drinks a beer daily. Biopsy reveals prominent hyperkeratosis with a thickened granular layer.  There is an infiltration of mononuclear cells in the superficial dermis that involves the overlying epidermis. The rete ridges have a sawtooth appearance.",
+   "nct_id": "NCT03963765",
+   "label": 1
+  },
+  {
+   "topic": "43",
+   "note": "A 27-year-old woman comes to the dermatology clinic with skin rash and oral ulcers.  The rashes are mildly itchy. The patient has no other medical conditions and takes no medications.  Vital signs are normal.  On examination, there are pink papules symmetrically distributed over the anterior surfaces of the shins and ankles. There are some white ulcerated papules on her buccal mucosa. She is in relationship with her boyfriend and has only one sexual partner. Her boyfriend uses condoms. She smokes 1 to 2 cigarettes a day and drinks a beer daily. Biopsy reveals prominent hyperkeratosis with a thickened granular layer.  There is an infiltration of mononuclear cells in the superficial dermis that involves the overlying epidermis. The rete ridges have a sawtooth appearance.",
+   "nct_id": "NCT01192204",
+   "label": 1
+  },
+  {
+   "topic": "43",
+   "note": "A 27-year-old woman comes to the dermatology clinic with skin rash and oral ulcers.  The rashes are mildly itchy. The patient has no other medical conditions and takes no medications.  Vital signs are normal.  On examination, there are pink papules symmetrically distributed over the anterior surfaces of the shins and ankles. There are some white ulcerated papules on her buccal mucosa. She is in relationship with her boyfriend and has only one sexual partner. Her boyfriend uses condoms. She smokes 1 to 2 cigarettes a day and drinks a beer daily. Biopsy reveals prominent hyperkeratosis with a thickened granular layer.  There is an infiltration of mononuclear cells in the superficial dermis that involves the overlying epidermis. The rete ridges have a sawtooth appearance.",
+   "nct_id": "NCT02625454",
+   "label": 0
+  },
+  {
+   "topic": "46",
+   "note": "The patient is a 38-year-old man with cough and body ache that started 3 days ago.  He had fever and chills at the beginning and has low grade fever at the time of visit. He feels tired and sleepy. His body ache and myalgia get better after using Tylenol. The PCR test for Covid is positive. His vital signs are within normal limits with a body temperature of 37.9 C. There is no lymphadenopathy or white exudates in the pharynx.",
+   "nct_id": "NCT04498325",
+   "label": 2
+  },
+  {
+   "topic": "46",
+   "note": "The patient is a 38-year-old man with cough and body ache that started 3 days ago.  He had fever and chills at the beginning and has low grade fever at the time of visit. He feels tired and sleepy. His body ache and myalgia get better after using Tylenol. The PCR test for Covid is positive. His vital signs are within normal limits with a body temperature of 37.9 C. There is no lymphadenopathy or white exudates in the pharynx.",
+   "nct_id": "NCT04847544",
+   "label": 2
+  },
+  {
+   "topic": "46",
+   "note": "The patient is a 38-year-old man with cough and body ache that started 3 days ago.  He had fever and chills at the beginning and has low grade fever at the time of visit. He feels tired and sleepy. His body ache and myalgia get better after using Tylenol. The PCR test for Covid is positive. His vital signs are within normal limits with a body temperature of 37.9 C. There is no lymphadenopathy or white exudates in the pharynx.",
+   "nct_id": "NCT04499378",
+   "label": 1
+  },
+  {
+   "topic": "46",
+   "note": "The patient is a 38-year-old man with cough and body ache that started 3 days ago.  He had fever and chills at the beginning and has low grade fever at the time of visit. He feels tired and sleepy. His body ache and myalgia get better after using Tylenol. The PCR test for Covid is positive. His vital signs are within normal limits with a body temperature of 37.9 C. There is no lymphadenopathy or white exudates in the pharynx.",
+   "nct_id": "NCT04561102",
+   "label": 1
+  },
+  {
+   "topic": "46",
+   "note": "The patient is a 38-year-old man with cough and body ache that started 3 days ago.  He had fever and chills at the beginning and has low grade fever at the time of visit. He feels tired and sleepy. His body ache and myalgia get better after using Tylenol. The PCR test for Covid is positive. His vital signs are within normal limits with a body temperature of 37.9 C. There is no lymphadenopathy or white exudates in the pharynx.",
+   "nct_id": "NCT00001918",
+   "label": 0
+  },
+  {
+   "topic": "47",
+   "note": "A 41-year-old woman comes to the dermatology clinic complaining of facial redness, especially on her forehead and cheeks. She noticed that the redness gets worse in the summer and after sun exposure. She is otherwise healthy. On physical examination, she has multiple papules and pustules present on her forehead, cheeks, and nose on a background of erythema and telangiectasias. There are no other lesions or nodules. The patient is married and has 2 children who are 5 and 9 years old. She has IUD and doesn't wish to have more kids. She does not smoke or drink alcohol. Her vital signs are normal, and BMI is 21.",
+   "nct_id": "NCT00855595",
+   "label": 2
+  },
+  {
+   "topic": "47",
+   "note": "A 41-year-old woman comes to the dermatology clinic complaining of facial redness, especially on her forehead and cheeks. She noticed that the redness gets worse in the summer and after sun exposure. She is otherwise healthy. On physical examination, she has multiple papules and pustules present on her forehead, cheeks, and nose on a background of erythema and telangiectasias. There are no other lesions or nodules. The patient is married and has 2 children who are 5 and 9 years old. She has IUD and doesn't wish to have more kids. She does not smoke or drink alcohol. Her vital signs are normal, and BMI is 21.",
+   "nct_id": "NCT01426269",
+   "label": 2
+  },
+  {
+   "topic": "47",
+   "note": "A 41-year-old woman comes to the dermatology clinic complaining of facial redness, especially on her forehead and cheeks. She noticed that the redness gets worse in the summer and after sun exposure. She is otherwise healthy. On physical examination, she has multiple papules and pustules present on her forehead, cheeks, and nose on a background of erythema and telangiectasias. There are no other lesions or nodules. The patient is married and has 2 children who are 5 and 9 years old. She has IUD and doesn't wish to have more kids. She does not smoke or drink alcohol. Her vital signs are normal, and BMI is 21.",
+   "nct_id": "NCT01125930",
+   "label": 1
+  },
+  {
+   "topic": "47",
+   "note": "A 41-year-old woman comes to the dermatology clinic complaining of facial redness, especially on her forehead and cheeks. She noticed that the redness gets worse in the summer and after sun exposure. She is otherwise healthy. On physical examination, she has multiple papules and pustules present on her forehead, cheeks, and nose on a background of erythema and telangiectasias. There are no other lesions or nodules. The patient is married and has 2 children who are 5 and 9 years old. She has IUD and doesn't wish to have more kids. She does not smoke or drink alcohol. Her vital signs are normal, and BMI is 21.",
+   "nct_id": "NCT02075671",
+   "label": 1
+  },
+  {
+   "topic": "47",
+   "note": "A 41-year-old woman comes to the dermatology clinic complaining of facial redness, especially on her forehead and cheeks. She noticed that the redness gets worse in the summer and after sun exposure. She is otherwise healthy. On physical examination, she has multiple papules and pustules present on her forehead, cheeks, and nose on a background of erythema and telangiectasias. There are no other lesions or nodules. The patient is married and has 2 children who are 5 and 9 years old. She has IUD and doesn't wish to have more kids. She does not smoke or drink alcohol. Her vital signs are normal, and BMI is 21.",
+   "nct_id": "NCT02793791",
+   "label": 0
+  },
+  {
+   "topic": "48",
+   "note": "A 20-year-old man comes to the emergency due to bleeding after a tooth extraction.  The bleeding has persisted for approximately 30 minutes despite constant direct pressure.  He is a known case of Hemophilia type A treated with FVIII. Blood pressure is 95/60 mm Hg and pulse is 105/min. His weight is 70 Kg. Family history is positive for Hemophilia type A in his maternal uncle. He also has a lipoma on his left arm which he plans to remove surgically. His FVIII activity is 40%.",
+   "nct_id": "NCT00629837",
+   "label": 2
+  },
+  {
+   "topic": "48",
+   "note": "A 20-year-old man comes to the emergency due to bleeding after a tooth extraction.  The bleeding has persisted for approximately 30 minutes despite constant direct pressure.  He is a known case of Hemophilia type A treated with FVIII. Blood pressure is 95/60 mm Hg and pulse is 105/min. His weight is 70 Kg. Family history is positive for Hemophilia type A in his maternal uncle. He also has a lipoma on his left arm which he plans to remove surgically. His FVIII activity is 40%.",
+   "nct_id": "NCT03815318",
+   "label": 2
+  },
+  {
+   "topic": "48",
+   "note": "A 20-year-old man comes to the emergency due to bleeding after a tooth extraction.  The bleeding has persisted for approximately 30 minutes despite constant direct pressure.  He is a known case of Hemophilia type A treated with FVIII. Blood pressure is 95/60 mm Hg and pulse is 105/min. His weight is 70 Kg. Family history is positive for Hemophilia type A in his maternal uncle. He also has a lipoma on his left arm which he plans to remove surgically. His FVIII activity is 40%.",
+   "nct_id": "NCT03154437",
+   "label": 1
+  },
+  {
+   "topic": "48",
+   "note": "A 20-year-old man comes to the emergency due to bleeding after a tooth extraction.  The bleeding has persisted for approximately 30 minutes despite constant direct pressure.  He is a known case of Hemophilia type A treated with FVIII. Blood pressure is 95/60 mm Hg and pulse is 105/min. His weight is 70 Kg. Family history is positive for Hemophilia type A in his maternal uncle. He also has a lipoma on his left arm which he plans to remove surgically. His FVIII activity is 40%.",
+   "nct_id": "NCT03734588",
+   "label": 1
+  },
+  {
+   "topic": "48",
+   "note": "A 20-year-old man comes to the emergency due to bleeding after a tooth extraction.  The bleeding has persisted for approximately 30 minutes despite constant direct pressure.  He is a known case of Hemophilia type A treated with FVIII. Blood pressure is 95/60 mm Hg and pulse is 105/min. His weight is 70 Kg. Family history is positive for Hemophilia type A in his maternal uncle. He also has a lipoma on his left arm which he plans to remove surgically. His FVIII activity is 40%.",
+   "nct_id": "NCT03005912",
+   "label": 0
+  },
+  {
+   "topic": "49",
+   "note": "A 50-year-old woman comes to the clinic complaining of difficulty swallowing both liquids and solid foods, as well as occasional cough while eating.  She also has difficulty lifting her arms above her head and getting up from a chair. The weakness seems to get worse gradually. The patient has no prior medical problems and takes no medications.  Vital signs are normal.  Physical examination shows an erythematous rash on the upper eyelids. There are some red papules over joints of her hands. The rest of the physical examination is unremarkable. Antinuclear antibodies, anti-Jo-1 antibodies and anti-MDA5 antibody are positive.  Muscle biopsy shows perifascicular inflammation and atrophy of the fascicle and surrounding blood vessels.",
+   "nct_id": "NCT01651975",
+   "label": 2
+  },
+  {
+   "topic": "49",
+   "note": "A 50-year-old woman comes to the clinic complaining of difficulty swallowing both liquids and solid foods, as well as occasional cough while eating.  She also has difficulty lifting her arms above her head and getting up from a chair. The weakness seems to get worse gradually. The patient has no prior medical problems and takes no medications.  Vital signs are normal.  Physical examination shows an erythematous rash on the upper eyelids. There are some red papules over joints of her hands. The rest of the physical examination is unremarkable. Antinuclear antibodies, anti-Jo-1 antibodies and anti-MDA5 antibody are positive.  Muscle biopsy shows perifascicular inflammation and atrophy of the fascicle and surrounding blood vessels.",
+   "nct_id": "NCT01419886",
+   "label": 2
+  },
+  {
+   "topic": "49",
+   "note": "A 50-year-old woman comes to the clinic complaining of difficulty swallowing both liquids and solid foods, as well as occasional cough while eating.  She also has difficulty lifting her arms above her head and getting up from a chair. The weakness seems to get worse gradually. The patient has no prior medical problems and takes no medications.  Vital signs are normal.  Physical examination shows an erythematous rash on the upper eyelids. There are some red papules over joints of her hands. The rest of the physical examination is unremarkable. Antinuclear antibodies, anti-Jo-1 antibodies and anti-MDA5 antibody are positive.  Muscle biopsy shows perifascicular inflammation and atrophy of the fascicle and surrounding blood vessels.",
+   "nct_id": "NCT00475943",
+   "label": 1
+  },
+  {
+   "topic": "49",
+   "note": "A 50-year-old woman comes to the clinic complaining of difficulty swallowing both liquids and solid foods, as well as occasional cough while eating.  She also has difficulty lifting her arms above her head and getting up from a chair. The weakness seems to get worse gradually. The patient has no prior medical problems and takes no medications.  Vital signs are normal.  Physical examination shows an erythematous rash on the upper eyelids. There are some red papules over joints of her hands. The rest of the physical examination is unremarkable. Antinuclear antibodies, anti-Jo-1 antibodies and anti-MDA5 antibody are positive.  Muscle biopsy shows perifascicular inflammation and atrophy of the fascicle and surrounding blood vessels.",
+   "nct_id": "NCT03981744",
+   "label": 1
+  },
+  {
+   "topic": "49",
+   "note": "A 50-year-old woman comes to the clinic complaining of difficulty swallowing both liquids and solid foods, as well as occasional cough while eating.  She also has difficulty lifting her arms above her head and getting up from a chair. The weakness seems to get worse gradually. The patient has no prior medical problems and takes no medications.  Vital signs are normal.  Physical examination shows an erythematous rash on the upper eyelids. There are some red papules over joints of her hands. The rest of the physical examination is unremarkable. Antinuclear antibodies, anti-Jo-1 antibodies and anti-MDA5 antibody are positive.  Muscle biopsy shows perifascicular inflammation and atrophy of the fascicle and surrounding blood vessels.",
+   "nct_id": "NCT03639727",
+   "label": 0
+  },
+  {
+   "topic": "50",
+   "note": "A 70-year-old man comes to the office accompanied by his wife.  The patient has experienced progressive memory loss over the last years.  He needs help with some of his routine activities, such as paying bills.  The patient's wife says, \"He used to be such an independent person, but now he needs help with many things, even finding direction to home!\"  Medical history includes hypertension, hyperlipidemia, and type 2 diabetes mellitus.  Family history includes Alzheimer disease in his father.  MRI reveals diffuse cortical and hippocampal atrophy. The diagnosis of AD is made using the National Institute on Aging and the Alzheimer's Association (NIA-AA) criteria.",
+   "nct_id": "NCT01435551",
+   "label": 2
+  },
+  {
+   "topic": "50",
+   "note": "A 70-year-old man comes to the office accompanied by his wife.  The patient has experienced progressive memory loss over the last years.  He needs help with some of his routine activities, such as paying bills.  The patient's wife says, \"He used to be such an independent person, but now he needs help with many things, even finding direction to home!\"  Medical history includes hypertension, hyperlipidemia, and type 2 diabetes mellitus.  Family history includes Alzheimer disease in his father.  MRI reveals diffuse cortical and hippocampal atrophy. The diagnosis of AD is made using the National Institute on Aging and the Alzheimer's Association (NIA-AA) criteria.",
+   "nct_id": "NCT01315639",
+   "label": 2
+  },
+  {
+   "topic": "50",
+   "note": "A 70-year-old man comes to the office accompanied by his wife.  The patient has experienced progressive memory loss over the last years.  He needs help with some of his routine activities, such as paying bills.  The patient's wife says, \"He used to be such an independent person, but now he needs help with many things, even finding direction to home!\"  Medical history includes hypertension, hyperlipidemia, and type 2 diabetes mellitus.  Family history includes Alzheimer disease in his father.  MRI reveals diffuse cortical and hippocampal atrophy. The diagnosis of AD is made using the National Institute on Aging and the Alzheimer's Association (NIA-AA) criteria.",
+   "nct_id": "NCT02187276",
+   "label": 1
+  },
+  {
+   "topic": "50",
+   "note": "A 70-year-old man comes to the office accompanied by his wife.  The patient has experienced progressive memory loss over the last years.  He needs help with some of his routine activities, such as paying bills.  The patient's wife says, \"He used to be such an independent person, but now he needs help with many things, even finding direction to home!\"  Medical history includes hypertension, hyperlipidemia, and type 2 diabetes mellitus.  Family history includes Alzheimer disease in his father.  MRI reveals diffuse cortical and hippocampal atrophy. The diagnosis of AD is made using the National Institute on Aging and the Alzheimer's Association (NIA-AA) criteria.",
+   "nct_id": "NCT04794634",
+   "label": 1
+  },
+  {
+   "topic": "50",
+   "note": "A 70-year-old man comes to the office accompanied by his wife.  The patient has experienced progressive memory loss over the last years.  He needs help with some of his routine activities, such as paying bills.  The patient's wife says, \"He used to be such an independent person, but now he needs help with many things, even finding direction to home!\"  Medical history includes hypertension, hyperlipidemia, and type 2 diabetes mellitus.  Family history includes Alzheimer disease in his father.  MRI reveals diffuse cortical and hippocampal atrophy. The diagnosis of AD is made using the National Institute on Aging and the Alzheimer's Association (NIA-AA) criteria.",
+   "nct_id": "NCT00710138",
+   "label": 0
+  }
+ ]
+}

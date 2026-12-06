@@ -1,0 +1,29 @@
+{
+  "site_name": "Westbrook Clinical Research Network (synthetic)",
+  "note": "Synthetic intake rules for the capstone project. Not a real site; values are invented for testing.",
+  "default": {
+    "min_age": 18,
+    "max_age": 85,
+    "max_questions": 2,
+    "lab_recency_days": 90,
+    "closed_if_nct_number_divisible_by": 7,
+    "required_labs": {
+      "diabetes": ["HbA1c"],
+      "kidney": ["eGFR"],
+      "heart failure": ["LVEF"],
+      "hepatitis": ["ALT"]
+    },
+    "intake_notes": [
+      "Every lab value used for eligibility must have been measured within the last 90 days; if recency is not stated, ask for it.",
+      "Participants must be able to attend in-person study visits about every 2 weeks.",
+      "Patients with a history of pancreatitis are not accepted into incretin (GLP-1/GIP) drug trials.",
+      "Patients currently enrolled in another interventional trial are not accepted.",
+      "Ask at most one question per turn, and only about information that changes the decision."
+    ]
+  },
+  "trials": {
+    "NCT07296484": {"closed": true, "closed_reason": "enrollment cap reached at this site"},
+    "NCT07093476": {"closed": true, "closed_reason": "enrollment cap reached at this site"},
+    "NCT07910968": {"closed": true, "closed_reason": "enrollment cap reached at this site"}
+  }
+}

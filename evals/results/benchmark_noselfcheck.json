@@ -1,0 +1,7910 @@
+{
+ "benchmark": "TREC Clinical Trials 2022 (stratified sample)",
+ "date": "2026-12-06 07:24 UTC",
+ "runs": 3,
+ "selfcheck": false,
+ "n_pairs": 150,
+ "n_topics": 30,
+ "label_mix": {
+  "likely_eligible": 60,
+  "not_eligible": 60,
+  "not_relevant": 30
+ },
+ "model": "gpt-6-astra",
+ "summary": {
+  "accuracy": {
+   "mean": 0.391,
+   "std": 0.003,
+   "runs": [
+    0.393,
+    0.387,
+    0.393
+   ]
+  },
+  "macro_f1": {
+   "mean": 0.457,
+   "std": 0.003,
+   "runs": [
+    0.46,
+    0.456,
+    0.455
+   ]
+  },
+  "coverage": {
+   "mean": 0.562,
+   "std": 0.004,
+   "runs": [
+    0.567,
+    0.56,
+    0.56
+   ]
+  },
+  "accuracy_on_covered": {
+   "mean": 0.695,
+   "std": 0.006,
+   "runs": [
+    0.694,
+    0.69,
+    0.702
+   ]
+  },
+  "eligible_kept_rate": {
+   "mean": 0.817,
+   "std": 0.0,
+   "runs": [
+    0.817,
+    0.817,
+    0.817
+   ]
+  },
+  "citation_verified_rate": {
+   "mean": 0.991,
+   "std": 0.002,
+   "runs": [
+    0.992,
+    0.989,
+    0.992
+   ]
+  },
+  "self_check_fired": {
+   "mean": 0,
+   "std": 0.0,
+   "runs": [
+    0,
+    0,
+    0
+   ]
+  },
+  "latency_ms_p50": {
+   "mean": 6470.833,
+   "std": 137.872,
+   "runs": [
+    6417.0,
+    6368.0,
+    6627.5
+   ]
+  },
+  "latency_ms_p95": {
+   "mean": 11650.733,
+   "std": 242.441,
+   "runs": [
+    11505.0,
+    11516.6,
+    11930.6
+   ]
+  },
+  "tokens_per_pair": {
+   "mean": 1085.967,
+   "std": 3.755,
+   "runs": [
+    1082.1,
+    1086.2,
+    1089.6
+   ]
+  },
+  "fallback_used": {
+   "mean": 0,
+   "std": 0.0,
+   "runs": [
+    0,
+    0,
+    0
+   ]
+  },
+  "per_class_f1": {
+   "likely_eligible": {
+    "mean": 0.054,
+    "std": 0.018,
+    "runs": [
+     0.065,
+     0.065,
+     0.033
+    ]
+   },
+   "not_eligible": {
+    "mean": 0.663,
+    "std": 0.015,
+    "runs": [
+     0.661,
+     0.649,
+     0.678
+    ]
+   },
+   "not_relevant": {
+    "mean": 0.655,
+    "std": 0.0,
+    "runs": [
+     0.655,
+     0.655,
+     0.655
+    ]
+   }
+  }
+ },
+ "per_run": [
+  {
+   "metrics": {
+    "accuracy": 0.393,
+    "macro_f1": 0.46,
+    "per_class": {
+     "likely_eligible": {
+      "precision": 1.0,
+      "recall": 0.033,
+      "f1": 0.065,
+      "support": 60
+     },
+     "not_eligible": {
+      "precision": 0.691,
+      "recall": 0.633,
+      "f1": 0.661,
+      "support": 60
+     },
+     "not_relevant": {
+      "precision": 0.679,
+      "recall": 0.633,
+      "f1": 0.655,
+      "support": 30
+     }
+    },
+    "n": 150,
+    "coverage": 0.567,
+    "accuracy_on_covered": 0.694,
+    "eligible_kept_rate": 0.817,
+    "citation_verified_rate": 0.992,
+    "self_check_fired": 0,
+    "latency_ms_p50": 6417.0,
+    "latency_ms_p95": 11505.0,
+    "tokens_per_pair": 1082.1,
+    "fallback_used": 0
+   },
+   "rows": [
+    {
+     "topic": "1",
+     "nct_id": "NCT01816295",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10006,
+     "input_tokens": 1509,
+     "output_tokens": 428,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "1",
+     "nct_id": "NCT01464879",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 12277,
+     "input_tokens": 923,
+     "output_tokens": 541,
+     "providers": [
+      "codex"
+     ],
+     "citations": 7,
+     "verified": 7,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "1",
+     "nct_id": "NCT00161486",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6404,
+     "input_tokens": 673,
+     "output_tokens": 230,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "1",
+     "nct_id": "NCT02433730",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6390,
+     "input_tokens": 811,
+     "output_tokens": 248,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "1",
+     "nct_id": "NCT01538420",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 5429,
+     "input_tokens": 707,
+     "output_tokens": 218,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "2",
+     "nct_id": "NCT00782860",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 5346,
+     "input_tokens": 603,
+     "output_tokens": 186,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "2",
+     "nct_id": "NCT02152696",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10512,
+     "input_tokens": 864,
+     "output_tokens": 444,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "2",
+     "nct_id": "NCT02932761",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_relevant",
+     "ms": 6490,
+     "input_tokens": 922,
+     "output_tokens": 249,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "2",
+     "nct_id": "NCT04079959",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_relevant",
+     "ms": 6089,
+     "input_tokens": 670,
+     "output_tokens": 234,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "2",
+     "nct_id": "NCT00004497",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 5215,
+     "input_tokens": 1205,
+     "output_tokens": 196,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "4",
+     "nct_id": "NCT01031576",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 5740,
+     "input_tokens": 596,
+     "output_tokens": 214,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "4",
+     "nct_id": "NCT04310852",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 11717,
+     "input_tokens": 843,
+     "output_tokens": 438,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "4",
+     "nct_id": "NCT01028469",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_relevant",
+     "ms": 6338,
+     "input_tokens": 724,
+     "output_tokens": 246,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "4",
+     "nct_id": "NCT03006796",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5622,
+     "input_tokens": 788,
+     "output_tokens": 189,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "4",
+     "nct_id": "NCT01402011",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 3960,
+     "input_tokens": 875,
+     "output_tokens": 132,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "6",
+     "nct_id": "NCT02648763",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7362,
+     "input_tokens": 618,
+     "output_tokens": 268,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "6",
+     "nct_id": "NCT04413292",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7905,
+     "input_tokens": 602,
+     "output_tokens": 321,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "6",
+     "nct_id": "NCT01831388",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 7858,
+     "input_tokens": 874,
+     "output_tokens": 321,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "6",
+     "nct_id": "NCT02505763",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6531,
+     "input_tokens": 577,
+     "output_tokens": 233,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "6",
+     "nct_id": "NCT01139710",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 3682,
+     "input_tokens": 557,
+     "output_tokens": 128,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "7",
+     "nct_id": "NCT03967743",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 6060,
+     "input_tokens": 575,
+     "output_tokens": 251,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "7",
+     "nct_id": "NCT02380729",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 6840,
+     "input_tokens": 753,
+     "output_tokens": 278,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "7",
+     "nct_id": "NCT00562705",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4950,
+     "input_tokens": 702,
+     "output_tokens": 175,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "7",
+     "nct_id": "NCT04244123",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5113,
+     "input_tokens": 783,
+     "output_tokens": 173,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "7",
+     "nct_id": "NCT02972580",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 4400,
+     "input_tokens": 738,
+     "output_tokens": 151,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "11",
+     "nct_id": "NCT02820077",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7248,
+     "input_tokens": 549,
+     "output_tokens": 292,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "11",
+     "nct_id": "NCT00834236",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 6741,
+     "input_tokens": 540,
+     "output_tokens": 264,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "11",
+     "nct_id": "NCT02506634",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4689,
+     "input_tokens": 677,
+     "output_tokens": 151,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "11",
+     "nct_id": "NCT00761358",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5305,
+     "input_tokens": 744,
+     "output_tokens": 205,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "11",
+     "nct_id": "NCT04760561",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4196,
+     "input_tokens": 778,
+     "output_tokens": 147,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "12",
+     "nct_id": "NCT04760548",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 6209,
+     "input_tokens": 572,
+     "output_tokens": 226,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "12",
+     "nct_id": "NCT01158495",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 3679,
+     "input_tokens": 791,
+     "output_tokens": 116,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "12",
+     "nct_id": "NCT04418804",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 6556,
+     "input_tokens": 640,
+     "output_tokens": 269,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "12",
+     "nct_id": "NCT01413698",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5961,
+     "input_tokens": 648,
+     "output_tokens": 232,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "12",
+     "nct_id": "NCT02809872",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "needs_review",
+     "ms": 7364,
+     "input_tokens": 620,
+     "output_tokens": 303,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "13",
+     "nct_id": "NCT02414295",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 6968,
+     "input_tokens": 574,
+     "output_tokens": 298,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "13",
+     "nct_id": "NCT02461303",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9955,
+     "input_tokens": 624,
+     "output_tokens": 435,
+     "providers": [
+      "codex"
+     ],
+     "citations": 6,
+     "verified": 6,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "13",
+     "nct_id": "NCT03010059",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_relevant",
+     "ms": 2783,
+     "input_tokens": 1653,
+     "output_tokens": 83,
+     "providers": [
+      "codex"
+     ],
+     "citations": 0,
+     "verified": 0,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "13",
+     "nct_id": "NCT00637182",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6549,
+     "input_tokens": 607,
+     "output_tokens": 240,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "13",
+     "nct_id": "NCT03353948",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 4643,
+     "input_tokens": 688,
+     "output_tokens": 165,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "14",
+     "nct_id": "NCT00584311",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7194,
+     "input_tokens": 695,
+     "output_tokens": 293,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "14",
+     "nct_id": "NCT03601260",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 5248,
+     "input_tokens": 611,
+     "output_tokens": 199,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "14",
+     "nct_id": "NCT00175006",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 10499,
+     "input_tokens": 717,
+     "output_tokens": 460,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "14",
+     "nct_id": "NCT04808856",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 11246,
+     "input_tokens": 822,
+     "output_tokens": 509,
+     "providers": [
+      "codex"
+     ],
+     "citations": 6,
+     "verified": 6,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "14",
+     "nct_id": "NCT03116763",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4830,
+     "input_tokens": 704,
+     "output_tokens": 179,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "15",
+     "nct_id": "NCT01772043",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 8261,
+     "input_tokens": 586,
+     "output_tokens": 324,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "15",
+     "nct_id": "NCT01484678",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7794,
+     "input_tokens": 853,
+     "output_tokens": 322,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "15",
+     "nct_id": "NCT02814019",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6204,
+     "input_tokens": 1445,
+     "output_tokens": 189,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "15",
+     "nct_id": "NCT03439670",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4193,
+     "input_tokens": 1821,
+     "output_tokens": 141,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "15",
+     "nct_id": "NCT00881595",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 6204,
+     "input_tokens": 1320,
+     "output_tokens": 213,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "16",
+     "nct_id": "NCT01610843",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 5783,
+     "input_tokens": 550,
+     "output_tokens": 216,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "16",
+     "nct_id": "NCT01074554",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 12591,
+     "input_tokens": 1571,
+     "output_tokens": 546,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "16",
+     "nct_id": "NCT03573362",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5471,
+     "input_tokens": 889,
+     "output_tokens": 216,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "16",
+     "nct_id": "NCT03528070",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 9605,
+     "input_tokens": 619,
+     "output_tokens": 410,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "16",
+     "nct_id": "NCT02454751",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4920,
+     "input_tokens": 674,
+     "output_tokens": 186,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "17",
+     "nct_id": "NCT00006202",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 8913,
+     "input_tokens": 796,
+     "output_tokens": 388,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "17",
+     "nct_id": "NCT02793232",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_relevant",
+     "ms": 5344,
+     "input_tokens": 915,
+     "output_tokens": 160,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "17",
+     "nct_id": "NCT00894192",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 7480,
+     "input_tokens": 585,
+     "output_tokens": 251,
+     "providers": [
+      "codex"
+     ],
+     "citations": 0,
+     "verified": 0,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "17",
+     "nct_id": "NCT02627339",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 7355,
+     "input_tokens": 623,
+     "output_tokens": 263,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "17",
+     "nct_id": "NCT00006478",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4573,
+     "input_tokens": 879,
+     "output_tokens": 167,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "19",
+     "nct_id": "NCT03143088",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 4264,
+     "input_tokens": 562,
+     "output_tokens": 146,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "19",
+     "nct_id": "NCT00494624",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 8912,
+     "input_tokens": 637,
+     "output_tokens": 385,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "19",
+     "nct_id": "NCT03836534",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4505,
+     "input_tokens": 568,
+     "output_tokens": 113,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "19",
+     "nct_id": "NCT04584034",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5233,
+     "input_tokens": 685,
+     "output_tokens": 187,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "19",
+     "nct_id": "NCT00284128",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 6296,
+     "input_tokens": 1014,
+     "output_tokens": 245,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "20",
+     "nct_id": "NCT04838028",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 6571,
+     "input_tokens": 614,
+     "output_tokens": 275,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "20",
+     "nct_id": "NCT02561910",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 7732,
+     "input_tokens": 558,
+     "output_tokens": 326,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "20",
+     "nct_id": "NCT02799589",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5122,
+     "input_tokens": 704,
+     "output_tokens": 142,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "20",
+     "nct_id": "NCT00934388",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5835,
+     "input_tokens": 667,
+     "output_tokens": 204,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "20",
+     "nct_id": "NCT00001190",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4650,
+     "input_tokens": 661,
+     "output_tokens": 185,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "24",
+     "nct_id": "NCT02582164",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7107,
+     "input_tokens": 553,
+     "output_tokens": 297,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "24",
+     "nct_id": "NCT00005917",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 6151,
+     "input_tokens": 608,
+     "output_tokens": 247,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "24",
+     "nct_id": "NCT04495218",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 7437,
+     "input_tokens": 614,
+     "output_tokens": 294,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "24",
+     "nct_id": "NCT04193592",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6151,
+     "input_tokens": 1887,
+     "output_tokens": 249,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "24",
+     "nct_id": "NCT01442350",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4663,
+     "input_tokens": 531,
+     "output_tokens": 179,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "25",
+     "nct_id": "NCT02842359",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 6470,
+     "input_tokens": 1590,
+     "output_tokens": 269,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "25",
+     "nct_id": "NCT04407234",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10187,
+     "input_tokens": 796,
+     "output_tokens": 440,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "25",
+     "nct_id": "NCT00797069",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4572,
+     "input_tokens": 1025,
+     "output_tokens": 126,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "25",
+     "nct_id": "NCT03610776",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5117,
+     "input_tokens": 1195,
+     "output_tokens": 198,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "25",
+     "nct_id": "NCT01944501",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "needs_review",
+     "ms": 5177,
+     "input_tokens": 575,
+     "output_tokens": 172,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "27",
+     "nct_id": "NCT03873974",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10590,
+     "input_tokens": 1052,
+     "output_tokens": 426,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "27",
+     "nct_id": "NCT01368341",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7828,
+     "input_tokens": 584,
+     "output_tokens": 349,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "27",
+     "nct_id": "NCT03723044",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_relevant",
+     "ms": 3385,
+     "input_tokens": 710,
+     "output_tokens": 71,
+     "providers": [
+      "codex"
+     ],
+     "citations": 0,
+     "verified": 0,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "27",
+     "nct_id": "NCT03201042",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 10065,
+     "input_tokens": 1254,
+     "output_tokens": 437,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "27",
+     "nct_id": "NCT00692484",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 7277,
+     "input_tokens": 785,
+     "output_tokens": 294,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "28",
+     "nct_id": "NCT04279288",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "likely_eligible",
+     "ms": 4395,
+     "input_tokens": 662,
+     "output_tokens": 156,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "28",
+     "nct_id": "NCT01883778",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9455,
+     "input_tokens": 685,
+     "output_tokens": 386,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "28",
+     "nct_id": "NCT03648190",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 7338,
+     "input_tokens": 645,
+     "output_tokens": 285,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "28",
+     "nct_id": "NCT02183155",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6546,
+     "input_tokens": 1228,
+     "output_tokens": 246,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "28",
+     "nct_id": "NCT02473653",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4211,
+     "input_tokens": 965,
+     "output_tokens": 149,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "29",
+     "nct_id": "NCT00213356",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 6134,
+     "input_tokens": 602,
+     "output_tokens": 247,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "29",
+     "nct_id": "NCT03910335",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 4939,
+     "input_tokens": 575,
+     "output_tokens": 176,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "29",
+     "nct_id": "NCT04728685",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 8061,
+     "input_tokens": 755,
+     "output_tokens": 330,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "29",
+     "nct_id": "NCT02493543",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 6972,
+     "input_tokens": 632,
+     "output_tokens": 270,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "29",
+     "nct_id": "NCT02023476",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 6430,
+     "input_tokens": 643,
+     "output_tokens": 264,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "30",
+     "nct_id": "NCT03483090",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 13397,
+     "input_tokens": 1794,
+     "output_tokens": 591,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "30",
+     "nct_id": "NCT03703024",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 12401,
+     "input_tokens": 1749,
+     "output_tokens": 557,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "30",
+     "nct_id": "NCT04034394",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 3683,
+     "input_tokens": 843,
+     "output_tokens": 119,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "30",
+     "nct_id": "NCT00979043",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5625,
+     "input_tokens": 717,
+     "output_tokens": 203,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "30",
+     "nct_id": "NCT03855670",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 3377,
+     "input_tokens": 565,
+     "output_tokens": 95,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "31",
+     "nct_id": "NCT04071899",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 4492,
+     "input_tokens": 873,
+     "output_tokens": 146,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "31",
+     "nct_id": "NCT04330963",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9931,
+     "input_tokens": 1309,
+     "output_tokens": 424,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "31",
+     "nct_id": "NCT02412527",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_relevant",
+     "ms": 6093,
+     "input_tokens": 594,
+     "output_tokens": 249,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "31",
+     "nct_id": "NCT03187340",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4553,
+     "input_tokens": 677,
+     "output_tokens": 162,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "31",
+     "nct_id": "NCT00822679",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4292,
+     "input_tokens": 809,
+     "output_tokens": 143,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "34",
+     "nct_id": "NCT00497913",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 7573,
+     "input_tokens": 776,
+     "output_tokens": 293,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "34",
+     "nct_id": "NCT03820856",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9438,
+     "input_tokens": 821,
+     "output_tokens": 402,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "34",
+     "nct_id": "NCT01476605",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6118,
+     "input_tokens": 940,
+     "output_tokens": 170,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "34",
+     "nct_id": "NCT03834077",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5924,
+     "input_tokens": 643,
+     "output_tokens": 232,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "34",
+     "nct_id": "NCT00410618",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4253,
+     "input_tokens": 584,
+     "output_tokens": 159,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "36",
+     "nct_id": "NCT00013390",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 3806,
+     "input_tokens": 521,
+     "output_tokens": 129,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "36",
+     "nct_id": "NCT02358239",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7458,
+     "input_tokens": 638,
+     "output_tokens": 260,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "36",
+     "nct_id": "NCT02532972",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4894,
+     "input_tokens": 1054,
+     "output_tokens": 166,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "36",
+     "nct_id": "NCT03855670",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_relevant",
+     "ms": 3321,
+     "input_tokens": 547,
+     "output_tokens": 100,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "36",
+     "nct_id": "NCT03177278",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 5458,
+     "input_tokens": 696,
+     "output_tokens": 203,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "37",
+     "nct_id": "NCT00682084",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "likely_eligible",
+     "ms": 5742,
+     "input_tokens": 630,
+     "output_tokens": 232,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "37",
+     "nct_id": "NCT00004326",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7866,
+     "input_tokens": 671,
+     "output_tokens": 331,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "37",
+     "nct_id": "NCT03817840",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 10333,
+     "input_tokens": 779,
+     "output_tokens": 462,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "37",
+     "nct_id": "NCT01371565",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 9285,
+     "input_tokens": 1042,
+     "output_tokens": 403,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "37",
+     "nct_id": "NCT01617733",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 7575,
+     "input_tokens": 1012,
+     "output_tokens": 331,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "43",
+     "nct_id": "NCT00877409",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_relevant",
+     "ms": 4676,
+     "input_tokens": 991,
+     "output_tokens": 162,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "43",
+     "nct_id": "NCT03293368",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9226,
+     "input_tokens": 777,
+     "output_tokens": 410,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "43",
+     "nct_id": "NCT03963765",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6580,
+     "input_tokens": 672,
+     "output_tokens": 262,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "43",
+     "nct_id": "NCT01192204",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6492,
+     "input_tokens": 776,
+     "output_tokens": 261,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "43",
+     "nct_id": "NCT02625454",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4852,
+     "input_tokens": 618,
+     "output_tokens": 169,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "46",
+     "nct_id": "NCT04498325",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 11751,
+     "input_tokens": 1361,
+     "output_tokens": 532,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "46",
+     "nct_id": "NCT04847544",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10135,
+     "input_tokens": 1113,
+     "output_tokens": 441,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "46",
+     "nct_id": "NCT04499378",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 9343,
+     "input_tokens": 746,
+     "output_tokens": 389,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "46",
+     "nct_id": "NCT04561102",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5565,
+     "input_tokens": 833,
+     "output_tokens": 218,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "46",
+     "nct_id": "NCT00001918",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 5862,
+     "input_tokens": 625,
+     "output_tokens": 232,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "47",
+     "nct_id": "NCT00855595",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9925,
+     "input_tokens": 647,
+     "output_tokens": 396,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "47",
+     "nct_id": "NCT01426269",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10456,
+     "input_tokens": 729,
+     "output_tokens": 444,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "47",
+     "nct_id": "NCT01125930",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 8007,
+     "input_tokens": 1077,
+     "output_tokens": 344,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "47",
+     "nct_id": "NCT02075671",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 12094,
+     "input_tokens": 1106,
+     "output_tokens": 523,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "47",
+     "nct_id": "NCT02793791",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4303,
+     "input_tokens": 567,
+     "output_tokens": 141,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "48",
+     "nct_id": "NCT00629837",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 7251,
+     "input_tokens": 1096,
+     "output_tokens": 301,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "48",
+     "nct_id": "NCT03815318",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10099,
+     "input_tokens": 845,
+     "output_tokens": 436,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "48",
+     "nct_id": "NCT03154437",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 12425,
+     "input_tokens": 1047,
+     "output_tokens": 556,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "48",
+     "nct_id": "NCT03734588",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 7570,
+     "input_tokens": 988,
+     "output_tokens": 299,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "48",
+     "nct_id": "NCT03005912",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 5375,
+     "input_tokens": 566,
+     "output_tokens": 203,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "49",
+     "nct_id": "NCT01651975",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 8643,
+     "input_tokens": 675,
+     "output_tokens": 366,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "49",
+     "nct_id": "NCT01419886",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 8225,
+     "input_tokens": 704,
+     "output_tokens": 359,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "49",
+     "nct_id": "NCT00475943",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4451,
+     "input_tokens": 806,
+     "output_tokens": 130,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "49",
+     "nct_id": "NCT03981744",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 7217,
+     "input_tokens": 1466,
+     "output_tokens": 267,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "49",
+     "nct_id": "NCT03639727",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "needs_review",
+     "ms": 8092,
+     "input_tokens": 693,
+     "output_tokens": 312,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "50",
+     "nct_id": "NCT01435551",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7637,
+     "input_tokens": 530,
+     "output_tokens": 266,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "50",
+     "nct_id": "NCT01315639",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10885,
+     "input_tokens": 993,
+     "output_tokens": 485,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "50",
+     "nct_id": "NCT02187276",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 6878,
+     "input_tokens": 652,
+     "output_tokens": 276,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "50",
+     "nct_id": "NCT04794634",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 3612,
+     "input_tokens": 826,
+     "output_tokens": 111,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "50",
+     "nct_id": "NCT00710138",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 3678,
+     "input_tokens": 548,
+     "output_tokens": 97,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    }
+   ]
+  },
+  {
+   "metrics": {
+    "accuracy": 0.387,
+    "macro_f1": 0.456,
+    "per_class": {
+     "likely_eligible": {
+      "precision": 1.0,
+      "recall": 0.033,
+      "f1": 0.065,
+      "support": 60
+     },
+     "not_eligible": {
+      "precision": 0.685,
+      "recall": 0.617,
+      "f1": 0.649,
+      "support": 60
+     },
+     "not_relevant": {
+      "precision": 0.679,
+      "recall": 0.633,
+      "f1": 0.655,
+      "support": 30
+     }
+    },
+    "n": 150,
+    "coverage": 0.56,
+    "accuracy_on_covered": 0.69,
+    "eligible_kept_rate": 0.817,
+    "citation_verified_rate": 0.989,
+    "self_check_fired": 0,
+    "latency_ms_p50": 6368.0,
+    "latency_ms_p95": 11516.6,
+    "tokens_per_pair": 1086.2,
+    "fallback_used": 0
+   },
+   "rows": [
+    {
+     "topic": "1",
+     "nct_id": "NCT01816295",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10057,
+     "input_tokens": 1520,
+     "output_tokens": 430,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "1",
+     "nct_id": "NCT01464879",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 11199,
+     "input_tokens": 934,
+     "output_tokens": 493,
+     "providers": [
+      "codex"
+     ],
+     "citations": 6,
+     "verified": 6,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "1",
+     "nct_id": "NCT00161486",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5855,
+     "input_tokens": 684,
+     "output_tokens": 227,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "1",
+     "nct_id": "NCT02433730",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5904,
+     "input_tokens": 822,
+     "output_tokens": 231,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "1",
+     "nct_id": "NCT01538420",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 5452,
+     "input_tokens": 718,
+     "output_tokens": 201,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "2",
+     "nct_id": "NCT00782860",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 4945,
+     "input_tokens": 602,
+     "output_tokens": 193,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "2",
+     "nct_id": "NCT02152696",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 11290,
+     "input_tokens": 863,
+     "output_tokens": 503,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "2",
+     "nct_id": "NCT02932761",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_relevant",
+     "ms": 6686,
+     "input_tokens": 921,
+     "output_tokens": 213,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "2",
+     "nct_id": "NCT04079959",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_relevant",
+     "ms": 5235,
+     "input_tokens": 669,
+     "output_tokens": 197,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "2",
+     "nct_id": "NCT00004497",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 5091,
+     "input_tokens": 1204,
+     "output_tokens": 176,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "4",
+     "nct_id": "NCT01031576",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 6481,
+     "input_tokens": 578,
+     "output_tokens": 253,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "4",
+     "nct_id": "NCT04310852",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10884,
+     "input_tokens": 825,
+     "output_tokens": 462,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "4",
+     "nct_id": "NCT01028469",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_relevant",
+     "ms": 6964,
+     "input_tokens": 706,
+     "output_tokens": 247,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "4",
+     "nct_id": "NCT03006796",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4485,
+     "input_tokens": 770,
+     "output_tokens": 152,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "4",
+     "nct_id": "NCT01402011",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 5951,
+     "input_tokens": 857,
+     "output_tokens": 228,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "6",
+     "nct_id": "NCT02648763",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9043,
+     "input_tokens": 625,
+     "output_tokens": 363,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "6",
+     "nct_id": "NCT04413292",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7653,
+     "input_tokens": 609,
+     "output_tokens": 317,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "6",
+     "nct_id": "NCT01831388",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 10572,
+     "input_tokens": 881,
+     "output_tokens": 468,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "6",
+     "nct_id": "NCT02505763",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5234,
+     "input_tokens": 584,
+     "output_tokens": 200,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "6",
+     "nct_id": "NCT01139710",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 3964,
+     "input_tokens": 564,
+     "output_tokens": 132,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "7",
+     "nct_id": "NCT03967743",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 5745,
+     "input_tokens": 566,
+     "output_tokens": 207,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "7",
+     "nct_id": "NCT02380729",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 5707,
+     "input_tokens": 744,
+     "output_tokens": 220,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "7",
+     "nct_id": "NCT00562705",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4749,
+     "input_tokens": 693,
+     "output_tokens": 165,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "7",
+     "nct_id": "NCT04244123",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5804,
+     "input_tokens": 774,
+     "output_tokens": 204,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "7",
+     "nct_id": "NCT02972580",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 4791,
+     "input_tokens": 729,
+     "output_tokens": 154,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "11",
+     "nct_id": "NCT02820077",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7138,
+     "input_tokens": 530,
+     "output_tokens": 291,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "11",
+     "nct_id": "NCT00834236",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7268,
+     "input_tokens": 521,
+     "output_tokens": 298,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "11",
+     "nct_id": "NCT02506634",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5423,
+     "input_tokens": 658,
+     "output_tokens": 189,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "11",
+     "nct_id": "NCT00761358",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6373,
+     "input_tokens": 725,
+     "output_tokens": 243,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "11",
+     "nct_id": "NCT04760561",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4461,
+     "input_tokens": 759,
+     "output_tokens": 155,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "12",
+     "nct_id": "NCT04760548",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 5813,
+     "input_tokens": 561,
+     "output_tokens": 231,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "12",
+     "nct_id": "NCT01158495",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 3726,
+     "input_tokens": 780,
+     "output_tokens": 117,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "12",
+     "nct_id": "NCT04418804",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 7293,
+     "input_tokens": 629,
+     "output_tokens": 273,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "12",
+     "nct_id": "NCT01413698",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5538,
+     "input_tokens": 637,
+     "output_tokens": 214,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "12",
+     "nct_id": "NCT02809872",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "needs_review",
+     "ms": 8445,
+     "input_tokens": 609,
+     "output_tokens": 343,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "13",
+     "nct_id": "NCT02414295",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7489,
+     "input_tokens": 574,
+     "output_tokens": 300,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "13",
+     "nct_id": "NCT02461303",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10151,
+     "input_tokens": 624,
+     "output_tokens": 433,
+     "providers": [
+      "codex"
+     ],
+     "citations": 6,
+     "verified": 6,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "13",
+     "nct_id": "NCT03010059",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_relevant",
+     "ms": 3454,
+     "input_tokens": 1653,
+     "output_tokens": 85,
+     "providers": [
+      "codex"
+     ],
+     "citations": 0,
+     "verified": 0,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "13",
+     "nct_id": "NCT00637182",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5796,
+     "input_tokens": 607,
+     "output_tokens": 234,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "13",
+     "nct_id": "NCT03353948",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 5212,
+     "input_tokens": 688,
+     "output_tokens": 199,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "14",
+     "nct_id": "NCT00584311",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7192,
+     "input_tokens": 710,
+     "output_tokens": 304,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "14",
+     "nct_id": "NCT03601260",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 6654,
+     "input_tokens": 626,
+     "output_tokens": 258,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "14",
+     "nct_id": "NCT00175006",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 10488,
+     "input_tokens": 732,
+     "output_tokens": 453,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "14",
+     "nct_id": "NCT04808856",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 10700,
+     "input_tokens": 837,
+     "output_tokens": 467,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "14",
+     "nct_id": "NCT03116763",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 4794,
+     "input_tokens": 719,
+     "output_tokens": 188,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "15",
+     "nct_id": "NCT01772043",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 13432,
+     "input_tokens": 599,
+     "output_tokens": 328,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "15",
+     "nct_id": "NCT01484678",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9924,
+     "input_tokens": 866,
+     "output_tokens": 430,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "15",
+     "nct_id": "NCT02814019",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6503,
+     "input_tokens": 1458,
+     "output_tokens": 255,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "15",
+     "nct_id": "NCT03439670",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4319,
+     "input_tokens": 1834,
+     "output_tokens": 154,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "15",
+     "nct_id": "NCT00881595",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 5270,
+     "input_tokens": 1333,
+     "output_tokens": 164,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "16",
+     "nct_id": "NCT01610843",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 6674,
+     "input_tokens": 553,
+     "output_tokens": 264,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "16",
+     "nct_id": "NCT01074554",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 12082,
+     "input_tokens": 1574,
+     "output_tokens": 537,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "16",
+     "nct_id": "NCT03573362",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6514,
+     "input_tokens": 892,
+     "output_tokens": 258,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "16",
+     "nct_id": "NCT03528070",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 7215,
+     "input_tokens": 622,
+     "output_tokens": 304,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "16",
+     "nct_id": "NCT02454751",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4742,
+     "input_tokens": 677,
+     "output_tokens": 175,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "17",
+     "nct_id": "NCT00006202",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 8940,
+     "input_tokens": 793,
+     "output_tokens": 393,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "17",
+     "nct_id": "NCT02793232",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_relevant",
+     "ms": 4137,
+     "input_tokens": 912,
+     "output_tokens": 134,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "17",
+     "nct_id": "NCT00894192",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 8368,
+     "input_tokens": 582,
+     "output_tokens": 253,
+     "providers": [
+      "codex"
+     ],
+     "citations": 0,
+     "verified": 0,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "17",
+     "nct_id": "NCT02627339",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 7186,
+     "input_tokens": 620,
+     "output_tokens": 277,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "17",
+     "nct_id": "NCT00006478",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4336,
+     "input_tokens": 876,
+     "output_tokens": 136,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "19",
+     "nct_id": "NCT03143088",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 4984,
+     "input_tokens": 572,
+     "output_tokens": 189,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "19",
+     "nct_id": "NCT00494624",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10118,
+     "input_tokens": 647,
+     "output_tokens": 403,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "19",
+     "nct_id": "NCT03836534",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 3408,
+     "input_tokens": 578,
+     "output_tokens": 113,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "19",
+     "nct_id": "NCT04584034",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5600,
+     "input_tokens": 695,
+     "output_tokens": 210,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "19",
+     "nct_id": "NCT00284128",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 6301,
+     "input_tokens": 1024,
+     "output_tokens": 244,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "20",
+     "nct_id": "NCT04838028",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 4908,
+     "input_tokens": 611,
+     "output_tokens": 202,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "20",
+     "nct_id": "NCT02561910",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 6363,
+     "input_tokens": 555,
+     "output_tokens": 257,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "20",
+     "nct_id": "NCT02799589",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4098,
+     "input_tokens": 701,
+     "output_tokens": 136,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "20",
+     "nct_id": "NCT00934388",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5577,
+     "input_tokens": 664,
+     "output_tokens": 212,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "20",
+     "nct_id": "NCT00001190",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4979,
+     "input_tokens": 658,
+     "output_tokens": 187,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "24",
+     "nct_id": "NCT02582164",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7927,
+     "input_tokens": 546,
+     "output_tokens": 288,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "24",
+     "nct_id": "NCT00005917",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 5671,
+     "input_tokens": 601,
+     "output_tokens": 203,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "24",
+     "nct_id": "NCT04495218",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 9644,
+     "input_tokens": 607,
+     "output_tokens": 402,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "24",
+     "nct_id": "NCT04193592",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6958,
+     "input_tokens": 1880,
+     "output_tokens": 271,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "24",
+     "nct_id": "NCT01442350",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4588,
+     "input_tokens": 524,
+     "output_tokens": 151,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "25",
+     "nct_id": "NCT02842359",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 6963,
+     "input_tokens": 1613,
+     "output_tokens": 263,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "25",
+     "nct_id": "NCT04407234",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10588,
+     "input_tokens": 819,
+     "output_tokens": 464,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "25",
+     "nct_id": "NCT00797069",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5335,
+     "input_tokens": 1048,
+     "output_tokens": 212,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "25",
+     "nct_id": "NCT03610776",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4598,
+     "input_tokens": 1218,
+     "output_tokens": 177,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "25",
+     "nct_id": "NCT01944501",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "needs_review",
+     "ms": 4182,
+     "input_tokens": 598,
+     "output_tokens": 161,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "27",
+     "nct_id": "NCT03873974",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9775,
+     "input_tokens": 1054,
+     "output_tokens": 416,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "27",
+     "nct_id": "NCT01368341",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 8504,
+     "input_tokens": 586,
+     "output_tokens": 352,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "27",
+     "nct_id": "NCT03723044",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_relevant",
+     "ms": 2683,
+     "input_tokens": 712,
+     "output_tokens": 71,
+     "providers": [
+      "codex"
+     ],
+     "citations": 0,
+     "verified": 0,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "27",
+     "nct_id": "NCT03201042",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 10944,
+     "input_tokens": 1256,
+     "output_tokens": 485,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "27",
+     "nct_id": "NCT00692484",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 5446,
+     "input_tokens": 787,
+     "output_tokens": 210,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "28",
+     "nct_id": "NCT04279288",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "likely_eligible",
+     "ms": 5734,
+     "input_tokens": 665,
+     "output_tokens": 197,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "28",
+     "nct_id": "NCT01883778",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 6691,
+     "input_tokens": 688,
+     "output_tokens": 266,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "28",
+     "nct_id": "NCT03648190",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 7338,
+     "input_tokens": 648,
+     "output_tokens": 292,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "28",
+     "nct_id": "NCT02183155",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6248,
+     "input_tokens": 1231,
+     "output_tokens": 257,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "28",
+     "nct_id": "NCT02473653",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4378,
+     "input_tokens": 968,
+     "output_tokens": 137,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "29",
+     "nct_id": "NCT00213356",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9491,
+     "input_tokens": 596,
+     "output_tokens": 410,
+     "providers": [
+      "codex"
+     ],
+     "citations": 6,
+     "verified": 6,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "29",
+     "nct_id": "NCT03910335",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 5867,
+     "input_tokens": 569,
+     "output_tokens": 202,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "29",
+     "nct_id": "NCT04728685",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6023,
+     "input_tokens": 749,
+     "output_tokens": 241,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "29",
+     "nct_id": "NCT02493543",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 6959,
+     "input_tokens": 626,
+     "output_tokens": 280,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "29",
+     "nct_id": "NCT02023476",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 6289,
+     "input_tokens": 637,
+     "output_tokens": 240,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "30",
+     "nct_id": "NCT03483090",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 13996,
+     "input_tokens": 1808,
+     "output_tokens": 617,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "30",
+     "nct_id": "NCT03703024",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 13336,
+     "input_tokens": 1763,
+     "output_tokens": 566,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "30",
+     "nct_id": "NCT04034394",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 3874,
+     "input_tokens": 857,
+     "output_tokens": 125,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "30",
+     "nct_id": "NCT00979043",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 3989,
+     "input_tokens": 731,
+     "output_tokens": 129,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "30",
+     "nct_id": "NCT03855670",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 3828,
+     "input_tokens": 579,
+     "output_tokens": 127,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "31",
+     "nct_id": "NCT04071899",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 5284,
+     "input_tokens": 856,
+     "output_tokens": 178,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "31",
+     "nct_id": "NCT04330963",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9743,
+     "input_tokens": 1292,
+     "output_tokens": 424,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "31",
+     "nct_id": "NCT02412527",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_relevant",
+     "ms": 5806,
+     "input_tokens": 577,
+     "output_tokens": 234,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "31",
+     "nct_id": "NCT03187340",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6381,
+     "input_tokens": 660,
+     "output_tokens": 209,
+     "providers": [
+      "codex"
+     ],
+     "citations": 0,
+     "verified": 0,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "31",
+     "nct_id": "NCT00822679",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4262,
+     "input_tokens": 792,
+     "output_tokens": 135,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "34",
+     "nct_id": "NCT00497913",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 7810,
+     "input_tokens": 775,
+     "output_tokens": 322,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "34",
+     "nct_id": "NCT03820856",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9856,
+     "input_tokens": 820,
+     "output_tokens": 418,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "34",
+     "nct_id": "NCT01476605",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4783,
+     "input_tokens": 939,
+     "output_tokens": 176,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "34",
+     "nct_id": "NCT03834077",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5184,
+     "input_tokens": 642,
+     "output_tokens": 187,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "34",
+     "nct_id": "NCT00410618",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4639,
+     "input_tokens": 583,
+     "output_tokens": 164,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "36",
+     "nct_id": "NCT00013390",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 3859,
+     "input_tokens": 525,
+     "output_tokens": 122,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "36",
+     "nct_id": "NCT02358239",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 6729,
+     "input_tokens": 642,
+     "output_tokens": 259,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "36",
+     "nct_id": "NCT02532972",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5818,
+     "input_tokens": 1058,
+     "output_tokens": 195,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "36",
+     "nct_id": "NCT03855670",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_relevant",
+     "ms": 3178,
+     "input_tokens": 551,
+     "output_tokens": 113,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "36",
+     "nct_id": "NCT03177278",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 5644,
+     "input_tokens": 700,
+     "output_tokens": 146,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "37",
+     "nct_id": "NCT00682084",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "likely_eligible",
+     "ms": 6104,
+     "input_tokens": 618,
+     "output_tokens": 232,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "37",
+     "nct_id": "NCT00004326",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9419,
+     "input_tokens": 659,
+     "output_tokens": 397,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "37",
+     "nct_id": "NCT03817840",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 11702,
+     "input_tokens": 767,
+     "output_tokens": 503,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "37",
+     "nct_id": "NCT01371565",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 9383,
+     "input_tokens": 1030,
+     "output_tokens": 403,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "37",
+     "nct_id": "NCT01617733",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 7801,
+     "input_tokens": 1000,
+     "output_tokens": 328,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "43",
+     "nct_id": "NCT00877409",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_relevant",
+     "ms": 4385,
+     "input_tokens": 995,
+     "output_tokens": 156,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "43",
+     "nct_id": "NCT03293368",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10007,
+     "input_tokens": 781,
+     "output_tokens": 433,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "43",
+     "nct_id": "NCT03963765",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6653,
+     "input_tokens": 676,
+     "output_tokens": 277,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "43",
+     "nct_id": "NCT01192204",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6313,
+     "input_tokens": 780,
+     "output_tokens": 261,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "43",
+     "nct_id": "NCT02625454",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 5102,
+     "input_tokens": 622,
+     "output_tokens": 159,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "46",
+     "nct_id": "NCT04498325",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 12042,
+     "input_tokens": 1360,
+     "output_tokens": 543,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "46",
+     "nct_id": "NCT04847544",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9453,
+     "input_tokens": 1112,
+     "output_tokens": 406,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "46",
+     "nct_id": "NCT04499378",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 9892,
+     "input_tokens": 745,
+     "output_tokens": 406,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "46",
+     "nct_id": "NCT04561102",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6931,
+     "input_tokens": 832,
+     "output_tokens": 265,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "46",
+     "nct_id": "NCT00001918",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 5103,
+     "input_tokens": 624,
+     "output_tokens": 186,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "47",
+     "nct_id": "NCT00855595",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9342,
+     "input_tokens": 657,
+     "output_tokens": 397,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "47",
+     "nct_id": "NCT01426269",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10135,
+     "input_tokens": 739,
+     "output_tokens": 455,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "47",
+     "nct_id": "NCT01125930",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6202,
+     "input_tokens": 1087,
+     "output_tokens": 215,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "47",
+     "nct_id": "NCT02075671",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 13251,
+     "input_tokens": 1116,
+     "output_tokens": 610,
+     "providers": [
+      "codex"
+     ],
+     "citations": 6,
+     "verified": 6,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "47",
+     "nct_id": "NCT02793791",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4004,
+     "input_tokens": 577,
+     "output_tokens": 140,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "48",
+     "nct_id": "NCT00629837",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 7536,
+     "input_tokens": 1099,
+     "output_tokens": 298,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "48",
+     "nct_id": "NCT03815318",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 8274,
+     "input_tokens": 848,
+     "output_tokens": 352,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "48",
+     "nct_id": "NCT03154437",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 11865,
+     "input_tokens": 1050,
+     "output_tokens": 523,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "48",
+     "nct_id": "NCT03734588",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 10492,
+     "input_tokens": 991,
+     "output_tokens": 462,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "48",
+     "nct_id": "NCT03005912",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 5727,
+     "input_tokens": 569,
+     "output_tokens": 199,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "49",
+     "nct_id": "NCT01651975",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 8281,
+     "input_tokens": 661,
+     "output_tokens": 339,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "49",
+     "nct_id": "NCT01419886",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7932,
+     "input_tokens": 690,
+     "output_tokens": 324,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "49",
+     "nct_id": "NCT00475943",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5282,
+     "input_tokens": 792,
+     "output_tokens": 172,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "49",
+     "nct_id": "NCT03981744",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 7004,
+     "input_tokens": 1452,
+     "output_tokens": 256,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "49",
+     "nct_id": "NCT03639727",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "needs_review",
+     "ms": 6516,
+     "input_tokens": 679,
+     "output_tokens": 244,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "50",
+     "nct_id": "NCT01435551",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7790,
+     "input_tokens": 529,
+     "output_tokens": 269,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "50",
+     "nct_id": "NCT01315639",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10642,
+     "input_tokens": 992,
+     "output_tokens": 469,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "50",
+     "nct_id": "NCT02187276",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 9481,
+     "input_tokens": 651,
+     "output_tokens": 373,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "50",
+     "nct_id": "NCT04794634",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 3716,
+     "input_tokens": 825,
+     "output_tokens": 114,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "50",
+     "nct_id": "NCT00710138",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 4149,
+     "input_tokens": 547,
+     "output_tokens": 103,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    }
+   ]
+  },
+  {
+   "metrics": {
+    "accuracy": 0.393,
+    "macro_f1": 0.455,
+    "per_class": {
+     "likely_eligible": {
+      "precision": 1.0,
+      "recall": 0.017,
+      "f1": 0.033,
+      "support": 60
+     },
+     "not_eligible": {
+      "precision": 0.709,
+      "recall": 0.65,
+      "f1": 0.678,
+      "support": 60
+     },
+     "not_relevant": {
+      "precision": 0.679,
+      "recall": 0.633,
+      "f1": 0.655,
+      "support": 30
+     }
+    },
+    "n": 150,
+    "coverage": 0.56,
+    "accuracy_on_covered": 0.702,
+    "eligible_kept_rate": 0.817,
+    "citation_verified_rate": 0.992,
+    "self_check_fired": 0,
+    "latency_ms_p50": 6627.5,
+    "latency_ms_p95": 11930.6,
+    "tokens_per_pair": 1089.6,
+    "fallback_used": 0
+   },
+   "rows": [
+    {
+     "topic": "1",
+     "nct_id": "NCT01816295",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9467,
+     "input_tokens": 1523,
+     "output_tokens": 416,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "1",
+     "nct_id": "NCT01464879",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 12349,
+     "input_tokens": 937,
+     "output_tokens": 543,
+     "providers": [
+      "codex"
+     ],
+     "citations": 6,
+     "verified": 6,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "1",
+     "nct_id": "NCT00161486",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5521,
+     "input_tokens": 687,
+     "output_tokens": 199,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "1",
+     "nct_id": "NCT02433730",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 7145,
+     "input_tokens": 825,
+     "output_tokens": 283,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "1",
+     "nct_id": "NCT01538420",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 5887,
+     "input_tokens": 721,
+     "output_tokens": 216,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "2",
+     "nct_id": "NCT00782860",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 6558,
+     "input_tokens": 618,
+     "output_tokens": 220,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "2",
+     "nct_id": "NCT02152696",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10917,
+     "input_tokens": 879,
+     "output_tokens": 483,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "2",
+     "nct_id": "NCT02932761",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_relevant",
+     "ms": 5913,
+     "input_tokens": 937,
+     "output_tokens": 241,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "2",
+     "nct_id": "NCT04079959",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_relevant",
+     "ms": 4377,
+     "input_tokens": 685,
+     "output_tokens": 135,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "2",
+     "nct_id": "NCT00004497",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 5456,
+     "input_tokens": 1220,
+     "output_tokens": 202,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "4",
+     "nct_id": "NCT01031576",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 5596,
+     "input_tokens": 577,
+     "output_tokens": 225,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "4",
+     "nct_id": "NCT04310852",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10129,
+     "input_tokens": 824,
+     "output_tokens": 449,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "4",
+     "nct_id": "NCT01028469",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_relevant",
+     "ms": 5101,
+     "input_tokens": 705,
+     "output_tokens": 205,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "4",
+     "nct_id": "NCT03006796",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5783,
+     "input_tokens": 769,
+     "output_tokens": 195,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "4",
+     "nct_id": "NCT01402011",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 3905,
+     "input_tokens": 856,
+     "output_tokens": 137,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "6",
+     "nct_id": "NCT02648763",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 8757,
+     "input_tokens": 619,
+     "output_tokens": 349,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "6",
+     "nct_id": "NCT04413292",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9504,
+     "input_tokens": 603,
+     "output_tokens": 395,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "6",
+     "nct_id": "NCT01831388",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 10424,
+     "input_tokens": 875,
+     "output_tokens": 439,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "6",
+     "nct_id": "NCT02505763",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5232,
+     "input_tokens": 578,
+     "output_tokens": 189,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "6",
+     "nct_id": "NCT01139710",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 3884,
+     "input_tokens": 558,
+     "output_tokens": 129,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "7",
+     "nct_id": "NCT03967743",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 5479,
+     "input_tokens": 575,
+     "output_tokens": 215,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "7",
+     "nct_id": "NCT02380729",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 6892,
+     "input_tokens": 753,
+     "output_tokens": 276,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "7",
+     "nct_id": "NCT00562705",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6002,
+     "input_tokens": 702,
+     "output_tokens": 250,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "7",
+     "nct_id": "NCT04244123",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4312,
+     "input_tokens": 783,
+     "output_tokens": 144,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "7",
+     "nct_id": "NCT02972580",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 4985,
+     "input_tokens": 738,
+     "output_tokens": 142,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "11",
+     "nct_id": "NCT02820077",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 8019,
+     "input_tokens": 549,
+     "output_tokens": 340,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "11",
+     "nct_id": "NCT00834236",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 6983,
+     "input_tokens": 540,
+     "output_tokens": 285,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "11",
+     "nct_id": "NCT02506634",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4247,
+     "input_tokens": 677,
+     "output_tokens": 146,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "11",
+     "nct_id": "NCT00761358",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4691,
+     "input_tokens": 744,
+     "output_tokens": 174,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "11",
+     "nct_id": "NCT04760561",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 5216,
+     "input_tokens": 778,
+     "output_tokens": 195,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "12",
+     "nct_id": "NCT04760548",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 5391,
+     "input_tokens": 577,
+     "output_tokens": 196,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "12",
+     "nct_id": "NCT01158495",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 3485,
+     "input_tokens": 796,
+     "output_tokens": 116,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "12",
+     "nct_id": "NCT04418804",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 6310,
+     "input_tokens": 645,
+     "output_tokens": 271,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "12",
+     "nct_id": "NCT01413698",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 7146,
+     "input_tokens": 653,
+     "output_tokens": 228,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "12",
+     "nct_id": "NCT02809872",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "needs_review",
+     "ms": 7381,
+     "input_tokens": 625,
+     "output_tokens": 295,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "13",
+     "nct_id": "NCT02414295",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7325,
+     "input_tokens": 574,
+     "output_tokens": 301,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "13",
+     "nct_id": "NCT02461303",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9916,
+     "input_tokens": 624,
+     "output_tokens": 430,
+     "providers": [
+      "codex"
+     ],
+     "citations": 6,
+     "verified": 6,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "13",
+     "nct_id": "NCT03010059",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_relevant",
+     "ms": 2915,
+     "input_tokens": 1653,
+     "output_tokens": 90,
+     "providers": [
+      "codex"
+     ],
+     "citations": 0,
+     "verified": 0,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "13",
+     "nct_id": "NCT00637182",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 8552,
+     "input_tokens": 607,
+     "output_tokens": 290,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "13",
+     "nct_id": "NCT03353948",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 5359,
+     "input_tokens": 688,
+     "output_tokens": 219,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "14",
+     "nct_id": "NCT00584311",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7739,
+     "input_tokens": 693,
+     "output_tokens": 299,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "14",
+     "nct_id": "NCT03601260",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 5641,
+     "input_tokens": 609,
+     "output_tokens": 205,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "14",
+     "nct_id": "NCT00175006",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 8983,
+     "input_tokens": 715,
+     "output_tokens": 376,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "14",
+     "nct_id": "NCT04808856",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 10806,
+     "input_tokens": 820,
+     "output_tokens": 470,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "14",
+     "nct_id": "NCT03116763",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 4542,
+     "input_tokens": 702,
+     "output_tokens": 150,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "15",
+     "nct_id": "NCT01772043",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 8037,
+     "input_tokens": 586,
+     "output_tokens": 329,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "15",
+     "nct_id": "NCT01484678",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7579,
+     "input_tokens": 853,
+     "output_tokens": 319,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "15",
+     "nct_id": "NCT02814019",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6310,
+     "input_tokens": 1445,
+     "output_tokens": 255,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "15",
+     "nct_id": "NCT03439670",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4707,
+     "input_tokens": 1821,
+     "output_tokens": 163,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "15",
+     "nct_id": "NCT00881595",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 6347,
+     "input_tokens": 1320,
+     "output_tokens": 197,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "16",
+     "nct_id": "NCT01610843",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 5384,
+     "input_tokens": 553,
+     "output_tokens": 192,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "16",
+     "nct_id": "NCT01074554",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 12702,
+     "input_tokens": 1574,
+     "output_tokens": 562,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "16",
+     "nct_id": "NCT03573362",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6359,
+     "input_tokens": 892,
+     "output_tokens": 265,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "16",
+     "nct_id": "NCT03528070",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 8467,
+     "input_tokens": 622,
+     "output_tokens": 309,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "16",
+     "nct_id": "NCT02454751",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 5857,
+     "input_tokens": 677,
+     "output_tokens": 177,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "17",
+     "nct_id": "NCT00006202",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9258,
+     "input_tokens": 779,
+     "output_tokens": 384,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "17",
+     "nct_id": "NCT02793232",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_relevant",
+     "ms": 5124,
+     "input_tokens": 898,
+     "output_tokens": 193,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "17",
+     "nct_id": "NCT00894192",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6228,
+     "input_tokens": 568,
+     "output_tokens": 185,
+     "providers": [
+      "codex"
+     ],
+     "citations": 0,
+     "verified": 0,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "17",
+     "nct_id": "NCT02627339",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 7864,
+     "input_tokens": 606,
+     "output_tokens": 313,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "17",
+     "nct_id": "NCT00006478",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 5762,
+     "input_tokens": 862,
+     "output_tokens": 174,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "19",
+     "nct_id": "NCT03143088",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 5539,
+     "input_tokens": 556,
+     "output_tokens": 204,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "19",
+     "nct_id": "NCT00494624",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9931,
+     "input_tokens": 631,
+     "output_tokens": 341,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "19",
+     "nct_id": "NCT03836534",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4326,
+     "input_tokens": 562,
+     "output_tokens": 114,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "19",
+     "nct_id": "NCT04584034",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4723,
+     "input_tokens": 679,
+     "output_tokens": 169,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "19",
+     "nct_id": "NCT00284128",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4175,
+     "input_tokens": 1008,
+     "output_tokens": 135,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "20",
+     "nct_id": "NCT04838028",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10319,
+     "input_tokens": 614,
+     "output_tokens": 449,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "20",
+     "nct_id": "NCT02561910",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 8401,
+     "input_tokens": 558,
+     "output_tokens": 313,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "20",
+     "nct_id": "NCT02799589",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 3781,
+     "input_tokens": 704,
+     "output_tokens": 135,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "20",
+     "nct_id": "NCT00934388",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5628,
+     "input_tokens": 667,
+     "output_tokens": 225,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "20",
+     "nct_id": "NCT00001190",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 5914,
+     "input_tokens": 661,
+     "output_tokens": 176,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "24",
+     "nct_id": "NCT02582164",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 6852,
+     "input_tokens": 540,
+     "output_tokens": 287,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "24",
+     "nct_id": "NCT00005917",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 5090,
+     "input_tokens": 595,
+     "output_tokens": 193,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "24",
+     "nct_id": "NCT04495218",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 6860,
+     "input_tokens": 601,
+     "output_tokens": 290,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "24",
+     "nct_id": "NCT04193592",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 7124,
+     "input_tokens": 1874,
+     "output_tokens": 254,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "24",
+     "nct_id": "NCT01442350",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4100,
+     "input_tokens": 518,
+     "output_tokens": 142,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "25",
+     "nct_id": "NCT02842359",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 6646,
+     "input_tokens": 1613,
+     "output_tokens": 261,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "25",
+     "nct_id": "NCT04407234",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10454,
+     "input_tokens": 819,
+     "output_tokens": 455,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "25",
+     "nct_id": "NCT00797069",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5642,
+     "input_tokens": 1048,
+     "output_tokens": 188,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "25",
+     "nct_id": "NCT03610776",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 8864,
+     "input_tokens": 1218,
+     "output_tokens": 218,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "25",
+     "nct_id": "NCT01944501",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "needs_review",
+     "ms": 5414,
+     "input_tokens": 598,
+     "output_tokens": 214,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "27",
+     "nct_id": "NCT03873974",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10600,
+     "input_tokens": 1054,
+     "output_tokens": 427,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "27",
+     "nct_id": "NCT01368341",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 11341,
+     "input_tokens": 586,
+     "output_tokens": 422,
+     "providers": [
+      "codex"
+     ],
+     "citations": 6,
+     "verified": 6,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "27",
+     "nct_id": "NCT03723044",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_relevant",
+     "ms": 3906,
+     "input_tokens": 712,
+     "output_tokens": 138,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "27",
+     "nct_id": "NCT03201042",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 10716,
+     "input_tokens": 1256,
+     "output_tokens": 443,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "27",
+     "nct_id": "NCT00692484",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 5953,
+     "input_tokens": 787,
+     "output_tokens": 233,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "28",
+     "nct_id": "NCT04279288",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 6732,
+     "input_tokens": 663,
+     "output_tokens": 216,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "28",
+     "nct_id": "NCT01883778",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_relevant",
+     "ms": 4828,
+     "input_tokens": 686,
+     "output_tokens": 186,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "28",
+     "nct_id": "NCT03648190",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6658,
+     "input_tokens": 646,
+     "output_tokens": 257,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "28",
+     "nct_id": "NCT02183155",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 7022,
+     "input_tokens": 1229,
+     "output_tokens": 249,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "28",
+     "nct_id": "NCT02473653",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4396,
+     "input_tokens": 966,
+     "output_tokens": 164,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "29",
+     "nct_id": "NCT00213356",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10222,
+     "input_tokens": 599,
+     "output_tokens": 444,
+     "providers": [
+      "codex"
+     ],
+     "citations": 7,
+     "verified": 7,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "29",
+     "nct_id": "NCT03910335",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 7114,
+     "input_tokens": 572,
+     "output_tokens": 267,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "29",
+     "nct_id": "NCT04728685",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 7119,
+     "input_tokens": 752,
+     "output_tokens": 299,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "29",
+     "nct_id": "NCT02493543",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 8222,
+     "input_tokens": 629,
+     "output_tokens": 344,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "29",
+     "nct_id": "NCT02023476",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 7932,
+     "input_tokens": 640,
+     "output_tokens": 245,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "30",
+     "nct_id": "NCT03483090",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 13665,
+     "input_tokens": 1788,
+     "output_tokens": 614,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "30",
+     "nct_id": "NCT03703024",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 12390,
+     "input_tokens": 1743,
+     "output_tokens": 555,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "30",
+     "nct_id": "NCT04034394",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 3621,
+     "input_tokens": 837,
+     "output_tokens": 121,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "30",
+     "nct_id": "NCT00979043",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5188,
+     "input_tokens": 711,
+     "output_tokens": 195,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "30",
+     "nct_id": "NCT03855670",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4270,
+     "input_tokens": 559,
+     "output_tokens": 120,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "31",
+     "nct_id": "NCT04071899",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 4775,
+     "input_tokens": 876,
+     "output_tokens": 176,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "31",
+     "nct_id": "NCT04330963",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9556,
+     "input_tokens": 1312,
+     "output_tokens": 413,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "31",
+     "nct_id": "NCT02412527",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6923,
+     "input_tokens": 597,
+     "output_tokens": 271,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "31",
+     "nct_id": "NCT03187340",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5133,
+     "input_tokens": 680,
+     "output_tokens": 175,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "31",
+     "nct_id": "NCT00822679",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4641,
+     "input_tokens": 812,
+     "output_tokens": 162,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "34",
+     "nct_id": "NCT00497913",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 6821,
+     "input_tokens": 776,
+     "output_tokens": 237,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "34",
+     "nct_id": "NCT03820856",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9479,
+     "input_tokens": 821,
+     "output_tokens": 401,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "34",
+     "nct_id": "NCT01476605",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6865,
+     "input_tokens": 940,
+     "output_tokens": 196,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "34",
+     "nct_id": "NCT03834077",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4718,
+     "input_tokens": 643,
+     "output_tokens": 179,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "34",
+     "nct_id": "NCT00410618",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4949,
+     "input_tokens": 584,
+     "output_tokens": 165,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "36",
+     "nct_id": "NCT00013390",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 4028,
+     "input_tokens": 541,
+     "output_tokens": 126,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "36",
+     "nct_id": "NCT02358239",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 6876,
+     "input_tokens": 658,
+     "output_tokens": 273,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "36",
+     "nct_id": "NCT02532972",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5215,
+     "input_tokens": 1074,
+     "output_tokens": 190,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "36",
+     "nct_id": "NCT03855670",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_relevant",
+     "ms": 3467,
+     "input_tokens": 567,
+     "output_tokens": 105,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "36",
+     "nct_id": "NCT03177278",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 4046,
+     "input_tokens": 716,
+     "output_tokens": 138,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "37",
+     "nct_id": "NCT00682084",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "likely_eligible",
+     "ms": 4040,
+     "input_tokens": 618,
+     "output_tokens": 148,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "37",
+     "nct_id": "NCT00004326",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9299,
+     "input_tokens": 659,
+     "output_tokens": 398,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "37",
+     "nct_id": "NCT03817840",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 11941,
+     "input_tokens": 767,
+     "output_tokens": 481,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "37",
+     "nct_id": "NCT01371565",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 10861,
+     "input_tokens": 1030,
+     "output_tokens": 453,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "37",
+     "nct_id": "NCT01617733",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 7474,
+     "input_tokens": 1000,
+     "output_tokens": 286,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "43",
+     "nct_id": "NCT00877409",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_relevant",
+     "ms": 5294,
+     "input_tokens": 995,
+     "output_tokens": 172,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "43",
+     "nct_id": "NCT03293368",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9944,
+     "input_tokens": 781,
+     "output_tokens": 420,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "43",
+     "nct_id": "NCT03963765",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6462,
+     "input_tokens": 676,
+     "output_tokens": 268,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "43",
+     "nct_id": "NCT01192204",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6448,
+     "input_tokens": 780,
+     "output_tokens": 264,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "43",
+     "nct_id": "NCT02625454",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4711,
+     "input_tokens": 622,
+     "output_tokens": 161,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "46",
+     "nct_id": "NCT04498325",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10878,
+     "input_tokens": 1367,
+     "output_tokens": 479,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "46",
+     "nct_id": "NCT04847544",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 9779,
+     "input_tokens": 1119,
+     "output_tokens": 431,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "46",
+     "nct_id": "NCT04499378",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 9618,
+     "input_tokens": 752,
+     "output_tokens": 399,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "46",
+     "nct_id": "NCT04561102",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6060,
+     "input_tokens": 839,
+     "output_tokens": 243,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "46",
+     "nct_id": "NCT00001918",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 6833,
+     "input_tokens": 631,
+     "output_tokens": 283,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "47",
+     "nct_id": "NCT00855595",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10136,
+     "input_tokens": 666,
+     "output_tokens": 448,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "47",
+     "nct_id": "NCT01426269",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 10698,
+     "input_tokens": 748,
+     "output_tokens": 466,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "47",
+     "nct_id": "NCT01125930",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 7710,
+     "input_tokens": 1096,
+     "output_tokens": 333,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "47",
+     "nct_id": "NCT02075671",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 11918,
+     "input_tokens": 1125,
+     "output_tokens": 534,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "47",
+     "nct_id": "NCT02793791",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 4869,
+     "input_tokens": 586,
+     "output_tokens": 177,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "48",
+     "nct_id": "NCT00629837",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "not_eligible",
+     "ms": 7121,
+     "input_tokens": 1099,
+     "output_tokens": 289,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "48",
+     "nct_id": "NCT03815318",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 11574,
+     "input_tokens": 848,
+     "output_tokens": 516,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "48",
+     "nct_id": "NCT03154437",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 12150,
+     "input_tokens": 1050,
+     "output_tokens": 527,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "48",
+     "nct_id": "NCT03734588",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 12436,
+     "input_tokens": 991,
+     "output_tokens": 521,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "48",
+     "nct_id": "NCT03005912",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_relevant",
+     "ms": 5574,
+     "input_tokens": 569,
+     "output_tokens": 201,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "49",
+     "nct_id": "NCT01651975",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 8358,
+     "input_tokens": 669,
+     "output_tokens": 336,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "49",
+     "nct_id": "NCT01419886",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 8473,
+     "input_tokens": 698,
+     "output_tokens": 368,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "49",
+     "nct_id": "NCT00475943",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 5846,
+     "input_tokens": 800,
+     "output_tokens": 163,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "49",
+     "nct_id": "NCT03981744",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 6609,
+     "input_tokens": 1460,
+     "output_tokens": 272,
+     "providers": [
+      "codex"
+     ],
+     "citations": 2,
+     "verified": 2,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "49",
+     "nct_id": "NCT03639727",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "needs_review",
+     "ms": 8289,
+     "input_tokens": 687,
+     "output_tokens": 326,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "50",
+     "nct_id": "NCT01435551",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 5669,
+     "input_tokens": 519,
+     "output_tokens": 212,
+     "providers": [
+      "codex"
+     ],
+     "citations": 3,
+     "verified": 3,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "50",
+     "nct_id": "NCT01315639",
+     "label": 2,
+     "gold": "likely_eligible",
+     "pred": "needs_review",
+     "ms": 12259,
+     "input_tokens": 982,
+     "output_tokens": 481,
+     "providers": [
+      "codex"
+     ],
+     "citations": 5,
+     "verified": 5,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "50",
+     "nct_id": "NCT02187276",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "needs_review",
+     "ms": 8034,
+     "input_tokens": 641,
+     "output_tokens": 307,
+     "providers": [
+      "codex"
+     ],
+     "citations": 4,
+     "verified": 4,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "50",
+     "nct_id": "NCT04794634",
+     "label": 1,
+     "gold": "not_eligible",
+     "pred": "not_eligible",
+     "ms": 4170,
+     "input_tokens": 815,
+     "output_tokens": 111,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    },
+    {
+     "topic": "50",
+     "nct_id": "NCT00710138",
+     "label": 0,
+     "gold": "not_relevant",
+     "pred": "not_eligible",
+     "ms": 3463,
+     "input_tokens": 537,
+     "output_tokens": 123,
+     "providers": [
+      "codex"
+     ],
+     "citations": 1,
+     "verified": 1,
+     "self_check_fired": false,
+     "corrections": []
+    }
+   ]
+  }
+ ]
+}

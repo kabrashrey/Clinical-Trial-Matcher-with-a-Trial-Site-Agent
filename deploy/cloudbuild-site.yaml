@@ -1,0 +1,5 @@
+# Site agent image, built from the repo root (reuses app/ guardrails)
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args: ["build", "-f", "site_agent/Dockerfile", "-t", "${_IMAGE}", "."]
+images: ["${_IMAGE}"]

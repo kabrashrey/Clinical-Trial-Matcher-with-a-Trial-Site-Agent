@@ -1,0 +1,12 @@
+{
+  "mode": "cloud run",
+  "date": "2026-12-06 07:11:54 UTC",
+  "referral_id": "R-7dc0f72615",
+  "nct_id": "NCT07589387",
+  "status_before_restart": "awaiting_approval",
+  "revision_before": "a4-app-00004-5p4",
+  "revision_after": "a4-app-00005-975",
+  "status_after_restart": "awaiting_approval",
+  "status_after_resume": "rejected",
+  "passed": true
+}

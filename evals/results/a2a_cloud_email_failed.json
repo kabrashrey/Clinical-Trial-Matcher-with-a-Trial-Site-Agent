@@ -1,0 +1,157 @@
+{
+ "date": "2026-11-24 02:14 UTC",
+ "url": "https://a4-app-dw5ivp33kq-uc.a.run.app",
+ "patients": 10,
+ "summary": {
+  "referrals_sent_to_site": 10,
+  "handshake_success_rate": 0.0,
+  "outcome_mix": {
+   "no_site": 10
+  },
+  "questions_per_referral_mean": 0,
+  "site_turn_latency_s_p50": 0.7,
+  "site_turn_latency_s_p95": 0.7
+ },
+ "rows": [
+  {
+   "patient": "H-01",
+   "pid": "A2A-H-01-180108",
+   "nct_id": "NCT07156539",
+   "draft_status": "awaiting_approval",
+   "email_status": "send_failed",
+   "outcome": "no_site",
+   "reason": null,
+   "questions": [],
+   "turn_ms": [
+    714
+   ],
+   "turns": []
+  },
+  {
+   "patient": "H-02",
+   "pid": "A2A-H-02-180108",
+   "nct_id": "NCT06785636",
+   "draft_status": "awaiting_approval",
+   "email_status": "send_failed",
+   "outcome": "no_site",
+   "reason": null,
+   "questions": [],
+   "turn_ms": [
+    664
+   ],
+   "turns": []
+  },
+  {
+   "patient": "H-03",
+   "pid": "A2A-H-03-180108",
+   "nct_id": "NCT05177523",
+   "draft_status": "awaiting_approval",
+   "email_status": "send_failed",
+   "outcome": "no_site",
+   "reason": null,
+   "questions": [],
+   "turn_ms": [
+    615
+   ],
+   "turns": []
+  },
+  {
+   "patient": "H-04",
+   "pid": "A2A-H-04-180108",
+   "nct_id": "NCT06842199",
+   "draft_status": "awaiting_approval",
+   "email_status": "send_failed",
+   "outcome": "no_site",
+   "reason": null,
+   "questions": [],
+   "turn_ms": [
+    614
+   ],
+   "turns": []
+  },
+  {
+   "patient": "H-05",
+   "pid": "A2A-H-05-180108",
+   "nct_id": "NCT07803471",
+   "draft_status": "awaiting_approval",
+   "email_status": "send_failed",
+   "outcome": "no_site",
+   "reason": null,
+   "questions": [],
+   "turn_ms": [
+    774
+   ],
+   "turns": []
+  },
+  {
+   "patient": "H-06",
+   "pid": "A2A-H-06-180108",
+   "nct_id": "NCT06970080",
+   "draft_status": "awaiting_approval",
+   "email_status": "send_failed",
+   "outcome": "no_site",
+   "reason": null,
+   "questions": [],
+   "turn_ms": [
+    714
+   ],
+   "turns": []
+  },
+  {
+   "patient": "H-07",
+   "pid": "A2A-H-07-180108",
+   "nct_id": "NCT04025541",
+   "draft_status": "awaiting_approval",
+   "email_status": "send_failed",
+   "outcome": "no_site",
+   "reason": null,
+   "questions": [],
+   "turn_ms": [
+    613
+   ],
+   "turns": []
+  },
+  {
+   "patient": "H-08",
+   "pid": "A2A-H-08-180108",
+   "nct_id": "NCT07456462",
+   "draft_status": "awaiting_approval",
+   "email_status": "send_failed",
+   "outcome": "no_site",
+   "reason": null,
+   "questions": [],
+   "turn_ms": [
+    653
+   ],
+   "turns": []
+  },
+  {
+   "patient": "H-09",
+   "pid": "A2A-H-09-180108",
+   "nct_id": "NCT05051436",
+   "draft_status": "awaiting_approval",
+   "email_status": "send_failed",
+   "outcome": "no_site",
+   "reason": null,
+   "questions": [],
+   "turn_ms": [
+    648
+   ],
+   "turns": []
+  },
+  {
+   "patient": "H-10",
+   "pid": "A2A-H-10-180108",
+   "nct_id": "NCT04939441",
+   "draft_status": "awaiting_approval",
+   "email_status": "send_failed",
+   "outcome": "no_site",
+   "reason": null,
+   "questions": [],
+   "turn_ms": [
+    716
+   ],
+   "turns": []
+  }
+ ]
+}

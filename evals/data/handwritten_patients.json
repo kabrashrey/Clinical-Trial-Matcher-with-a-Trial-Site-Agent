@@ -1,0 +1,12 @@
+[
+ {"id": "H-01", "city": "Los Angeles, CA", "note": "58-year-old woman with type 2 diabetes for 9 years, HbA1c 8.4% on metformin 1000 mg twice daily, eGFR 52, BMI 33. History of pancreatitis in 2019. No insulin."},
+ {"id": "H-02", "city": "Houston, TX", "note": "64-year-old man with newly diagnosed metastatic castration-resistant prostate cancer, PSA 48 ng/mL, ECOG 1, prior docetaxel, no brain metastases, normal liver function."},
+ {"id": "H-03", "city": "Boston, MA", "note": "34-year-old woman with relapsing-remitting multiple sclerosis diagnosed 4 years ago, 2 relapses in the last year on dimethyl fumarate, EDSS 2.5, not pregnant, using contraception."},
+ {"id": "H-04", "city": "Chicago, IL", "note": "47-year-old man with moderate-to-severe plaque psoriasis, PASI 18, body surface area 15%, failed methotrexate, no history of tuberculosis, no prior biologics."},
+ {"id": "H-05", "city": "Seattle, WA", "note": "71-year-old woman with heart failure with reduced ejection fraction, LVEF 30%, NYHA class III, on sacubitril/valsartan and a beta blocker, eGFR 45, potassium 4.6."},
+ {"id": "H-06", "city": "New York, NY", "note": "29-year-old man with moderate persistent asthma, two exacerbations needing oral steroids last year, blood eosinophils 450 cells/uL, on medium-dose inhaled corticosteroid plus LABA, never smoker."},
+ {"id": "H-07", "city": "Atlanta, GA", "note": "52-year-old woman with HER2-positive early breast cancer, stage II, ER-negative, after surgery, no prior chemotherapy, LVEF 60%."},
+ {"id": "H-08", "city": "Denver, CO", "note": "67-year-old man with mild cognitive impairment due to suspected Alzheimer's disease, MMSE 24, amyloid PET positive, study partner available, no history of stroke."},
+ {"id": "H-09", "city": "Phoenix, AZ", "note": "45-year-old woman with obesity, BMI 38, hypertension controlled on lisinopril, prediabetes with HbA1c 6.1%, no history of bariatric surgery, no diabetes medication."},
+ {"id": "H-10", "city": "Miami, FL", "note": "39-year-old man with chronic hepatitis B, HBV DNA 2.1 x 10^5 IU/mL, ALT 1.8 times upper limit of normal, no cirrhosis on FibroScan, treatment naive."}
+]

@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.auth.json
+auth.json
+secrets/
+evals/data/trec/
+.DS_Store
+.idea/
+
+# Personal notes, not part of the submission
+docs/reference/
+
+# Raw console logs from evaluation runs (the JSON files in evals/results/ are the evidence)
+evals/results/_*.log
+.ruff_cache/
+
+# Slides and demo video, submitted separately on Brightspace
+deliverables/

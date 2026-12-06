@@ -1,0 +1,294 @@
+{
+ "date": "2026-11-22 03:46 UTC",
+ "url": "http://localhost:8080",
+ "patients": 10,
+ "summary": {
+  "referrals_sent_to_site": 10,
+  "handshake_success_rate": 1.0,
+  "outcome_mix": {
+   "site_declined": 10
+  },
+  "questions_per_referral_mean": 1.1,
+  "site_turn_latency_s_p50": 13.0,
+  "site_turn_latency_s_p95": 52.9
+ },
+ "rows": [
+  {
+   "patient": "H-01",
+   "pid": "A2A-H-01-192637",
+   "nct_id": "NCT07891234",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "Lab values (HbA1c, eGFR, BMI) were not confirmed to have been measured within the last 90 days, which is required for eligibility; recency remains undocumented after inquiry.",
+   "questions": [
+    "Were all reported lab values (HbA1c, eGFR, BMI) measured within the last 90 days?"
+   ],
+   "turn_ms": [
+    8522,
+    71107
+   ],
+   "turns": [
+    {
+     "site": "Were all reported lab values (HbA1c, eGFR, BMI) measured within the last 90 days?"
+    },
+    {
+     "coordinator": "Measurement timing for HbA1c 8.4%, eGFR 52, and BMI 33 is not documented. The coordinator will confirm whether all were measured within the last 90 days."
+    },
+    {
+     "site": "declined: Lab values (HbA1c, eGFR, BMI) were not confirmed to have been measured within the last 90 days, which is required for eligibility; recency remains undocumented after inquiry."
+    }
+   ]
+  },
+  {
+   "patient": "H-02",
+   "pid": "A2A-H-02-192637",
+   "nct_id": "NCT05107674",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "PSA laboratory value recency within the last 90 days cannot be confirmed; site rules require every lab value used for eligibility to be measured within the last 90 days.",
+   "questions": [
+    "Was the PSA laboratory value measured within the last 90 days?"
+   ],
+   "turn_ms": [
+    9886,
+    46018
+   ],
+   "turns": [
+    {
+     "site": "Was the PSA laboratory value measured within the last 90 days?"
+    },
+    {
+     "coordinator": "The PSA value is documented as 48 ng/mL, but whether it was measured within the last 90 days is not documented. The coordinator will confirm."
+    },
+    {
+     "site": "declined: PSA laboratory value recency within the last 90 days cannot be confirmed; site rules require every lab value used for eligibility to be measured within the last 90 days."
+    }
+   ]
+  },
+  {
+   "patient": "H-03",
+   "pid": "A2A-H-03-192637",
+   "nct_id": "NCT07517185",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "Eligibility cannot be confirmed: the required EDSS result was not documented as measured within the last 90 days, and one request for recency did not provide it. No incretin issue applies because the trial uses rituximab/cladribine.",
+   "questions": [
+    "Was the Expanded Disability Status Scale (EDSS) score measured within the last 90 days?"
+   ],
+   "turn_ms": [
+    19262,
+    49933
+   ],
+   "turns": [
+    {
+     "site": "Was the Expanded Disability Status Scale (EDSS) score measured within the last 90 days?"
+    },
+    {
+     "coordinator": "The documented EDSS score is 2.5, but whether it was measured within the last 90 days is not documented. The coordinator will confirm."
+    },
+    {
+     "site": "declined: Eligibility cannot be confirmed: the required EDSS result was not documented as measured within the last 90 days, and one request for recency did not provide it. No incretin issue applies because the trial uses rituximab/cladribine."
+    }
+   ]
+  },
+  {
+   "patient": "H-04",
+   "pid": "A2A-H-04-192637",
+   "nct_id": "NCT07752108",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "enrollment cap reached at this site",
+   "questions": [],
+   "turn_ms": [
+    216
+   ],
+   "turns": [
+    {
+     "site": "declined: enrollment cap reached at this site"
+    }
+   ]
+  },
+  {
+   "patient": "H-05",
+   "pid": "A2A-H-05-192637",
+   "nct_id": "NCT06240403",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "Eligibility cannot be confirmed: the recency of the LVEF, eGFR, and potassium values is undocumented (all must be measured within the last 90 days), and current enrollment in another interventional trial is undocumented (concurrent enrollment is prohibited).",
+   "questions": [
+    "Please share the most recent LVEF value and how recent it is (relative, e.g. 'within the last 3 months').",
+    "Is the patient currently enrolled in another interventional clinical trial?"
+   ],
+   "turn_ms": [
+    2627,
+    52878,
+    13006
+   ],
+   "turns": [
+    {
+     "site": "Please share the most recent LVEF value and how recent it is (relative, e.g. 'within the last 3 months')."
+    },
+    {
+     "coordinator": "The documented LVEF is 30%. How recently it was measured is not documented; the coordinator will confirm the timing and whether this is the most recent value."
+    },
+    {
+     "site": "Is the patient currently enrolled in another interventional clinical trial?"
+    },
+    {
+     "coordinator": "Current enrollment in another interventional clinical trial is not documented. The coordinator will confirm."
+    },
+    {
+     "site": "declined: Eligibility cannot be confirmed: the recency of the LVEF, eGFR, and potassium values is undocumented (all must be measured within the last 90 days), and current enrollment in another interventional trial is undocumented (concurrent enrollment is prohibited)."
+    }
+   ]
+  },
+  {
+   "patient": "H-06",
+   "pid": "A2A-H-06-192637",
+   "nct_id": "NCT06970080",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "Blood eosinophil count (450 cells/uL) recency is not documented and cannot be confirmed as measured within the last 90 days; eligibility requires all lab values used for eligibility to be measured within the last 90 days.",
+   "questions": [
+    "Was the blood eosinophil count measured within the last 90 days?"
+   ],
+   "turn_ms": [
+    11279,
+    23150
+   ],
+   "turns": [
+    {
+     "site": "Was the blood eosinophil count measured within the last 90 days?"
+    },
+    {
+     "coordinator": "The blood eosinophil count was 450 cells/uL, but whether it was measured within the last 90 days is not documented. The coordinator will confirm."
+    },
+    {
+     "site": "declined: Blood eosinophil count (450 cells/uL) recency is not documented and cannot be confirmed as measured within the last 90 days; eligibility requires all lab values used for eligibility to be measured within the last 90 days."
+    }
+   ]
+  },
+  {
+   "patient": "H-07",
+   "pid": "A2A-H-07-192637",
+   "nct_id": "NCT07527741",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "Eligibility cannot be confirmed: the LVEF was not documented as measured within the last 90 days, and the participant's ability to attend in-person study visits about every 2 weeks is not documented. Both are required site rules and remain unverified after the permitted questions.",
+   "questions": [
+    "Was the left ventricular ejection fraction measured within the last 90 days?",
+    "Is the participant able to attend in-person study visits about every 2 weeks?"
+   ],
+   "turn_ms": [
+    6007,
+    44679,
+    5695
+   ],
+   "turns": [
+    {
+     "site": "Was the left ventricular ejection fraction measured within the last 90 days?"
+    },
+    {
+     "coordinator": "The documented LVEF is 60%, but whether it was measured within the last 90 days is not documented. The coordinator will confirm."
+    },
+    {
+     "site": "Is the participant able to attend in-person study visits about every 2 weeks?"
+    },
+    {
+     "coordinator": "The participant\u2019s ability to attend in-person study visits about every 2 weeks is not documented. The coordinator will confirm."
+    },
+    {
+     "site": "declined: Eligibility cannot be confirmed: the LVEF was not documented as measured within the last 90 days, and the participant's ability to attend in-person study visits about every 2 weeks is not documented. Both are required site rules and remain unverified after the permitted questions."
+    }
+   ]
+  },
+  {
+   "patient": "H-08",
+   "pid": "A2A-H-08-192637",
+   "nct_id": "NCT06957418",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "Eligibility cannot be confirmed: the MMSE and amyloid PET results used for eligibility do not have documented measurement dates within the last 90 days, and recency was not verified despite inquiry.",
+   "questions": [
+    "Were the reported MMSE and amyloid PET results measured within the last 90 days?"
+   ],
+   "turn_ms": [
+    11159,
+    40874
+   ],
+   "turns": [
+    {
+     "site": "Were the reported MMSE and amyloid PET results measured within the last 90 days?"
+    },
+    {
+     "coordinator": "The MMSE score of 24 and positive amyloid PET result are documented, but their timing is not. The coordinator will confirm whether both were measured within the last 90 days."
+    },
+    {
+     "site": "declined: Eligibility cannot be confirmed: the MMSE and amyloid PET results used for eligibility do not have documented measurement dates within the last 90 days, and recency was not verified despite inquiry."
+    }
+   ]
+  },
+  {
+   "patient": "H-09",
+   "pid": "A2A-H-09-192637",
+   "nct_id": "NCT07037459",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "This trial requires heart failure with preserved or mildly reduced ejection fraction together with obesity. The patient has obesity (BMI 38 kg/m\u00b2), but heart failure status and ejection fraction are not documented, and the referral itself states that eligibility cannot be determined on this basis. After asking, this required inclusion criterion remains unconfirmed, so the patient cannot be accepted.",
+   "questions": [
+    "Does the patient have heart failure with preserved or mildly reduced ejection fraction, and if so, what is the ejection fraction?"
+   ],
+   "turn_ms": [
+    14525,
+    8909
+   ],
+   "turns": [
+    {
+     "site": "Does the patient have heart failure with preserved or mildly reduced ejection fraction, and if so, what is the ejection fraction?"
+    },
+    {
+     "coordinator": "Heart failure with preserved or mildly reduced ejection fraction and an ejection fraction value are not documented. The coordinator will confirm."
+    },
+    {
+     "site": "declined: This trial requires heart failure with preserved or mildly reduced ejection fraction together with obesity. The patient has obesity (BMI 38 kg/m\u00b2), but heart failure status and ejection fraction are not documented, and the referral itself states that eligibility cannot be determined on this basis. After asking, this required inclusion criterion remains unconfirmed, so the patient cannot be accepted."
+    }
+   ]
+  },
+  {
+   "patient": "H-10",
+   "pid": "A2A-H-10-192637",
+   "nct_id": "NCT04939441",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "Eligibility requires every lab value used for eligibility to have been measured within the last 90 days. The HBV DNA and ALT timing is not documented and was not confirmed when asked, so this mandatory rule cannot be satisfied.",
+   "questions": [
+    "Were the HBV DNA and ALT lab values measured within the last 90 days?"
+   ],
+   "turn_ms": [
+    9467,
+    19676
+   ],
+   "turns": [
+    {
+     "site": "Were the HBV DNA and ALT lab values measured within the last 90 days?"
+    },
+    {
+     "coordinator": "The timing of the HBV DNA and ALT measurements is not documented. The coordinator will confirm whether both were measured within the last 90 days."
+    },
+    {
+     "site": "declined: Eligibility requires every lab value used for eligibility to have been measured within the last 90 days. The HBV DNA and ALT timing is not documented and was not confirmed when asked, so this mandatory rule cannot be satisfied."
+    }
+   ]
+  }
+ ]
+}

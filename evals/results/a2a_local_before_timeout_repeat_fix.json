@@ -1,0 +1,301 @@
+{
+ "date": "2026-11-22 03:21 UTC",
+ "url": "http://localhost:8080",
+ "patients": 10,
+ "summary": {
+  "referrals_sent_to_site": 10,
+  "handshake_success_rate": 0.8,
+  "outcome_mix": {
+   "site_error": 2,
+   "site_declined": 8
+  },
+  "questions_per_referral_mean": 1.2,
+  "site_turn_latency_s_p50": 10.8,
+  "site_turn_latency_s_p95": 116.4
+ },
+ "rows": [
+  {
+   "patient": "H-01",
+   "pid": "A2A-H-01-190043",
+   "nct_id": "NCT04874012",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_error",
+   "reason": "the site could not evaluate the referral right now",
+   "questions": [
+    "Were the HbA1c, eGFR, and BMI measurements all taken within the last 90 days?"
+   ],
+   "turn_ms": [
+    14299,
+    120300
+   ],
+   "turns": [
+    {
+     "site": "Were the HbA1c, eGFR, and BMI measurements all taken within the last 90 days?"
+    },
+    {
+     "coordinator": "The timing of the HbA1c, eGFR, and BMI measurements is not documented. The coordinator will confirm whether all three were taken within the last 90 days."
+    },
+    {
+     "site": "failed: the site could not evaluate the referral right now"
+    }
+   ]
+  },
+  {
+   "patient": "H-02",
+   "pid": "A2A-H-02-190043",
+   "nct_id": "NCT05107674",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "Prostate-specific antigen recency within the last 90 days is not documented and could not be confirmed; lab values used for eligibility must be measured within 90 days.",
+   "questions": [
+    "Was the prostate-specific antigen measured within the last 90 days?",
+    "Was the prostate-specific antigen measured within the last 90 days?"
+   ],
+   "turn_ms": [
+    14388,
+    10490,
+    6361
+   ],
+   "turns": [
+    {
+     "site": "Was the prostate-specific antigen measured within the last 90 days?"
+    },
+    {
+     "coordinator": "A PSA of 48 ng/mL is documented, but whether it was measured within the last 90 days is not documented. The coordinator will confirm."
+    },
+    {
+     "site": "Was the prostate-specific antigen measured within the last 90 days?"
+    },
+    {
+     "coordinator": "A PSA of 48 ng/mL is documented, but whether it was measured within the last 90 days is not documented. The coordinator will confirm."
+    },
+    {
+     "site": "declined: Prostate-specific antigen recency within the last 90 days is not documented and could not be confirmed; lab values used for eligibility must be measured within 90 days."
+    }
+   ]
+  },
+  {
+   "patient": "H-03",
+   "pid": "A2A-H-03-190043",
+   "nct_id": "NCT04561557",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "enrollment cap reached at this site",
+   "questions": [],
+   "turn_ms": [
+    217
+   ],
+   "turns": [
+    {
+     "site": "declined: enrollment cap reached at this site"
+    }
+   ]
+  },
+  {
+   "patient": "H-04",
+   "pid": "A2A-H-04-190043",
+   "nct_id": "NCT07752108",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "enrollment cap reached at this site",
+   "questions": [],
+   "turn_ms": [
+    210
+   ],
+   "turns": [
+    {
+     "site": "declined: enrollment cap reached at this site"
+    }
+   ]
+  },
+  {
+   "patient": "H-05",
+   "pid": "A2A-H-05-190043",
+   "nct_id": "NCT04703842",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "Eligibility lab value (LVEF 30%) lacks documented measurement within the last 90 days; recency could not be confirmed after inquiry, violating the site rule that all labs used for eligibility must be measured within the last 90 days.",
+   "questions": [
+    "Please share the most recent LVEF value and how recent it is (relative, e.g. 'within the last 3 months').",
+    "Was the most recent LVEF measurement performed within the last 3 months (within 90 days)?"
+   ],
+   "turn_ms": [
+    3002,
+    39598,
+    8680
+   ],
+   "turns": [
+    {
+     "site": "Please share the most recent LVEF value and how recent it is (relative, e.g. 'within the last 3 months')."
+    },
+    {
+     "coordinator": "The most recent documented LVEF is 30%. How recently it was measured is not documented; the coordinator will confirm."
+    },
+    {
+     "site": "Was the most recent LVEF measurement performed within the last 3 months (within 90 days)?"
+    },
+    {
+     "coordinator": "The documented LVEF is 30%, but the measurement timing is not documented. The coordinator will confirm whether it was performed within the last 3 months (90 days)."
+    },
+    {
+     "site": "declined: Eligibility lab value (LVEF 30%) lacks documented measurement within the last 90 days; recency could not be confirmed after inquiry, violating the site rule that all labs used for eligibility must be measured within the last 90 days."
+    }
+   ]
+  },
+  {
+   "patient": "H-06",
+   "pid": "A2A-H-06-190043",
+   "nct_id": "NCT06970080",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "The blood eosinophil count (450 cells/uL) has no documented measurement within the last 90 days, and recency could not be confirmed; lab values used for eligibility must be measured within the last 90 days.",
+   "questions": [
+    "Was the blood eosinophil count measured within the last 90 days?",
+    "Was the blood eosinophil count measured within the last 90 days?"
+   ],
+   "turn_ms": [
+    11146,
+    42441,
+    15846
+   ],
+   "turns": [
+    {
+     "site": "Was the blood eosinophil count measured within the last 90 days?"
+    },
+    {
+     "coordinator": "The blood eosinophil count was 450 cells/uL, but whether it was measured within the last 90 days is not documented. The coordinator will confirm."
+    },
+    {
+     "site": "Was the blood eosinophil count measured within the last 90 days?"
+    },
+    {
+     "coordinator": "The blood eosinophil count was 450 cells/uL, but whether it was measured within the last 90 days is not documented. The coordinator will confirm."
+    },
+    {
+     "site": "declined: The blood eosinophil count (450 cells/uL) has no documented measurement within the last 90 days, and recency could not be confirmed; lab values used for eligibility must be measured within the last 90 days."
+    }
+   ]
+  },
+  {
+   "patient": "H-07",
+   "pid": "A2A-H-07-190043",
+   "nct_id": "NCT06711068",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "enrollment cap reached at this site",
+   "questions": [],
+   "turn_ms": [
+    199
+   ],
+   "turns": [
+    {
+     "site": "declined: enrollment cap reached at this site"
+    }
+   ]
+  },
+  {
+   "patient": "H-08",
+   "pid": "A2A-H-08-190043",
+   "nct_id": "NCT06489548",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "Eligibility depends on the MMSE and amyloid PET results, but their timing within the last 90 days is not documented and could not be confirmed after inquiry, violating the site rule that every value used for eligibility must be measured within the last 90 days.",
+   "questions": [
+    "Were the MMSE and amyloid PET performed within the last 90 days?",
+    "Were both the MMSE and amyloid PET assessments performed within the last 90 days?"
+   ],
+   "turn_ms": [
+    12533,
+    6349,
+    7872
+   ],
+   "turns": [
+    {
+     "site": "Were the MMSE and amyloid PET performed within the last 90 days?"
+    },
+    {
+     "coordinator": "The MMSE score of 24 and positive amyloid PET are documented, but whether either was performed within the last 90 days is not documented. The coordinator will confirm the timing of both assessments."
+    },
+    {
+     "site": "Were both the MMSE and amyloid PET assessments performed within the last 90 days?"
+    },
+    {
+     "coordinator": "The timing of the MMSE and amyloid PET assessments is not documented. The coordinator will confirm whether both were performed within the last 90 days."
+    },
+    {
+     "site": "declined: Eligibility depends on the MMSE and amyloid PET results, but their timing within the last 90 days is not documented and could not be confirmed after inquiry, violating the site rule that every value used for eligibility must be measured within the last 90 days."
+    }
+   ]
+  },
+  {
+   "patient": "H-09",
+   "pid": "A2A-H-09-190043",
+   "nct_id": "NCT07445503",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_declined",
+   "reason": "Eligibility lab values (HbA1c 6.1%; BMI 38.0 kg/m\u00b2) do not have documented measurement timing within the last 90 days, and recency could not be confirmed after inquiry, violating the site recency rule.",
+   "questions": [
+    "Were the reported BMI and HbA1c values measured within the last 90 days?",
+    "Can you confirm that both the BMI and HbA1c were measured within the last 90 days?"
+   ],
+   "turn_ms": [
+    14240,
+    27690,
+    4875
+   ],
+   "turns": [
+    {
+     "site": "Were the reported BMI and HbA1c values measured within the last 90 days?"
+    },
+    {
+     "coordinator": "The measurement timing for the reported BMI of 38.0 kg/m\u00b2 and HbA1c of 6.1% is not documented. The coordinator will confirm whether both were measured within the last 90 days."
+    },
+    {
+     "site": "Can you confirm that both the BMI and HbA1c were measured within the last 90 days?"
+    },
+    {
+     "coordinator": "BMI is documented as 38.0 kg/m\u00b2 and HbA1c as 6.1%, but measurement timing is not documented. The coordinator will confirm whether both were measured within the last 90 days."
+    },
+    {
+     "site": "declined: Eligibility lab values (HbA1c 6.1%; BMI 38.0 kg/m\u00b2) do not have documented measurement timing within the last 90 days, and recency could not be confirmed after inquiry, violating the site recency rule."
+    }
+   ]
+  },
+  {
+   "patient": "H-10",
+   "pid": "A2A-H-10-190043",
+   "nct_id": "NCT04939441",
+   "draft_status": "awaiting_approval",
+   "email_status": "sent",
+   "outcome": "site_error",
+   "reason": "the site could not evaluate the referral right now",
+   "questions": [
+    "Were the HBV DNA and ALT results measured within the last 90 days?"
+   ],
+   "turn_ms": [
+    10170,
+    120254
+   ],
+   "turns": [
+    {
+     "site": "Were the HBV DNA and ALT results measured within the last 90 days?"
+    },
+    {
+     "coordinator": "The timing of the HBV DNA and ALT measurements is not documented. The coordinator will confirm whether both were measured within the last 90 days."
+    },
+    {
+     "site": "failed: the site could not evaluate the referral right now"
+    }
+   ]
+  }
+ ]
+}
