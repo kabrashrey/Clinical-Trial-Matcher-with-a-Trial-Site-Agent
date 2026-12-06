@@ -196,6 +196,10 @@ def test_note_without_condition_does_not_search(db, settings):
     llm = FakeLLM({"extract_facts": empty, "plan": {**PLAN, "queries": []}})
     out = run_match(llm, http, db, settings)
     assert calls == [] and out["ranked"] == [] and "no condition" in out["trace"][3]["stopped"]
+    # the planner inventing a query (e.g. "healthy volunteers") must not start a search either
+    llm = FakeLLM({"extract_facts": empty, "plan": PLAN})
+    out = run_match(llm, http, db, settings)
+    assert calls == [] and "no condition" in out["trace"][3]["stopped"]
 
 
 def test_injection_like_trial_text_cannot_be_auto_eligible(db, settings):
@@ -213,3 +217,12 @@ def test_draft_with_identifier_is_blocked_before_approval(http, db, settings):
     g = referral_graph(http, db, settings, sent, draft={"subject": "s", "body": "reach her at m@x.org"})
     out, _ = start(g, "R-7")
     assert out["status"] == "blocked_pii_detected" and "__interrupt__" not in out
+
+
+def test_age_over_89_is_kept_as_90_for_age_rules():
+    from app.graph import extract
+    llm = FakeLLM({"extract_facts": {**FACTS, "age": None}})
+    facts, _ = extract(llm, "90+ year-old woman with type 2 diabetes on metformin.")
+    assert facts["age"] == 90
+    facts, _ = extract(llm, "Woman with type 2 diabetes, age not stated.")
+    assert facts["age"] is None

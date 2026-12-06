@@ -22,7 +22,7 @@ tutorials.
 
 ## Verification narrative
 
-There are 110 unit, API and A2A tests and 3 Firestore integration tests. I also ran a TREC benchmark (3 runs, with
+There are 111 unit, API and A2A tests and 3 Firestore integration tests. I also ran a TREC benchmark (3 runs, with
 and without the self-check), 11 prompt-injection attacks and restart checks, locally and on Cloud Run. The first cloud evaluation caught a bug that no local test could: the Gmail app password had been pasted
 with invisible spaces.
 

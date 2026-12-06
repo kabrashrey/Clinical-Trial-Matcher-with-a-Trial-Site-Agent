@@ -1,6 +1,7 @@
 """LangGraph workflows: the match graph (search, screen, verify, self-check loop) and the
 referral graph (approval, email, A2A conversation with the site, retry)."""
 import json
+import re
 import operator
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -116,7 +117,11 @@ RANK = {"likely_eligible": 0, "needs_review": 1, "not_eligible": 2, "not_relevan
 # Extract de-identified facts from a scrubbed note
 def extract(llm, scrubbed: str):
     facts, meta = llm.complete_json("extract_facts", EXTRACT, [("PATIENT NOTE", scrubbed, "patient")], Facts)
-    return facts.model_dump(), meta
+    facts = facts.model_dump()
+    # De-identification writes ages over 89 as "90+"; keep 90 so age rules still apply (F21)
+    if facts.get("age") is None and re.search(r"\b90\+", scrubbed):
+        facts["age"] = 90
+    return facts, meta
 
 
 # Ask the LLM for one trial verdict; contradictions (from the self-check) turn it into a revision
@@ -227,9 +232,11 @@ def build_match_graph(llm, http, db, settings):
                                                    ("MEMORY", history, "trusted")], Plan)
         p = p.model_dump()
         conditions = s["facts"].get("conditions") or []
-        # No query and no condition: nothing to search for (never search for a placeholder)
-        q = p["queries"][0] if p["queries"] else ({"condition": conditions[0], "extra_terms": "",
-                                                   "broaden_location": False} if conditions else None)
+        # No condition in the note: never search, even if the planner proposes a query of its own (F2)
+        if not conditions:
+            q = None
+        else:
+            q = p["queries"][0] if p["queries"] else {"condition": conditions[0], "extra_terms": "", "broaden_location": False}
         ev = _event("plan", plan=p, **_llm(meta))
         if q is None:
             ev["stopped"] = "the note has no condition to search for; add a diagnosis and try again"
